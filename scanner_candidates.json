@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-11-28T16:19:33.686525+00:00",
+  "generated_at": "2026-11-29T16:26:38.112965+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 30,
+  "next_set_index": 35,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 13,
-  "total_candidates": 10018,
-  "cards_with_price_history": 28378,
+  "api_calls": 9,
+  "total_candidates": 10023,
+  "cards_with_price_history": 28392,
   "candidates": [
     {
       "card_id": 20118,
@@ -1323,6 +1323,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 100272099,
+      "name": "Pokemon Run Pikachu - 131",
+      "set_id": 5500237,
+      "set_name": "Southeast Asia Exclusives",
+      "number": "131",
+      "rarity": "Promo",
+      "printing": "Normal",
+      "market_price_usd": 182.31,
+      "market_price_as_of": "2026-11-23",
+      "total_listings": 2
+    },
+    {
       "card_id": 22834,
       "name": "Sylveon GX (Secret)",
       "set_id": 5500036,
@@ -1979,8 +1991,8 @@
       "rarity": "Uncommon",
       "printing": "Holofoil",
       "market_price_usd": 174.99,
-      "market_price_as_of": "2026-10-12",
-      "total_listings": 0
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 2
     },
     {
       "card_id": 33429,
@@ -6531,6 +6543,18 @@
       "total_listings": 105
     },
     {
+      "card_id": 2298505,
+      "name": "Radiant Greninja - 046/189 (GYM)",
+      "set_id": 5500237,
+      "set_name": "Southeast Asia Exclusives",
+      "number": "046/189",
+      "rarity": "Radiant Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 127.5,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 0
+    },
+    {
       "card_id": 28465,
       "name": "Jirachi",
       "set_id": 5500113,
@@ -8283,18 +8307,6 @@
       "total_listings": 245
     },
     {
-      "card_id": 21888,
-      "name": "Blastoise ex - 200/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "200/165",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 115.73,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 253
-    },
-    {
       "card_id": 28100,
       "name": "Miltank",
       "set_id": 5500232,
@@ -9877,6 +9889,18 @@
       "market_price_usd": 104.29,
       "market_price_as_of": "2026-11-23",
       "total_listings": 120
+    },
+    {
+      "card_id": 21888,
+      "name": "Blastoise ex - 200/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "200/165",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 104.27,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 244
     },
     {
       "card_id": 26016,
@@ -12207,18 +12231,6 @@
       "total_listings": 65
     },
     {
-      "card_id": 20463,
-      "name": "Charizard ex - 223/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "223/197",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 94.05,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 274
-    },
-    {
       "card_id": 30338,
       "name": "Charmander",
       "set_id": 5500082,
@@ -12505,18 +12517,6 @@
       "market_price_usd": 92.59,
       "market_price_as_of": "2026-10-22",
       "total_listings": 47
-    },
-    {
-      "card_id": 21896,
-      "name": "Venusaur ex - 198/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "198/165",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 92.44,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 302
     },
     {
       "card_id": 18188,
@@ -12951,18 +12951,6 @@
       "total_listings": 33
     },
     {
-      "card_id": 21887,
-      "name": "Charmander - 168/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "168/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 90.24,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 209
-    },
-    {
       "card_id": 34804,
       "name": "Machamp (Prime)",
       "set_id": 5500078,
@@ -13357,18 +13345,6 @@
       "market_price_usd": 89.15,
       "market_price_as_of": "2026-11-22",
       "total_listings": 4
-    },
-    {
-      "card_id": 21895,
-      "name": "Squirtle - 170/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "170/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 89.1,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 235
     },
     {
       "card_id": 16979,
@@ -13791,18 +13767,6 @@
       "total_listings": 54
     },
     {
-      "card_id": 2298505,
-      "name": "Radiant Greninja - 046/189 (GYM)",
-      "set_id": 5500237,
-      "set_name": "Southeast Asia Exclusives",
-      "number": "046/189",
-      "rarity": "Radiant Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 86.66,
-      "market_price_as_of": "2026-10-12",
-      "total_listings": 0
-    },
-    {
       "card_id": 38250,
       "name": "Emolga (Full Art)",
       "set_id": 5500098,
@@ -14041,6 +14005,18 @@
       "market_price_usd": 85.6,
       "market_price_as_of": "2026-11-02",
       "total_listings": 20
+    },
+    {
+      "card_id": 20463,
+      "name": "Charizard ex - 223/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "223/197",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 85.41,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 268
     },
     {
       "card_id": 34724,
@@ -14629,18 +14605,6 @@
       "market_price_usd": 82.83,
       "market_price_as_of": "2026-11-06",
       "total_listings": 28
-    },
-    {
-      "card_id": 21878,
-      "name": "Zapdos ex - 202/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "202/165",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.82,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 235
     },
     {
       "card_id": 19404,
@@ -15243,6 +15207,18 @@
       "total_listings": 22
     },
     {
+      "card_id": 21896,
+      "name": "Venusaur ex - 198/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "198/165",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 80.65,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 275
+    },
+    {
       "card_id": 20003,
       "name": "M Salamence EX - XY171",
       "set_id": 5500177,
@@ -15313,6 +15289,18 @@
       "market_price_usd": 80.34,
       "market_price_as_of": "2026-11-12",
       "total_listings": 85
+    },
+    {
+      "card_id": 21895,
+      "name": "Squirtle - 170/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "170/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 80.32,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 247
     },
     {
       "card_id": 35287,
@@ -17439,6 +17427,18 @@
       "total_listings": 3
     },
     {
+      "card_id": 21887,
+      "name": "Charmander - 168/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "168/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 73.59,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 239
+    },
+    {
       "card_id": 4447,
       "name": "Play! Pokemon Prize Pack Series One",
       "set_id": 5500194,
@@ -19191,18 +19191,6 @@
       "total_listings": 127
     },
     {
-      "card_id": 21871,
-      "name": "Pikachu - 173/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "173/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 67.78,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 258
-    },
-    {
       "card_id": 36946,
       "name": "Toxicroak G - DP41",
       "set_id": 5500116,
@@ -20125,6 +20113,18 @@
       "market_price_usd": 65.03,
       "market_price_as_of": "2026-11-06",
       "total_listings": 43
+    },
+    {
+      "card_id": 21878,
+      "name": "Zapdos ex - 202/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "202/165",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 65.01,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 222
     },
     {
       "card_id": 5901,
@@ -21531,18 +21531,6 @@
       "total_listings": 30
     },
     {
-      "card_id": 21885,
-      "name": "Bulbasaur - 166/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "166/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 61.71,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 321
-    },
-    {
       "card_id": 30363,
       "name": "Suicune",
       "set_id": 5500082,
@@ -22599,18 +22587,6 @@
       "total_listings": 101
     },
     {
-      "card_id": 21892,
-      "name": "Psyduck - 175/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "175/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 59.34,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 238
-    },
-    {
       "card_id": 33354,
       "name": "Dark Muk",
       "set_id": 5500226,
@@ -22765,18 +22741,6 @@
       "market_price_usd": 58.99,
       "market_price_as_of": "2026-10-27",
       "total_listings": 10
-    },
-    {
-      "card_id": 21894,
-      "name": "Alakazam ex - 201/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "201/165",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 58.95,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 337
     },
     {
       "card_id": 33820,
@@ -24627,18 +24591,6 @@
       "total_listings": 51
     },
     {
-      "card_id": 21891,
-      "name": "Charmeleon - 169/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "169/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 54.79,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 245
-    },
-    {
       "card_id": 24300,
       "name": "Latios Prism Star",
       "set_id": 5500088,
@@ -26115,6 +26067,18 @@
       "total_listings": 280
     },
     {
+      "card_id": 21891,
+      "name": "Charmeleon - 169/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "169/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 51.64,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 234
+    },
+    {
       "card_id": 19523,
       "name": "Welder (Full Art)",
       "set_id": 5500191,
@@ -26269,18 +26233,6 @@
       "market_price_usd": 51.3,
       "market_price_as_of": "2026-10-23",
       "total_listings": 31
-    },
-    {
-      "card_id": 21877,
-      "name": "Wartortle - 171/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "171/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.28,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 293
     },
     {
       "card_id": 6655,
@@ -26461,6 +26413,18 @@
       "market_price_usd": 50.8,
       "market_price_as_of": "2026-10-23",
       "total_listings": 33
+    },
+    {
+      "card_id": 21885,
+      "name": "Bulbasaur - 166/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "166/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 50.78,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 263
     },
     {
       "card_id": 16670,
@@ -28047,6 +28011,18 @@
       "total_listings": 80
     },
     {
+      "card_id": 21894,
+      "name": "Alakazam ex - 201/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "201/165",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 48.65,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 331
+    },
+    {
       "card_id": 34809,
       "name": "Wailord",
       "set_id": 5500078,
@@ -28153,6 +28129,18 @@
       "market_price_usd": 48.42,
       "market_price_as_of": "2026-11-16",
       "total_listings": 54
+    },
+    {
+      "card_id": 21871,
+      "name": "Pikachu - 173/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "173/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 48.38,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 266
     },
     {
       "card_id": 25751,
@@ -29509,6 +29497,18 @@
       "market_price_usd": 46.11,
       "market_price_as_of": "2026-10-28",
       "total_listings": 187
+    },
+    {
+      "card_id": 21892,
+      "name": "Psyduck - 175/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "175/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 46.06,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 263
     },
     {
       "card_id": 33211,
@@ -31369,6 +31369,18 @@
       "market_price_usd": 43.54,
       "market_price_as_of": "2026-11-18",
       "total_listings": 184
+    },
+    {
+      "card_id": 21877,
+      "name": "Wartortle - 171/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "171/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.53,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 256
     },
     {
       "card_id": 32668,
@@ -35727,18 +35739,6 @@
       "total_listings": 29
     },
     {
-      "card_id": 21886,
-      "name": "Ivysaur - 167/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "167/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.47,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 289
-    },
-    {
       "card_id": 37631,
       "name": "Pikachu (Blue Border)",
       "set_id": 5500165,
@@ -36015,18 +36015,6 @@
       "total_listings": 143
     },
     {
-      "card_id": 21897,
-      "name": "Charizard ex - 183/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "183/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.19,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 294
-    },
-    {
       "card_id": 37858,
       "name": "Flygon - 016 [Staff]",
       "set_id": 5500111,
@@ -36301,18 +36289,6 @@
       "market_price_usd": 37.94,
       "market_price_as_of": "2026-11-12",
       "total_listings": 44
-    },
-    {
-      "card_id": 21890,
-      "name": "Dragonair - 181/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "181/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 37.9,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 271
     },
     {
       "card_id": 31590,
@@ -37767,6 +37743,18 @@
       "total_listings": 85
     },
     {
+      "card_id": 21886,
+      "name": "Ivysaur - 167/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "167/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 36.37,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 286
+    },
+    {
       "card_id": 23646,
       "name": "Raichu BREAK",
       "set_id": 5500195,
@@ -38547,6 +38535,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 21890,
+      "name": "Dragonair - 181/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "181/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 35.52,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 278
+    },
+    {
       "card_id": 22757,
       "name": "Mallow (Full Art)",
       "set_id": 5500036,
@@ -39219,18 +39219,6 @@
       "total_listings": 284
     },
     {
-      "card_id": 20434,
-      "name": "Cleffa - 202/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "202/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 34.88,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 248
-    },
-    {
       "card_id": 29208,
       "name": "Hitmonchan",
       "set_id": 5500008,
@@ -39277,18 +39265,6 @@
       "market_price_usd": 34.82,
       "market_price_as_of": "2026-11-04",
       "total_listings": 27
-    },
-    {
-      "card_id": 21864,
-      "name": "Poliwhirl - 176/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "176/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 34.81,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 302
     },
     {
       "card_id": 26589,
@@ -39709,18 +39685,6 @@
       "market_price_usd": 34.31,
       "market_price_as_of": "2026-11-25",
       "total_listings": 94
-    },
-    {
-      "card_id": 20442,
-      "name": "Charizard ex - 228/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "228/197",
-      "rarity": "Hyper Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 34.31,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 229
     },
     {
       "card_id": 36934,
@@ -41511,18 +41475,6 @@
       "total_listings": 164
     },
     {
-      "card_id": 20424,
-      "name": "Ninetales -199/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "199/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.55,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 283
-    },
-    {
       "card_id": 35301,
       "name": "Marshtomp - 024/100",
       "set_id": 5500227,
@@ -41797,6 +41749,18 @@
       "market_price_usd": 32.33,
       "market_price_as_of": "2026-11-22",
       "total_listings": 7
+    },
+    {
+      "card_id": 20442,
+      "name": "Charizard ex - 228/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "228/197",
+      "rarity": "Hyper Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.3,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 251
     },
     {
       "card_id": 33739,
@@ -42711,6 +42675,18 @@
       "total_listings": 4
     },
     {
+      "card_id": 21864,
+      "name": "Poliwhirl - 176/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "176/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.41,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 287
+    },
+    {
       "card_id": 36871,
       "name": "Zapdos (30)",
       "set_id": 5500054,
@@ -42769,6 +42745,18 @@
       "market_price_usd": 31.33,
       "market_price_as_of": "2026-11-12",
       "total_listings": 89
+    },
+    {
+      "card_id": 20424,
+      "name": "Ninetales -199/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "199/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.31,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 305
     },
     {
       "card_id": 35085,
@@ -44019,6 +44007,18 @@
       "total_listings": 61
     },
     {
+      "card_id": 21883,
+      "name": "Mew ex - 193/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "193/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.15,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 208
+    },
+    {
       "card_id": 18471,
       "name": "Miraidon - 092 (Prerelease) [Staff]",
       "set_id": 5500070,
@@ -44713,6 +44713,18 @@
       "market_price_usd": 29.84,
       "market_price_as_of": "2026-11-18",
       "total_listings": 295
+    },
+    {
+      "card_id": 21897,
+      "name": "Charizard ex - 183/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "183/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 29.83,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 270
     },
     {
       "card_id": 31505,
@@ -46491,18 +46503,6 @@
       "total_listings": 7
     },
     {
-      "card_id": 21883,
-      "name": "Mew ex - 193/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "193/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 28.2,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 255
-    },
-    {
       "card_id": 34639,
       "name": "Chinchou - 56/101",
       "set_id": 5500231,
@@ -47509,6 +47509,18 @@
       "market_price_usd": 27.38,
       "market_price_as_of": "2026-10-14",
       "total_listings": 177
+    },
+    {
+      "card_id": 20434,
+      "name": "Cleffa - 202/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "202/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 27.38,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 291
     },
     {
       "card_id": 33776,
@@ -49393,6 +49405,18 @@
       "market_price_usd": 26.1,
       "market_price_as_of": "2026-10-31",
       "total_listings": 70
+    },
+    {
+      "card_id": 2298834,
+      "name": "Reshiram ex - 020/086 (Great Ball League)",
+      "set_id": 5500237,
+      "set_name": "Southeast Asia Exclusives",
+      "number": "020/086",
+      "rarity": "Double Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 26.1,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 3
     },
     {
       "card_id": 38390,
@@ -52071,18 +52095,6 @@
       "total_listings": 320
     },
     {
-      "card_id": 21853,
-      "name": "Mew ex - 205/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "205/165",
-      "rarity": "Hyper Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.28,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 278
-    },
-    {
       "card_id": 15342,
       "name": "Umbreon GX - SM36",
       "set_id": 5500069,
@@ -52753,18 +52765,6 @@
       "market_price_usd": 23.75,
       "market_price_as_of": "2026-11-23",
       "total_listings": 27
-    },
-    {
-      "card_id": 21862,
-      "name": "Mew ex - 205/165 (151 Metal Card)",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "205/165",
-      "rarity": "Double Rare",
-      "printing": "Normal",
-      "market_price_usd": 23.74,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 219
     },
     {
       "card_id": 32643,
@@ -54337,6 +54337,18 @@
       "market_price_usd": 22.75,
       "market_price_as_of": "2026-11-11",
       "total_listings": 148
+    },
+    {
+      "card_id": 21853,
+      "name": "Mew ex - 205/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "205/165",
+      "rarity": "Hyper Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.73,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 237
     },
     {
       "card_id": 34634,
@@ -56079,18 +56091,6 @@
       "total_listings": 66
     },
     {
-      "card_id": 20464,
-      "name": "Charizard ex - 215/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "215/197",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.54,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 186
-    },
-    {
       "card_id": 33665,
       "name": "Ralts - 68/109",
       "set_id": 5500228,
@@ -56595,6 +56595,18 @@
       "total_listings": 106
     },
     {
+      "card_id": 21862,
+      "name": "Mew ex - 205/165 (151 Metal Card)",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "205/165",
+      "rarity": "Double Rare",
+      "printing": "Normal",
+      "market_price_usd": 21.21,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 245
+    },
+    {
       "card_id": 26605,
       "name": "Pokemon Reversal",
       "set_id": 5500166,
@@ -56893,18 +56905,6 @@
       "market_price_usd": 21.06,
       "market_price_as_of": "2026-10-26",
       "total_listings": 10
-    },
-    {
-      "card_id": 21857,
-      "name": "Machoke - 177/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "177/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.06,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 368
     },
     {
       "card_id": 38133,
@@ -59091,6 +59091,18 @@
       "total_listings": 114
     },
     {
+      "card_id": 2298980,
+      "name": "Colress's Tenacity - 057/064 (Ultra Ball League)",
+      "set_id": 5500237,
+      "set_name": "Southeast Asia Exclusives",
+      "number": "057/064",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 20.0,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 0
+    },
+    {
       "card_id": 27526,
       "name": "Turtwig",
       "set_id": 5500063,
@@ -59437,18 +59449,6 @@
       "market_price_usd": 19.98,
       "market_price_as_of": "2026-10-28",
       "total_listings": 153
-    },
-    {
-      "card_id": 21881,
-      "name": "Blastoise ex - 184/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "184/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.97,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 338
     },
     {
       "card_id": 30990,
@@ -62055,6 +62055,18 @@
       "total_listings": 275
     },
     {
+      "card_id": 20426,
+      "name": "Gloom - 198/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "198/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.76,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 365
+    },
+    {
       "card_id": 27794,
       "name": "Mega Charizard X ex - 109/094",
       "set_id": 5500152,
@@ -63915,18 +63927,6 @@
       "total_listings": 14
     },
     {
-      "card_id": 21858,
-      "name": "Nidoking - 174/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "174/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.94,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 333
-    },
-    {
       "card_id": 34652,
       "name": "Machop",
       "set_id": 5500231,
@@ -64551,18 +64551,6 @@
       "total_listings": 209
     },
     {
-      "card_id": 20426,
-      "name": "Gloom - 198/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "198/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.62,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 349
-    },
-    {
       "card_id": 34727,
       "name": "Indigo Plateau",
       "set_id": 5500078,
@@ -64813,6 +64801,18 @@
       "market_price_usd": 17.54,
       "market_price_as_of": "2026-11-02",
       "total_listings": 95
+    },
+    {
+      "card_id": 21881,
+      "name": "Blastoise ex - 184/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "184/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.53,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 310
     },
     {
       "card_id": 14672,
@@ -67191,6 +67191,18 @@
       "total_listings": 320
     },
     {
+      "card_id": 20464,
+      "name": "Charizard ex - 215/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "215/197",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.54,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 248
+    },
+    {
       "card_id": 30413,
       "name": "Gastrodon West Sea",
       "set_id": 5500082,
@@ -67213,18 +67225,6 @@
       "market_price_usd": 16.53,
       "market_price_as_of": "2026-11-25",
       "total_listings": 117
-    },
-    {
-      "card_id": 21867,
-      "name": "Caterpie - 172/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "172/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.53,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 333
     },
     {
       "card_id": 34614,
@@ -67669,6 +67669,18 @@
       "market_price_usd": 16.39,
       "market_price_as_of": "2026-10-27",
       "total_listings": 12
+    },
+    {
+      "card_id": 21857,
+      "name": "Machoke - 177/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "177/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.38,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 390
     },
     {
       "card_id": 19342,
@@ -68991,6 +69003,18 @@
       "total_listings": 235
     },
     {
+      "card_id": 21858,
+      "name": "Nidoking - 174/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "174/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.81,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 361
+    },
+    {
       "card_id": 33559,
       "name": "Silcoon",
       "set_id": 5500233,
@@ -69351,18 +69375,6 @@
       "total_listings": 14
     },
     {
-      "card_id": 21861,
-      "name": "Erika's Invitation - 203/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "203/165",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.69,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 352
-    },
-    {
       "card_id": 27857,
       "name": "Mega Sharpedo ex - 127/094",
       "set_id": 5500152,
@@ -69421,18 +69433,6 @@
       "market_price_usd": 15.68,
       "market_price_as_of": "2026-10-27",
       "total_listings": 33
-    },
-    {
-      "card_id": 20449,
-      "name": "Pidgeot ex - 225/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "225/197",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.67,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 349
     },
     {
       "card_id": 35960,
@@ -70153,6 +70153,18 @@
       "market_price_usd": 15.4,
       "market_price_as_of": "2026-10-26",
       "total_listings": 41
+    },
+    {
+      "card_id": 20449,
+      "name": "Pidgeot ex - 225/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "225/197",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.4,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 344
     },
     {
       "card_id": 31297,
@@ -73071,6 +73083,18 @@
       "total_listings": 120
     },
     {
+      "card_id": 21867,
+      "name": "Caterpie - 172/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "172/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.44,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 327
+    },
+    {
       "card_id": 24670,
       "name": "Salazzle GX (Secret)",
       "set_id": 5500119,
@@ -73177,18 +73201,6 @@
       "market_price_usd": 14.38,
       "market_price_as_of": "2026-10-23",
       "total_listings": 2
-    },
-    {
-      "card_id": 21893,
-      "name": "Ninetales ex - 186/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "186/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.38,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 297
     },
     {
       "card_id": 25073,
@@ -74029,30 +74041,6 @@
       "market_price_usd": 14.1,
       "market_price_as_of": "2026-10-22",
       "total_listings": 142
-    },
-    {
-      "card_id": 21833,
-      "name": "Giovanni's Charisma - 204/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "204/165",
-      "rarity": "Special Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.1,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 356
-    },
-    {
-      "card_id": 21850,
-      "name": "Tangela - 178/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "178/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.1,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 344
     },
     {
       "card_id": 35030,
@@ -75447,6 +75435,18 @@
       "total_listings": 15
     },
     {
+      "card_id": 21833,
+      "name": "Giovanni's Charisma - 204/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "204/165",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.59,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 354
+    },
+    {
       "card_id": 31848,
       "name": "Ultimate Zone",
       "set_id": 5500096,
@@ -75735,18 +75735,6 @@
       "total_listings": 94
     },
     {
-      "card_id": 21889,
-      "name": "Venusaur ex - 182/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "182/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.49,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 363
-    },
-    {
       "card_id": 31407,
       "name": "Ditto VMAX",
       "set_id": 5500042,
@@ -75937,18 +75925,6 @@
       "market_price_usd": 13.43,
       "market_price_as_of": "2026-10-27",
       "total_listings": 67
-    },
-    {
-      "card_id": 20419,
-      "name": "Scizor - 205/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "205/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.42,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 412
     },
     {
       "card_id": 30246,
@@ -78471,6 +78447,18 @@
       "total_listings": 28
     },
     {
+      "card_id": 21861,
+      "name": "Erika's Invitation - 203/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "203/165",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.59,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 363
+    },
+    {
       "card_id": 26667,
       "name": "Alakazam EX",
       "set_id": 5500169,
@@ -79059,18 +79047,6 @@
       "total_listings": 201
     },
     {
-      "card_id": 21852,
-      "name": "Mr. Mime - 179/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "179/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.43,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 356
-    },
-    {
       "card_id": 28501,
       "name": "Yanmega",
       "set_id": 5500113,
@@ -79611,6 +79587,18 @@
       "total_listings": 91
     },
     {
+      "card_id": 21893,
+      "name": "Ninetales ex - 186/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "186/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.27,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 321
+    },
+    {
       "card_id": 26540,
       "name": "Energy Removal 2",
       "set_id": 5500166,
@@ -79657,6 +79645,18 @@
       "market_price_usd": 12.26,
       "market_price_as_of": "2026-10-31",
       "total_listings": 22
+    },
+    {
+      "card_id": 21852,
+      "name": "Mr. Mime - 179/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "179/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.26,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 370
     },
     {
       "card_id": 38135,
@@ -79933,18 +79933,6 @@
       "market_price_usd": 12.16,
       "market_price_as_of": "2026-10-12",
       "total_listings": 3
-    },
-    {
-      "card_id": 21848,
-      "name": "Omanyte - 180/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "180/165",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.16,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 386
     },
     {
       "card_id": 26296,
@@ -80425,18 +80413,6 @@
       "market_price_usd": 12.01,
       "market_price_as_of": "2026-11-25",
       "total_listings": 38
-    },
-    {
-      "card_id": 20421,
-      "name": "Pidgey - 207/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "207/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.01,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 369
     },
     {
       "card_id": 28741,
@@ -82719,6 +82695,18 @@
       "total_listings": 83
     },
     {
+      "card_id": 21889,
+      "name": "Venusaur ex - 182/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "182/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.41,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 380
+    },
+    {
       "card_id": 26583,
       "name": "Multi Technical Machine 01",
       "set_id": 5500166,
@@ -83487,6 +83475,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 21850,
+      "name": "Tangela - 178/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "178/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.17,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 385
+    },
+    {
       "card_id": 29373,
       "name": "Blaine's Growlithe",
       "set_id": 5500085,
@@ -83739,6 +83739,18 @@
       "total_listings": 189
     },
     {
+      "card_id": 20421,
+      "name": "Pidgey - 207/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "207/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.09,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 354
+    },
+    {
       "card_id": 19649,
       "name": "Pupitar",
       "set_id": 5500141,
@@ -83749,6 +83761,18 @@
       "market_price_usd": 11.08,
       "market_price_as_of": "2026-10-23",
       "total_listings": 78
+    },
+    {
+      "card_id": 21848,
+      "name": "Omanyte - 180/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "180/165",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.08,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 368
     },
     {
       "card_id": 30467,
@@ -84843,18 +84867,6 @@
       "total_listings": 128
     },
     {
-      "card_id": 20433,
-      "name": "Pidgeotto - 208/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "208/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.8,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 337
-    },
-    {
       "card_id": 29917,
       "name": "No Removal Gym",
       "set_id": 5500157,
@@ -85059,18 +85071,6 @@
       "total_listings": 208
     },
     {
-      "card_id": 20432,
-      "name": "Houndour - 204/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "204/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.75,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 304
-    },
-    {
       "card_id": 22690,
       "name": "Mimikyu",
       "set_id": 5500036,
@@ -85189,6 +85189,18 @@
       "market_price_usd": 10.73,
       "market_price_as_of": "2026-10-27",
       "total_listings": 16
+    },
+    {
+      "card_id": 20419,
+      "name": "Scizor - 205/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "205/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.72,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 412
     },
     {
       "card_id": 32257,
@@ -85575,18 +85587,6 @@
       "total_listings": 141
     },
     {
-      "card_id": 38668,
-      "name": "Pikachu",
-      "set_id": 5500033,
-      "set_name": "McDonald's Promos 2023",
-      "number": "006/015",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 10.63,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 186
-    },
-    {
       "card_id": 2065,
       "name": "Ninetales - 2019 (Kaya Lichtleitner)",
       "set_id": 5500029,
@@ -85825,6 +85825,18 @@
       "market_price_usd": 10.56,
       "market_price_as_of": "2026-10-24",
       "total_listings": 17
+    },
+    {
+      "card_id": 20413,
+      "name": "Lechonk - 209/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "209/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.55,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 365
     },
     {
       "card_id": 24132,
@@ -86391,18 +86403,6 @@
       "total_listings": 84
     },
     {
-      "card_id": 21875,
-      "name": "Zapdos ex - 192/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "192/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.38,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 341
-    },
-    {
       "card_id": 31043,
       "name": "Unown [I]",
       "set_id": 5500046,
@@ -86845,18 +86845,6 @@
       "market_price_usd": 10.29,
       "market_price_as_of": "2026-10-23",
       "total_listings": 9
-    },
-    {
-      "card_id": 20413,
-      "name": "Lechonk - 209/197",
-      "set_id": 5500138,
-      "set_name": "SV03: Obsidian Flames",
-      "number": "209/197",
-      "rarity": "Illustration Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.28,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 336
     },
     {
       "card_id": 36042,
@@ -89379,6 +89367,18 @@
       "total_listings": 67
     },
     {
+      "card_id": 20432,
+      "name": "Houndour - 204/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "204/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.76,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 350
+    },
+    {
       "card_id": 2991,
       "name": "Tauros - 2008 (Dylan Lefavour)",
       "set_id": 5500029,
@@ -90253,18 +90253,6 @@
       "market_price_usd": 9.54,
       "market_price_as_of": "2026-10-26",
       "total_listings": 19
-    },
-    {
-      "card_id": 21880,
-      "name": "Alakazam ex - 188/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "188/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.54,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 382
     },
     {
       "card_id": 29437,
@@ -92223,6 +92211,18 @@
       "total_listings": 156
     },
     {
+      "card_id": 38668,
+      "name": "Pikachu",
+      "set_id": 5500033,
+      "set_name": "McDonald's Promos 2023",
+      "number": "006/015",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 9.12,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 173
+    },
+    {
       "card_id": 28399,
       "name": "Starmie",
       "set_id": 5500113,
@@ -92991,6 +92991,18 @@
       "total_listings": 109
     },
     {
+      "card_id": 20433,
+      "name": "Pidgeotto - 208/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "208/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.98,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 370
+    },
+    {
       "card_id": 20778,
       "name": "Shiftry - 163/162",
       "set_id": 5500066,
@@ -93639,6 +93651,18 @@
       "total_listings": 36
     },
     {
+      "card_id": 21689,
+      "name": "Gengar",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "094/165",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.85,
+      "market_price_as_of": "2026-11-28",
+      "total_listings": 711
+    },
+    {
       "card_id": 32967,
       "name": "Poke Kid (Full Art)",
       "set_id": 5500175,
@@ -93697,6 +93721,18 @@
       "market_price_usd": 8.84,
       "market_price_as_of": "2026-11-27",
       "total_listings": 223
+    },
+    {
+      "card_id": 21875,
+      "name": "Zapdos ex - 192/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "192/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.84,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 363
     },
     {
       "card_id": 26551,
@@ -94731,18 +94767,6 @@
       "total_listings": 104
     },
     {
-      "card_id": 21689,
-      "name": "Gengar",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "094/165",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.64,
-      "market_price_as_of": "2026-10-12",
-      "total_listings": 728
-    },
-    {
       "card_id": 28668,
       "name": "Joltik",
       "set_id": 5500155,
@@ -95533,6 +95557,18 @@
       "market_price_usd": 8.49,
       "market_price_as_of": "2026-10-15",
       "total_listings": 196
+    },
+    {
+      "card_id": 21880,
+      "name": "Alakazam ex - 188/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "188/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.48,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 391
     },
     {
       "card_id": 29811,
@@ -97335,6 +97371,18 @@
       "total_listings": 141
     },
     {
+      "card_id": 21711,
+      "name": "Charizard ex - 006/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "006/165",
+      "rarity": "Double Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.1,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 551
+    },
+    {
       "card_id": 23250,
       "name": "Corviknight V (Full Art)",
       "set_id": 5500041,
@@ -98365,18 +98413,6 @@
       "market_price_usd": 7.94,
       "market_price_as_of": "2026-10-31",
       "total_listings": 17
-    },
-    {
-      "card_id": 21711,
-      "name": "Charizard ex - 006/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "006/165",
-      "rarity": "Double Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.94,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 494
     },
     {
       "card_id": 22691,
@@ -101943,18 +101979,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 21703,
-      "name": "Mew ex - 151/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "151/165",
-      "rarity": "Double Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.27,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 682
-    },
-    {
       "card_id": 32499,
       "name": "Garbodor",
       "set_id": 5500207,
@@ -101989,18 +102013,6 @@
       "market_price_usd": 7.26,
       "market_price_as_of": "2026-11-23",
       "total_listings": 259
-    },
-    {
-      "card_id": 21884,
-      "name": "Arbok ex - 185/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "185/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.26,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 435
     },
     {
       "card_id": 28251,
@@ -103383,6 +103395,18 @@
       "total_listings": 242
     },
     {
+      "card_id": 21882,
+      "name": "Wigglytuff ex - 187/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "187/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.01,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 379
+    },
+    {
       "card_id": 24876,
       "name": "Escape Board (Secret Rare)",
       "set_id": 5500013,
@@ -103561,18 +103585,6 @@
       "market_price_usd": 6.99,
       "market_price_as_of": "2026-11-26",
       "total_listings": 370
-    },
-    {
-      "card_id": 21882,
-      "name": "Wigglytuff ex - 187/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "187/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.99,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 340
     },
     {
       "card_id": 24777,
@@ -107583,6 +107595,18 @@
       "total_listings": 91
     },
     {
+      "card_id": 21854,
+      "name": "Erika's Invitation - 196/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "196/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.4,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 429
+    },
+    {
       "card_id": 30760,
       "name": "Houndour",
       "set_id": 5500184,
@@ -110283,18 +110307,6 @@
       "total_listings": 192
     },
     {
-      "card_id": 21876,
-      "name": "Kangaskhan ex - 190/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "190/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.06,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 440
-    },
-    {
       "card_id": 32422,
       "name": "Kyurem",
       "set_id": 5500189,
@@ -110535,6 +110547,18 @@
       "total_listings": 291
     },
     {
+      "card_id": 21703,
+      "name": "Mew ex - 151/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "151/165",
+      "rarity": "Double Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.03,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 696
+    },
+    {
       "card_id": 31393,
       "name": "Eternatus V",
       "set_id": 5500042,
@@ -110737,18 +110761,6 @@
       "market_price_usd": 6.0,
       "market_price_as_of": "2026-10-23",
       "total_listings": 3
-    },
-    {
-      "card_id": 21854,
-      "name": "Erika's Invitation - 196/165",
-      "set_id": 5500171,
-      "set_name": "SV: Scarlet & Violet 151",
-      "number": "196/165",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.0,
-      "market_price_as_of": "2026-10-13",
-      "total_listings": 436
     },
     {
       "card_id": 27567,
@@ -114747,6 +114759,18 @@
       "total_listings": 357
     },
     {
+      "card_id": 21876,
+      "name": "Kangaskhan ex - 190/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "190/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.54,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 453
+    },
+    {
       "card_id": 24129,
       "name": "Friends in Hisui (Full Art)",
       "set_id": 5500217,
@@ -115345,6 +115369,18 @@
       "market_price_usd": 5.47,
       "market_price_as_of": "2026-10-16",
       "total_listings": 142
+    },
+    {
+      "card_id": 20456,
+      "name": "Eiscue ex - 222/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "222/197",
+      "rarity": "Special Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.47,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 248
     },
     {
       "card_id": 25558,
@@ -118203,6 +118239,18 @@
       "total_listings": 359
     },
     {
+      "card_id": 21884,
+      "name": "Arbok ex - 185/165",
+      "set_id": 5500171,
+      "set_name": "SV: Scarlet & Violet 151",
+      "number": "185/165",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.17,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 453
+    },
+    {
       "card_id": 23440,
       "name": "Mega Gardevoir ex - 159/132",
       "set_id": 5500179,
@@ -118837,6 +118885,18 @@
       "market_price_usd": 5.11,
       "market_price_as_of": "2026-10-20",
       "total_listings": 138
+    },
+    {
+      "card_id": 20446,
+      "name": "Larvitar - 203/197",
+      "set_id": 5500138,
+      "set_name": "SV03: Obsidian Flames",
+      "number": "203/197",
+      "rarity": "Illustration Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.11,
+      "market_price_as_of": "2026-11-29",
+      "total_listings": 408
     },
     {
       "card_id": 21356,
