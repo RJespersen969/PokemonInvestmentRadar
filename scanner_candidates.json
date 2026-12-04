@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-03T09:18:31.678690+00:00",
+  "generated_at": "2026-12-04T16:15:26.367047+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 50,
+  "next_set_index": 55,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 8,
-  "total_candidates": 10045,
-  "cards_with_price_history": 28426,
+  "api_calls": 13,
+  "total_candidates": 10048,
+  "cards_with_price_history": 28439,
   "candidates": [
     {
       "card_id": 20118,
@@ -793,18 +793,6 @@
       "market_price_usd": 191.99,
       "market_price_as_of": "2026-12-02",
       "total_listings": 12
-    },
-    {
-      "card_id": 21380,
-      "name": "Machamp V (Alternate Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "172/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 191.87,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 65
     },
     {
       "card_id": 34868,
@@ -1789,6 +1777,18 @@
       "market_price_usd": 176.66,
       "market_price_as_of": "2026-11-11",
       "total_listings": 19
+    },
+    {
+      "card_id": 21380,
+      "name": "Machamp V (Alternate Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "172/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 176.6,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 71
     },
     {
       "card_id": 22378,
@@ -10203,18 +10203,6 @@
       "total_listings": 16
     },
     {
-      "card_id": 15145,
-      "name": "Mew V (Alternate Full Art)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "251/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 102.48,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 88
-    },
-    {
       "card_id": 16734,
       "name": "Naganadel & Guzzlord GX (Alternate Full Art)",
       "set_id": 5500206,
@@ -11691,18 +11679,6 @@
       "total_listings": 43
     },
     {
-      "card_id": 38154,
-      "name": "Umbreon VMAX",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG23/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 96.74,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 129
-    },
-    {
       "card_id": 28180,
       "name": "Slowking",
       "set_id": 5500232,
@@ -11965,18 +11941,6 @@
       "market_price_usd": 95.56,
       "market_price_as_of": "2026-10-25",
       "total_listings": 22
-    },
-    {
-      "card_id": 15121,
-      "name": "Mew VMAX (Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "268/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 95.53,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 65
     },
     {
       "card_id": 26063,
@@ -12361,6 +12325,18 @@
       "market_price_usd": 93.46,
       "market_price_as_of": "2026-10-31",
       "total_listings": 25
+    },
+    {
+      "card_id": 15145,
+      "name": "Mew V (Alternate Full Art)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "251/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 93.43,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 106
     },
     {
       "card_id": 29140,
@@ -13587,6 +13563,18 @@
       "total_listings": 187
     },
     {
+      "card_id": 21287,
+      "name": "Origin Forme Palkia V (Alternate Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "167/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 88.05,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 75
+    },
+    {
       "card_id": 34609,
       "name": "Jigglypuff",
       "set_id": 5500231,
@@ -13669,6 +13657,18 @@
       "market_price_usd": 87.49,
       "market_price_as_of": "2026-11-16",
       "total_listings": 27
+    },
+    {
+      "card_id": 15121,
+      "name": "Mew VMAX (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "268/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 87.48,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 63
     },
     {
       "card_id": 33798,
@@ -14475,18 +14475,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 21287,
-      "name": "Origin Forme Palkia V (Alternate Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "167/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 83.41,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 81
-    },
-    {
       "card_id": 19402,
       "name": "Snorlax",
       "set_id": 5500191,
@@ -14545,6 +14533,18 @@
       "market_price_usd": 83.24,
       "market_price_as_of": "2026-11-17",
       "total_listings": 204
+    },
+    {
+      "card_id": 38155,
+      "name": "Mimikyu V",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG16/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 83.15,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 73
     },
     {
       "card_id": 33944,
@@ -14655,18 +14655,6 @@
       "total_listings": 142
     },
     {
-      "card_id": 38155,
-      "name": "Mimikyu V",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG16/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.54,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 104
-    },
-    {
       "card_id": 28067,
       "name": "Quagsire",
       "set_id": 5500232,
@@ -14773,18 +14761,6 @@
       "market_price_usd": 82.08,
       "market_price_as_of": "2026-12-02",
       "total_listings": 9
-    },
-    {
-      "card_id": 14938,
-      "name": "Celebi V (Alternate Full Art)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "245/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.02,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 104
     },
     {
       "card_id": 26090,
@@ -15133,6 +15109,18 @@
       "market_price_usd": 80.84,
       "market_price_as_of": "2026-11-07",
       "total_listings": 13
+    },
+    {
+      "card_id": 38154,
+      "name": "Umbreon VMAX",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG23/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 80.84,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 125
     },
     {
       "card_id": 32038,
@@ -17403,18 +17391,6 @@
       "total_listings": 16
     },
     {
-      "card_id": 38160,
-      "name": "Mimikyu VMAX",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG17/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 73.76,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 99
-    },
-    {
       "card_id": 34940,
       "name": "Palkia",
       "set_id": 5500174,
@@ -17631,18 +17607,6 @@
       "total_listings": 37
     },
     {
-      "card_id": 21291,
-      "name": "Beedrill V (Alternate Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "161/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 73.22,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 103
-    },
-    {
       "card_id": 32632,
       "name": "Mightyena (Delta Species)",
       "set_id": 5500234,
@@ -17677,18 +17641,6 @@
       "market_price_usd": 73.15,
       "market_price_as_of": "2026-11-09",
       "total_listings": 20
-    },
-    {
-      "card_id": 38159,
-      "name": "Sylveon V",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG14/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 73.13,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 120
     },
     {
       "card_id": 20107,
@@ -17857,6 +17809,18 @@
       "market_price_usd": 72.48,
       "market_price_as_of": "2026-10-18",
       "total_listings": 83
+    },
+    {
+      "card_id": 14938,
+      "name": "Celebi V (Alternate Full Art)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "245/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 72.34,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 113
     },
     {
       "card_id": 32278,
@@ -18181,18 +18145,6 @@
       "market_price_usd": 71.12,
       "market_price_as_of": "2026-11-17",
       "total_listings": 153
-    },
-    {
-      "card_id": 38148,
-      "name": "Umbreon V",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG22/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 71.1,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 120
     },
     {
       "card_id": 36120,
@@ -19227,6 +19179,18 @@
       "total_listings": 127
     },
     {
+      "card_id": 21291,
+      "name": "Beedrill V (Alternate Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "161/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 67.76,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 100
+    },
+    {
       "card_id": 36946,
       "name": "Toxicroak G - DP41",
       "set_id": 5500116,
@@ -19731,6 +19695,18 @@
       "total_listings": 77
     },
     {
+      "card_id": 38159,
+      "name": "Sylveon V",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG14/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 66.18,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 131
+    },
+    {
       "card_id": 7203,
       "name": "Lillie's Clefairy ex - 280/217",
       "set_id": 5500112,
@@ -19777,18 +19753,6 @@
       "market_price_usd": 66.07,
       "market_price_as_of": "2026-10-18",
       "total_listings": 74
-    },
-    {
-      "card_id": 23008,
-      "name": "Charizard VSTAR (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "174/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 66.04,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 132
     },
     {
       "card_id": 27511,
@@ -20017,18 +19981,6 @@
       "market_price_usd": 65.55,
       "market_price_as_of": "2026-10-23",
       "total_listings": 31
-    },
-    {
-      "card_id": 38145,
-      "name": "Sylveon VMAX",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG15/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 65.54,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 106
     },
     {
       "card_id": 31255,
@@ -20533,6 +20485,18 @@
       "market_price_usd": 64.45,
       "market_price_as_of": "2026-10-26",
       "total_listings": 201
+    },
+    {
+      "card_id": 38160,
+      "name": "Mimikyu VMAX",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG17/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 64.41,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 81
     },
     {
       "card_id": 38505,
@@ -21687,18 +21651,6 @@
       "total_listings": 18
     },
     {
-      "card_id": 21361,
-      "name": "Origin Forme Dialga V (Alternate Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "177/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 61.21,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 103
-    },
-    {
       "card_id": 33841,
       "name": "Charmander",
       "set_id": 5500229,
@@ -22107,18 +22059,6 @@
       "total_listings": 3
     },
     {
-      "card_id": 23005,
-      "name": "Arceus V (Alternate Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "166/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 60.17,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 102
-    },
-    {
       "card_id": 14749,
       "name": "Eevee GX - SM174",
       "set_id": 5500076,
@@ -22479,6 +22419,18 @@
       "total_listings": 111
     },
     {
+      "card_id": 38148,
+      "name": "Umbreon V",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG22/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 59.71,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 135
+    },
+    {
       "card_id": 14204,
       "name": "Decidueye - SWSH035 (Prerelease) [Staff]",
       "set_id": 5500149,
@@ -22489,6 +22441,18 @@
       "market_price_usd": 59.68,
       "market_price_as_of": "2026-10-21",
       "total_listings": 8
+    },
+    {
+      "card_id": 23008,
+      "name": "Charizard VSTAR (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "174/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 59.66,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 82
     },
     {
       "card_id": 31803,
@@ -23547,6 +23511,18 @@
       "total_listings": 52
     },
     {
+      "card_id": 38145,
+      "name": "Sylveon VMAX",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG15/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 57.45,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 111
+    },
+    {
       "card_id": 24837,
       "name": "Mars (Full Art)",
       "set_id": 5500013,
@@ -23677,6 +23653,18 @@
       "market_price_usd": 57.15,
       "market_price_as_of": "2026-10-25",
       "total_listings": 24
+    },
+    {
+      "card_id": 21361,
+      "name": "Origin Forme Dialga V (Alternate Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "177/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 57.11,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 116
     },
     {
       "card_id": 4637,
@@ -25693,6 +25681,18 @@
       "market_price_usd": 52.45,
       "market_price_as_of": "2026-10-22",
       "total_listings": 38
+    },
+    {
+      "card_id": 23005,
+      "name": "Arceus V (Alternate Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "166/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 52.45,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 117
     },
     {
       "card_id": 30555,
@@ -29595,6 +29595,18 @@
       "total_listings": 56
     },
     {
+      "card_id": 15037,
+      "name": "Mew V (Full Art)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "250/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 45.88,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 34
+    },
+    {
       "card_id": 14197,
       "name": "Arctozolt - SWSH036 (Prerelease) [Staff]",
       "set_id": 5500149,
@@ -32967,18 +32979,6 @@
       "total_listings": 26
     },
     {
-      "card_id": 14891,
-      "name": "Gengar VMAX",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "157/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 41.07,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 215
-    },
-    {
       "card_id": 19782,
       "name": "Tyranitar GX (Full Art)",
       "set_id": 5500141,
@@ -34309,6 +34309,18 @@
       "market_price_usd": 39.83,
       "market_price_as_of": "2026-11-01",
       "total_listings": 96
+    },
+    {
+      "card_id": 14891,
+      "name": "Gengar VMAX",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "157/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 39.82,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 236
     },
     {
       "card_id": 34862,
@@ -38367,18 +38379,6 @@
       "total_listings": 18
     },
     {
-      "card_id": 21367,
-      "name": "Hisuian Sneasler V (Alternate Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "175/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 35.69,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 69
-    },
-    {
       "card_id": 36950,
       "name": "Kirlia - 53/132 (Prerelease)",
       "set_id": 5500116,
@@ -40057,18 +40057,6 @@
       "market_price_usd": 34.04,
       "market_price_as_of": "2026-11-14",
       "total_listings": 49
-    },
-    {
-      "card_id": 15037,
-      "name": "Mew V (Full Art)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "250/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 34.03,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 68
     },
     {
       "card_id": 28157,
@@ -41931,6 +41919,18 @@
       "total_listings": 64
     },
     {
+      "card_id": 23001,
+      "name": "Charizard V (Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "153/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.14,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 123
+    },
+    {
       "card_id": 29374,
       "name": "Misty's Psyduck",
       "set_id": 5500085,
@@ -41941,18 +41941,6 @@
       "market_price_usd": 32.11,
       "market_price_as_of": "2026-11-17",
       "total_listings": 166
-    },
-    {
-      "card_id": 23001,
-      "name": "Charizard V (Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "153/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.1,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 139
     },
     {
       "card_id": 34820,
@@ -42409,6 +42397,18 @@
       "market_price_usd": 31.69,
       "market_price_as_of": "2026-11-11",
       "total_listings": 46
+    },
+    {
+      "card_id": 21367,
+      "name": "Hisuian Sneasler V (Alternate Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "175/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.67,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 69
     },
     {
       "card_id": 36154,
@@ -44533,6 +44533,18 @@
       "market_price_usd": 29.98,
       "market_price_as_of": "2026-10-27",
       "total_listings": 10
+    },
+    {
+      "card_id": 15001,
+      "name": "Genesect V (Alternate Full Art)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "255/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 29.97,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 100
     },
     {
       "card_id": 2158854,
@@ -48159,6 +48171,18 @@
       "total_listings": 12
     },
     {
+      "card_id": 21274,
+      "name": "Hisuian Lilligant V (Alternate Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "163/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 26.99,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 58
+    },
+    {
       "card_id": 33965,
       "name": "Snorunt",
       "set_id": 5500222,
@@ -48337,18 +48361,6 @@
       "market_price_usd": 26.83,
       "market_price_as_of": "2026-10-25",
       "total_listings": 45
-    },
-    {
-      "card_id": 21274,
-      "name": "Hisuian Lilligant V (Alternate Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "163/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.82,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 80
     },
     {
       "card_id": 17523,
@@ -49239,18 +49251,6 @@
       "total_listings": 48
     },
     {
-      "card_id": 15115,
-      "name": "Inteleon VMAX (Alternate Art Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "266/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.18,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 113
-    },
-    {
       "card_id": 33761,
       "name": "Raticate",
       "set_id": 5500007,
@@ -49755,18 +49755,6 @@
       "total_listings": 144
     },
     {
-      "card_id": 23003,
-      "name": "Pikachu V (Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "157/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.79,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 139
-    },
-    {
       "card_id": 34745,
       "name": "Banette",
       "set_id": 5500078,
@@ -49921,18 +49909,6 @@
       "market_price_usd": 25.69,
       "market_price_as_of": "2026-11-17",
       "total_listings": 327
-    },
-    {
-      "card_id": 15001,
-      "name": "Genesect V (Alternate Full Art)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "255/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.68,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 128
     },
     {
       "card_id": 14793,
@@ -50799,18 +50775,6 @@
       "total_listings": 76
     },
     {
-      "card_id": 21319,
-      "name": "Jirachi V (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "170/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.08,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 68
-    },
-    {
       "card_id": 24884,
       "name": "Dusk Mane Necrozma GX (Secret Rare)",
       "set_id": 5500013,
@@ -50953,6 +50917,18 @@
       "market_price_usd": 25.01,
       "market_price_as_of": "2026-11-10",
       "total_listings": 65
+    },
+    {
+      "card_id": 15115,
+      "name": "Inteleon VMAX (Alternate Art Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "266/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.0,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 126
     },
     {
       "card_id": 15438,
@@ -52599,6 +52575,18 @@
       "total_listings": 91
     },
     {
+      "card_id": 21319,
+      "name": "Jirachi V (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "170/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.92,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 63
+    },
+    {
       "card_id": 12762,
       "name": "Typhlosion - 32/123 (Cracked Ice Holo)",
       "set_id": 5500101,
@@ -53343,6 +53331,18 @@
       "total_listings": 83
     },
     {
+      "card_id": 38132,
+      "name": "Vaporeon",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG02/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.36,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 273
+    },
+    {
       "card_id": 29412,
       "name": "Giovanni's Meowth (43)",
       "set_id": 5500085,
@@ -53931,18 +53931,6 @@
       "total_listings": 34
     },
     {
-      "card_id": 38132,
-      "name": "Vaporeon",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG02/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.01,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 267
-    },
-    {
       "card_id": 6388,
       "name": "Klefki - 66/119 (Pokemon League) [2nd Place]",
       "set_id": 5500087,
@@ -54013,6 +54001,18 @@
       "market_price_usd": 22.98,
       "market_price_as_of": "2026-10-26",
       "total_listings": 90
+    },
+    {
+      "card_id": 23003,
+      "name": "Pikachu V (Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "157/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.98,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 127
     },
     {
       "card_id": 23607,
@@ -55443,18 +55443,6 @@
       "total_listings": 73
     },
     {
-      "card_id": 23062,
-      "name": "Galarian Moltres V (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "183/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.96,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 111
-    },
-    {
       "card_id": 2133574,
       "name": "Charmander - 038",
       "set_id": 5500111,
@@ -56869,18 +56857,6 @@
       "market_price_usd": 21.06,
       "market_price_as_of": "2026-10-26",
       "total_listings": 10
-    },
-    {
-      "card_id": 38133,
-      "name": "Flareon",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG01/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.05,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 288
     },
     {
       "card_id": 14506,
@@ -59919,6 +59895,18 @@
       "total_listings": 100
     },
     {
+      "card_id": 38136,
+      "name": "Eevee",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG11/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.75,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 280
+    },
+    {
       "card_id": 38823,
       "name": "Inkay - 6/12",
       "set_id": 5500200,
@@ -59965,6 +59953,18 @@
       "market_price_usd": 19.74,
       "market_price_as_of": "2026-10-20",
       "total_listings": 291
+    },
+    {
+      "card_id": 38133,
+      "name": "Flareon",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG01/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.74,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 258
     },
     {
       "card_id": 668,
@@ -60505,6 +60505,18 @@
       "market_price_usd": 19.47,
       "market_price_as_of": "2026-11-01",
       "total_listings": 119
+    },
+    {
+      "card_id": 38141,
+      "name": "Jolteon",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG04/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.47,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 246
     },
     {
       "card_id": 33876,
@@ -62847,18 +62859,6 @@
       "total_listings": 78
     },
     {
-      "card_id": 23018,
-      "name": "Arceus VSTAR (Secret) (184)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "184/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.44,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 57
-    },
-    {
       "card_id": 29836,
       "name": "Sabrina's Slowbro",
       "set_id": 5500157,
@@ -63433,6 +63433,18 @@
       "market_price_usd": 18.17,
       "market_price_as_of": "2026-11-10",
       "total_listings": 139
+    },
+    {
+      "card_id": 23062,
+      "name": "Galarian Moltres V (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "183/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.16,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 131
     },
     {
       "card_id": 32796,
@@ -64323,6 +64335,18 @@
       "total_listings": 31
     },
     {
+      "card_id": 21369,
+      "name": "Hisuian Typhlosion VSTAR (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "193/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.76,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 50
+    },
+    {
       "card_id": 31770,
       "name": "Charmeleon",
       "set_id": 5500096,
@@ -64719,18 +64743,6 @@
       "total_listings": 179
     },
     {
-      "card_id": 38136,
-      "name": "Eevee",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG11/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.58,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 337
-    },
-    {
       "card_id": 14142,
       "name": "Cherrim - SWSH088 (Prerelease)",
       "set_id": 5500149,
@@ -64993,18 +65005,6 @@
       "market_price_usd": 17.47,
       "market_price_as_of": "2026-11-20",
       "total_listings": 56
-    },
-    {
-      "card_id": 21397,
-      "name": "Machamp VMAX (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "194/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.44,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 68
     },
     {
       "card_id": 26982,
@@ -65379,18 +65379,6 @@
       "total_listings": 43
     },
     {
-      "card_id": 38141,
-      "name": "Jolteon",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG04/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.3,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 311
-    },
-    {
       "card_id": 34789,
       "name": "Magmortar",
       "set_id": 5500078,
@@ -65485,6 +65473,18 @@
       "market_price_usd": 17.23,
       "market_price_as_of": "2026-11-20",
       "total_listings": 32
+    },
+    {
+      "card_id": 23018,
+      "name": "Arceus VSTAR (Secret) (184)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "184/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.22,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 89
     },
     {
       "card_id": 6281,
@@ -66337,6 +66337,18 @@
       "market_price_usd": 16.85,
       "market_price_as_of": "2026-10-27",
       "total_listings": 41
+    },
+    {
+      "card_id": 21397,
+      "name": "Machamp VMAX (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "194/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.84,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 84
     },
     {
       "card_id": 29900,
@@ -67455,18 +67467,6 @@
       "total_listings": 95
     },
     {
-      "card_id": 21389,
-      "name": "Origin Forme Dialga VSTAR - 198/189 (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "198/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.44,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 78
-    },
-    {
       "card_id": 33889,
       "name": "Medicham",
       "set_id": 5500229,
@@ -68079,18 +68079,6 @@
       "total_listings": 68
     },
     {
-      "card_id": 21369,
-      "name": "Hisuian Typhlosion VSTAR (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "193/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.17,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 40
-    },
-    {
       "card_id": 25574,
       "name": "Tentacool (Alpha)",
       "set_id": 5500118,
@@ -68101,6 +68089,18 @@
       "market_price_usd": 16.17,
       "market_price_as_of": "2026-10-30",
       "total_listings": 211
+    },
+    {
+      "card_id": 38135,
+      "name": "Zekrom",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG05/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.17,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 221
     },
     {
       "card_id": 100140393,
@@ -69351,18 +69351,6 @@
       "total_listings": 157
     },
     {
-      "card_id": 14885,
-      "name": "Mew VMAX",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "114/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.65,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 257
-    },
-    {
       "card_id": 31774,
       "name": "Luxio",
       "set_id": 5500096,
@@ -69673,18 +69661,6 @@
       "market_price_usd": 15.55,
       "market_price_as_of": "2026-10-23",
       "total_listings": 23
-    },
-    {
-      "card_id": 23030,
-      "name": "Galarian Zapdos V (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "182/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.55,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 116
     },
     {
       "card_id": 20824,
@@ -70227,18 +70203,6 @@
       "total_listings": 375
     },
     {
-      "card_id": 21394,
-      "name": "Origin Forme Palkia VSTAR (Secret) (192)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "192/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.29,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 73
-    },
-    {
       "card_id": 38252,
       "name": "Gardevoir",
       "set_id": 5500098,
@@ -70731,6 +70695,18 @@
       "total_listings": 146
     },
     {
+      "card_id": 23015,
+      "name": "Arceus VSTAR (Secret) (176)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "176/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.11,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 144
+    },
+    {
       "card_id": 35302,
       "name": "Castaway",
       "set_id": 5500227,
@@ -70779,6 +70755,18 @@
       "total_listings": 206
     },
     {
+      "card_id": 23030,
+      "name": "Galarian Zapdos V (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "182/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.09,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 130
+    },
+    {
       "card_id": 36205,
       "name": "Weavile",
       "set_id": 5500137,
@@ -70825,18 +70813,6 @@
       "market_price_usd": 15.07,
       "market_price_as_of": "2026-10-25",
       "total_listings": 26
-    },
-    {
-      "card_id": 23015,
-      "name": "Arceus VSTAR (Secret) (176)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "176/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.06,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 114
     },
     {
       "card_id": 31565,
@@ -70923,6 +70899,18 @@
       "total_listings": 135
     },
     {
+      "card_id": 21394,
+      "name": "Origin Forme Palkia VSTAR (Secret) (192)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "192/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.04,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 80
+    },
+    {
       "card_id": 33082,
       "name": "Houndoom",
       "set_id": 5500064,
@@ -70957,6 +70945,18 @@
       "market_price_usd": 15.03,
       "market_price_as_of": "2026-10-18",
       "total_listings": 112
+    },
+    {
+      "card_id": 21389,
+      "name": "Origin Forme Dialga VSTAR - 198/189 (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "198/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.03,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 76
     },
     {
       "card_id": 28360,
@@ -71703,18 +71703,6 @@
       "total_listings": 78
     },
     {
-      "card_id": 15122,
-      "name": "Chandelure VMAX (Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "265/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.85,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 30
-    },
-    {
       "card_id": 20039,
       "name": "Beheeyem BREAK - XY135",
       "set_id": 5500177,
@@ -72025,18 +72013,6 @@
       "market_price_usd": 14.74,
       "market_price_as_of": "2026-10-23",
       "total_listings": 149
-    },
-    {
-      "card_id": 23012,
-      "name": "Lumineon V (Alternate Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "156/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.74,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 108
     },
     {
       "card_id": 23604,
@@ -73047,6 +73023,18 @@
       "total_listings": 45
     },
     {
+      "card_id": 22936,
+      "name": "Mimikyu VMAX",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "069/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.4,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 155
+    },
+    {
       "card_id": 36463,
       "name": "Hitmontop (22)",
       "set_id": 5500105,
@@ -73213,6 +73201,18 @@
       "market_price_usd": 14.35,
       "market_price_as_of": "2026-10-24",
       "total_listings": 7
+    },
+    {
+      "card_id": 21375,
+      "name": "Origin Forme Dialga VSTAR - 210/189 (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "210/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.35,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 49
     },
     {
       "card_id": 38391,
@@ -73515,18 +73515,6 @@
       "total_listings": 282
     },
     {
-      "card_id": 38156,
-      "name": "Boltund V",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG13/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.24,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 160
-    },
-    {
       "card_id": 836,
       "name": "Radiant Greninja - 2022 (Rikuto Ohashi)",
       "set_id": 5500029,
@@ -73657,6 +73645,18 @@
       "market_price_usd": 14.19,
       "market_price_as_of": "2026-10-26",
       "total_listings": 44
+    },
+    {
+      "card_id": 14885,
+      "name": "Mew VMAX",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "114/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.19,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 247
     },
     {
       "card_id": 29384,
@@ -73969,18 +73969,6 @@
       "market_price_usd": 14.12,
       "market_price_as_of": "2026-10-28",
       "total_listings": 161
-    },
-    {
-      "card_id": 15008,
-      "name": "Greedent V (Alternate Full Art)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "257/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.11,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 138
     },
     {
       "card_id": 15754,
@@ -74691,18 +74679,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 22954,
-      "name": "Ultra Ball (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "186/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.89,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 207
-    },
-    {
       "card_id": 38265,
       "name": "Cinccino",
       "set_id": 5500098,
@@ -75109,6 +75085,18 @@
       "market_price_usd": 13.74,
       "market_price_as_of": "2026-11-16",
       "total_listings": 50
+    },
+    {
+      "card_id": 14884,
+      "name": "Gengar V",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "156/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.73,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 173
     },
     {
       "card_id": 35737,
@@ -75771,18 +75759,6 @@
       "total_listings": 53
     },
     {
-      "card_id": 22936,
-      "name": "Mimikyu VMAX",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "069/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.48,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 188
-    },
-    {
       "card_id": 27558,
       "name": "Crawdaunt G",
       "set_id": 5500063,
@@ -75889,6 +75865,18 @@
       "market_price_usd": 13.44,
       "market_price_as_of": "2026-11-06",
       "total_listings": 331
+    },
+    {
+      "card_id": 15008,
+      "name": "Greedent V (Alternate Full Art)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "257/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.43,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 114
     },
     {
       "card_id": 23847,
@@ -76155,6 +76143,18 @@
       "total_listings": 7
     },
     {
+      "card_id": 22954,
+      "name": "Ultra Ball (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "186/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.33,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 181
+    },
+    {
       "card_id": 15635,
       "name": "Quaquaval ex - 260/193",
       "set_id": 5500150,
@@ -76191,6 +76191,18 @@
       "total_listings": 9
     },
     {
+      "card_id": 23012,
+      "name": "Lumineon V (Alternate Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "156/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.31,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 116
+    },
+    {
       "card_id": 29648,
       "name": "Charizard GX - 9/68 (#60 Charizard Stamped)",
       "set_id": 5500131,
@@ -76213,18 +76225,6 @@
       "market_price_usd": 13.31,
       "market_price_as_of": "2026-10-25",
       "total_listings": 35
-    },
-    {
-      "card_id": 23044,
-      "name": "Galarian Articuno V (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "181/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.3,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 124
     },
     {
       "card_id": 24407,
@@ -76441,18 +76441,6 @@
       "market_price_usd": 13.24,
       "market_price_as_of": "2026-10-20",
       "total_listings": 57
-    },
-    {
-      "card_id": 21375,
-      "name": "Origin Forme Dialga VSTAR - 210/189 (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "210/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.24,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 75
     },
     {
       "card_id": 5571,
@@ -77029,6 +77017,18 @@
       "market_price_usd": 13.05,
       "market_price_as_of": "2026-10-23",
       "total_listings": 19
+    },
+    {
+      "card_id": 15122,
+      "name": "Chandelure VMAX (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "265/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.04,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 48
     },
     {
       "card_id": 15251,
@@ -77955,6 +77955,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 21301,
+      "name": "Origin Forme Palkia VSTAR (Secret) (208)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "208/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.77,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 54
+    },
+    {
       "card_id": 29169,
       "name": "Torterra",
       "set_id": 5500008,
@@ -78049,6 +78061,18 @@
       "market_price_usd": 12.74,
       "market_price_as_of": "2026-11-26",
       "total_listings": 263
+    },
+    {
+      "card_id": 23044,
+      "name": "Galarian Articuno V (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "181/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.74,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 104
     },
     {
       "card_id": 23320,
@@ -78553,18 +78577,6 @@
       "market_price_usd": 12.58,
       "market_price_as_of": "2026-10-23",
       "total_listings": 2
-    },
-    {
-      "card_id": 21301,
-      "name": "Origin Forme Palkia VSTAR (Secret) (208)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "208/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.57,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 73
     },
     {
       "card_id": 6386,
@@ -79479,6 +79491,18 @@
       "total_listings": 37
     },
     {
+      "card_id": 21373,
+      "name": "Path to the Peak (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "213/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.3,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 57
+    },
+    {
       "card_id": 29125,
       "name": "Shuppet",
       "set_id": 5500008,
@@ -79645,18 +79669,6 @@
       "market_price_usd": 12.26,
       "market_price_as_of": "2026-11-29",
       "total_listings": 370
-    },
-    {
-      "card_id": 38135,
-      "name": "Zekrom",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG05/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.26,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 289
     },
     {
       "card_id": 31929,
@@ -80295,6 +80307,18 @@
       "total_listings": 163
     },
     {
+      "card_id": 23028,
+      "name": "Honchkrow V (Alternate Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "162/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.03,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 156
+    },
+    {
       "card_id": 28814,
       "name": "Radiant Blastoise",
       "set_id": 5500021,
@@ -80401,6 +80425,18 @@
       "market_price_usd": 12.0,
       "market_price_as_of": "2026-10-23",
       "total_listings": 5
+    },
+    {
+      "card_id": 22939,
+      "name": "Charizard VSTAR",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "018/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.0,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 204
     },
     {
       "card_id": 2296644,
@@ -80809,18 +80845,6 @@
       "market_price_usd": 11.91,
       "market_price_as_of": "2026-11-25",
       "total_listings": 35
-    },
-    {
-      "card_id": 23028,
-      "name": "Honchkrow V (Alternate Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "162/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.91,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 151
     },
     {
       "card_id": 32685,
@@ -81543,18 +81567,6 @@
       "total_listings": 78
     },
     {
-      "card_id": 22939,
-      "name": "Charizard VSTAR",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "018/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.71,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 186
-    },
-    {
       "card_id": 29135,
       "name": "Delcatty",
       "set_id": 5500008,
@@ -81853,18 +81865,6 @@
       "market_price_usd": 11.62,
       "market_price_as_of": "2026-11-30",
       "total_listings": 176
-    },
-    {
-      "card_id": 21373,
-      "name": "Path to the Peak (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "213/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.62,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 55
     },
     {
       "card_id": 25239,
@@ -83055,18 +83055,6 @@
       "total_listings": 130
     },
     {
-      "card_id": 14884,
-      "name": "Gengar V",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "156/264",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.31,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 158
-    },
-    {
       "card_id": 35317,
       "name": "Bill's Maintenance",
       "set_id": 5500227,
@@ -83149,6 +83137,18 @@
       "market_price_usd": 11.28,
       "market_price_as_of": "2026-10-25",
       "total_listings": 28
+    },
+    {
+      "card_id": 38156,
+      "name": "Boltund V",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG13/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.28,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 148
     },
     {
       "card_id": 24321,
@@ -83413,18 +83413,6 @@
       "market_price_usd": 11.19,
       "market_price_as_of": "2026-10-26",
       "total_listings": 98
-    },
-    {
-      "card_id": 21379,
-      "name": "Machamp V (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "171/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.19,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 77
     },
     {
       "card_id": 220,
@@ -85683,6 +85671,18 @@
       "total_listings": 15
     },
     {
+      "card_id": 21379,
+      "name": "Machamp V (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "171/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.6,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 70
+    },
+    {
       "card_id": 13413,
       "name": "Amarys - 170/131",
       "set_id": 5500017,
@@ -85813,6 +85813,18 @@
       "market_price_usd": 10.57,
       "market_price_as_of": "2026-11-01",
       "total_listings": 185
+    },
+    {
+      "card_id": 23021,
+      "name": "Arceus V (Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "165/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.56,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 91
     },
     {
       "card_id": 34029,
@@ -86415,18 +86427,6 @@
       "total_listings": 265
     },
     {
-      "card_id": 22975,
-      "name": "Cynthia's Ambition (Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "169/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.37,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 201
-    },
-    {
       "card_id": 501,
       "name": "Banette ex - 2007 (Jeremy Scharff-Kim)",
       "set_id": 5500029,
@@ -86629,18 +86629,6 @@
       "market_price_usd": 10.33,
       "market_price_as_of": "2026-11-25",
       "total_listings": 41
-    },
-    {
-      "card_id": 21352,
-      "name": "Garchomp V (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "178/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.33,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 112
     },
     {
       "card_id": 31871,
@@ -86905,18 +86893,6 @@
       "market_price_usd": 10.27,
       "market_price_as_of": "2026-11-04",
       "total_listings": 23
-    },
-    {
-      "card_id": 23021,
-      "name": "Arceus V (Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "165/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.26,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 88
     },
     {
       "card_id": 28885,
@@ -87915,6 +87891,18 @@
       "total_listings": 174
     },
     {
+      "card_id": 38158,
+      "name": "Rapid Strike Urshifu VMAX",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG21/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.02,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 127
+    },
+    {
       "card_id": 19921,
       "name": "Swampert EX - XY55",
       "set_id": 5500177,
@@ -88009,6 +87997,18 @@
       "market_price_usd": 10.0,
       "market_price_as_of": "2026-10-23",
       "total_listings": 48
+    },
+    {
+      "card_id": 22975,
+      "name": "Cynthia's Ambition (Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "169/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.0,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 219
     },
     {
       "card_id": 27505,
@@ -88587,18 +88587,6 @@
       "total_listings": 273
     },
     {
-      "card_id": 38158,
-      "name": "Rapid Strike Urshifu VMAX",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG21/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.94,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 129
-    },
-    {
       "card_id": 15266,
       "name": "Mewtwo EX - XY183",
       "set_id": 5500069,
@@ -88633,6 +88621,18 @@
       "market_price_usd": 9.93,
       "market_price_as_of": "2026-10-26",
       "total_listings": 111
+    },
+    {
+      "card_id": 21352,
+      "name": "Garchomp V (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "178/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.92,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 83
     },
     {
       "card_id": 26170,
@@ -89449,18 +89449,6 @@
       "market_price_usd": 9.73,
       "market_price_as_of": "2026-11-25",
       "total_listings": 141
-    },
-    {
-      "card_id": 22979,
-      "name": "Marnie's Pride (Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "171/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.73,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 236
     },
     {
       "card_id": 26580,
@@ -91177,6 +91165,18 @@
       "market_price_usd": 9.35,
       "market_price_as_of": "2026-11-14",
       "total_listings": 70
+    },
+    {
+      "card_id": 22979,
+      "name": "Marnie's Pride (Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "171/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.34,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 244
     },
     {
       "card_id": 24985,
@@ -93303,18 +93303,6 @@
       "total_listings": 110
     },
     {
-      "card_id": 21386,
-      "name": "Hisuian Samurott VSTAR (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "197/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.91,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 88
-    },
-    {
       "card_id": 26365,
       "name": "Pidgeot EX (Full Art)",
       "set_id": 5500147,
@@ -93747,18 +93735,6 @@
       "total_listings": 273
     },
     {
-      "card_id": 38153,
-      "name": "Acerola's Premonition",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG24/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.84,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 123
-    },
-    {
       "card_id": 14697,
       "name": "Alolan Raichu - SM65",
       "set_id": 5500076,
@@ -94023,6 +93999,18 @@
       "total_listings": 3
     },
     {
+      "card_id": 21378,
+      "name": "Irida (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "204/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.77,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 103
+    },
+    {
       "card_id": 30997,
       "name": "Chandelure - 43/119 (Cosmos Holo)",
       "set_id": 5500103,
@@ -94045,18 +94033,6 @@
       "market_price_usd": 8.77,
       "market_price_as_of": "2026-10-23",
       "total_listings": 72
-    },
-    {
-      "card_id": 21378,
-      "name": "Irida (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "204/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.76,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 92
     },
     {
       "card_id": 28369,
@@ -94767,6 +94743,18 @@
       "total_listings": 73
     },
     {
+      "card_id": 21370,
+      "name": "Hisuian Samurott VSTAR (Secret) (209)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "209/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.63,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 49
+    },
+    {
       "card_id": 28126,
       "name": "Solid Rage",
       "set_id": 5500232,
@@ -94789,6 +94777,18 @@
       "market_price_usd": 8.63,
       "market_price_as_of": "2026-11-15",
       "total_listings": 42
+    },
+    {
+      "card_id": 21386,
+      "name": "Hisuian Samurott VSTAR (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "197/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.62,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 90
     },
     {
       "card_id": 29375,
@@ -94837,18 +94837,6 @@
       "market_price_usd": 8.6,
       "market_price_as_of": "2026-10-22",
       "total_listings": 140
-    },
-    {
-      "card_id": 21370,
-      "name": "Hisuian Samurott VSTAR (Secret) (209)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "209/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.6,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 81
     },
     {
       "card_id": 25007,
@@ -96423,18 +96411,6 @@
       "total_listings": 63
     },
     {
-      "card_id": 21396,
-      "name": "Kleavor VSTAR (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "196/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.32,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 70
-    },
-    {
       "card_id": 26167,
       "name": "Dialga GX",
       "set_id": 5500192,
@@ -96771,18 +96747,6 @@
       "total_listings": 76
     },
     {
-      "card_id": 38151,
-      "name": "Single Strike Urshifu VMAX",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG19/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.25,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 134
-    },
-    {
       "card_id": 681,
       "name": "Crobat G - 2009 (Stephen Silvestro)",
       "set_id": 5500029,
@@ -96961,6 +96925,18 @@
       "market_price_usd": 8.21,
       "market_price_as_of": "2026-10-22",
       "total_listings": 66
+    },
+    {
+      "card_id": 21396,
+      "name": "Kleavor VSTAR (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "196/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.21,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 57
     },
     {
       "card_id": 29799,
@@ -97803,6 +97779,18 @@
       "total_listings": 276
     },
     {
+      "card_id": 38153,
+      "name": "Acerola's Premonition",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG24/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.04,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 136
+    },
+    {
       "card_id": 38765,
       "name": "Snivy - 1/12",
       "set_id": 5500097,
@@ -98403,18 +98391,6 @@
       "total_listings": 264
     },
     {
-      "card_id": 21382,
-      "name": "Hisuian Decidueye VSTAR (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "195/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.96,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 124
-    },
-    {
       "card_id": 35089,
       "name": "Shiftry - 22/100",
       "set_id": 5500235,
@@ -98547,18 +98523,6 @@
       "total_listings": 178
     },
     {
-      "card_id": 21395,
-      "name": "Hisuian Lilligant VSTAR (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "190/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.93,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 89
-    },
-    {
       "card_id": 31348,
       "name": "Koffing",
       "set_id": 5500037,
@@ -98631,6 +98595,18 @@
       "total_listings": 89
     },
     {
+      "card_id": 38151,
+      "name": "Single Strike Urshifu VMAX",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG19/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.93,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 134
+    },
+    {
       "card_id": 15935,
       "name": "Mela - 254/182",
       "set_id": 5500212,
@@ -98641,6 +98617,18 @@
       "market_price_usd": 7.92,
       "market_price_as_of": "2026-11-28",
       "total_listings": 149
+    },
+    {
+      "card_id": 21395,
+      "name": "Hisuian Lilligant VSTAR (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "190/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.92,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 93
     },
     {
       "card_id": 15726,
@@ -98979,18 +98967,6 @@
       "total_listings": 185
     },
     {
-      "card_id": 22924,
-      "name": "Charizard V",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "017/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.85,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 244
-    },
-    {
       "card_id": 28219,
       "name": "Oshawott - BW08",
       "set_id": 5500091,
@@ -99025,18 +99001,6 @@
       "market_price_usd": 7.85,
       "market_price_as_of": "2026-11-16",
       "total_listings": 183
-    },
-    {
-      "card_id": 14994,
-      "name": "Flaaffy (Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "280/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.84,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 118
     },
     {
       "card_id": 15260,
@@ -99337,18 +99301,6 @@
       "market_price_usd": 7.8,
       "market_price_as_of": "2026-10-27",
       "total_listings": 17
-    },
-    {
-      "card_id": 21289,
-      "name": "Irida (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "186/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.79,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 198
     },
     {
       "card_id": 26993,
@@ -99711,18 +99663,6 @@
       "total_listings": 153
     },
     {
-      "card_id": 15093,
-      "name": "Greedent VMAX (Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "272/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.72,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 95
-    },
-    {
       "card_id": 15324,
       "name": "Gallade EX - XY45 (XY Black Star Promo)",
       "set_id": 5500069,
@@ -99985,6 +99925,18 @@
       "market_price_usd": 7.65,
       "market_price_as_of": "2026-10-27",
       "total_listings": 23
+    },
+    {
+      "card_id": 15093,
+      "name": "Greedent VMAX (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "272/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.63,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 62
     },
     {
       "card_id": 15707,
@@ -100679,8 +100631,8 @@
       "rarity": "Secret Rare",
       "printing": "Holofoil",
       "market_price_usd": 7.51,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 91
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 63
     },
     {
       "card_id": 205,
@@ -100693,6 +100645,18 @@
       "market_price_usd": 7.51,
       "market_price_as_of": "2026-10-24",
       "total_listings": 7
+    },
+    {
+      "card_id": 21226,
+      "name": "Machamp VMAX",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "073/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.51,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 207
     },
     {
       "card_id": 22510,
@@ -101607,6 +101571,18 @@
       "total_listings": 106
     },
     {
+      "card_id": 21382,
+      "name": "Hisuian Decidueye VSTAR (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "195/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.36,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 90
+    },
+    {
       "card_id": 25575,
       "name": "Ludicolo (Alpha)",
       "set_id": 5500118,
@@ -101869,18 +101845,6 @@
       "market_price_usd": 7.31,
       "market_price_as_of": "2026-10-22",
       "total_listings": 42
-    },
-    {
-      "card_id": 21381,
-      "name": "Heatran VMAX (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "191/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.31,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 75
     },
     {
       "card_id": 30741,
@@ -102303,6 +102267,18 @@
       "total_listings": 174
     },
     {
+      "card_id": 21381,
+      "name": "Heatran VMAX (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "191/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.22,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 78
+    },
+    {
       "card_id": 29810,
       "name": "Good Manners",
       "set_id": 5500157,
@@ -102577,18 +102553,6 @@
       "market_price_usd": 7.18,
       "market_price_as_of": "2026-10-18",
       "total_listings": 89
-    },
-    {
-      "card_id": 21226,
-      "name": "Machamp VMAX",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "073/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.18,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 196
     },
     {
       "card_id": 37837,
@@ -103107,18 +103071,6 @@
       "total_listings": 173
     },
     {
-      "card_id": 38131,
-      "name": "Dedenne",
-      "set_id": 5500144,
-      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
-      "number": "TG07/TG30",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.09,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 326
-    },
-    {
       "card_id": 6337,
       "name": "Darkness Energy (2011 Play! Pokemon)",
       "set_id": 5500087,
@@ -103333,6 +103285,18 @@
       "market_price_usd": 7.04,
       "market_price_as_of": "2026-10-31",
       "total_listings": 49
+    },
+    {
+      "card_id": 22924,
+      "name": "Charizard V",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "017/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.03,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 247
     },
     {
       "card_id": 33238,
@@ -103827,18 +103791,6 @@
       "total_listings": 408
     },
     {
-      "card_id": 21282,
-      "name": "Gardenia's Vigor (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "184/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.98,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 171
-    },
-    {
       "card_id": 24659,
       "name": "Bodybuilding Dumbbells (Secret)",
       "set_id": 5500119,
@@ -104101,6 +104053,18 @@
       "market_price_usd": 6.94,
       "market_price_as_of": "2026-10-28",
       "total_listings": 41
+    },
+    {
+      "card_id": 21282,
+      "name": "Gardenia's Vigor (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "184/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.94,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 172
     },
     {
       "card_id": 6360,
@@ -104595,6 +104559,18 @@
       "total_listings": 117
     },
     {
+      "card_id": 21333,
+      "name": "Roxanne (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "206/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.86,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 75
+    },
+    {
       "card_id": 23234,
       "name": "Octillery (Secret)",
       "set_id": 5500041,
@@ -104845,6 +104821,18 @@
       "market_price_usd": 6.82,
       "market_price_as_of": "2026-11-06",
       "total_listings": 89
+    },
+    {
+      "card_id": 38131,
+      "name": "Dedenne",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG07/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.82,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 295
     },
     {
       "card_id": 13917,
@@ -106071,18 +106059,6 @@
       "total_listings": 155
     },
     {
-      "card_id": 14942,
-      "name": "Grass Energy (Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "283/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.63,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 140
-    },
-    {
       "card_id": 25159,
       "name": "Lapras ex - 158/142",
       "set_id": 5500045,
@@ -106515,6 +106491,30 @@
       "total_listings": 10
     },
     {
+      "card_id": 21289,
+      "name": "Irida (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "186/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.57,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 200
+    },
+    {
+      "card_id": 23020,
+      "name": "Shaymin VSTAR (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "173/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.57,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 142
+    },
+    {
       "card_id": 27977,
       "name": "Ho-Oh EX",
       "set_id": 5500188,
@@ -106633,6 +106633,18 @@
       "market_price_usd": 6.55,
       "market_price_as_of": "2026-10-26",
       "total_listings": 29
+    },
+    {
+      "card_id": 14994,
+      "name": "Flaaffy (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "280/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.55,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 129
     },
     {
       "card_id": 899,
@@ -108951,6 +108963,18 @@
       "total_listings": 196
     },
     {
+      "card_id": 23034,
+      "name": "Raichu V (Full Art)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "158/172",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.2,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 101
+    },
+    {
       "card_id": 23625,
       "name": "Haunter",
       "set_id": 5500195,
@@ -109321,30 +109345,6 @@
       "market_price_usd": 6.16,
       "market_price_as_of": "2026-10-18",
       "total_listings": 70
-    },
-    {
-      "card_id": 21314,
-      "name": "Luxray V (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "168/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.16,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 135
-    },
-    {
-      "card_id": 23020,
-      "name": "Shaymin VSTAR (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "173/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.16,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 171
     },
     {
       "card_id": 23197,
@@ -110211,18 +110211,6 @@
       "total_listings": 52
     },
     {
-      "card_id": 21333,
-      "name": "Roxanne (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "206/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.08,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 112
-    },
-    {
       "card_id": 24349,
       "name": "Celesteela",
       "set_id": 5500088,
@@ -110353,6 +110341,18 @@
       "market_price_usd": 6.06,
       "market_price_as_of": "2026-10-26",
       "total_listings": 23
+    },
+    {
+      "card_id": 21341,
+      "name": "Hisuian Typhlosion V (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "169/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.06,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 86
     },
     {
       "card_id": 21631,
@@ -111171,18 +111171,6 @@
       "total_listings": 74
     },
     {
-      "card_id": 23034,
-      "name": "Raichu V (Full Art)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "158/172",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.97,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 120
-    },
-    {
       "card_id": 25171,
       "name": "Ledian - 144/142",
       "set_id": 5500045,
@@ -111387,6 +111375,18 @@
       "total_listings": 127
     },
     {
+      "card_id": 29228,
+      "name": "Eevee V - SWSH065 (Eevee Stamped)",
+      "set_id": 5500010,
+      "set_name": "Battle Academy 2022",
+      "number": "SWSH065",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.94,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 71
+    },
+    {
       "card_id": 30992,
       "name": "Boldore - 51/98 (Cracked Ice Holo)",
       "set_id": 5500103,
@@ -111481,6 +111481,18 @@
       "market_price_usd": 5.93,
       "market_price_as_of": "2026-10-25",
       "total_listings": 57
+    },
+    {
+      "card_id": 14942,
+      "name": "Grass Energy (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "283/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.92,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 167
     },
     {
       "card_id": 15809,
@@ -111843,18 +111855,6 @@
       "total_listings": 229
     },
     {
-      "card_id": 22988,
-      "name": "Cynthia's Ambition (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "178/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.88,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 181
-    },
-    {
       "card_id": 2302000,
       "name": "Telepathic Psychic Energy - 088/088 (Cosmos Holo)",
       "set_id": 5500194,
@@ -112033,18 +112033,6 @@
       "market_price_usd": 5.86,
       "market_price_as_of": "2026-10-23",
       "total_listings": 32
-    },
-    {
-      "card_id": 21341,
-      "name": "Hisuian Typhlosion V (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "169/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.86,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 106
     },
     {
       "card_id": 25808,
@@ -112261,6 +112249,18 @@
       "market_price_usd": 5.81,
       "market_price_as_of": "2026-10-26",
       "total_listings": 54
+    },
+    {
+      "card_id": 14950,
+      "name": "Fire Energy (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "284/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.81,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 136
     },
     {
       "card_id": 18446,
@@ -112491,6 +112491,18 @@
       "total_listings": 230
     },
     {
+      "card_id": 23006,
+      "name": "Whimsicott VSTAR (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "175/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.79,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 123
+    },
+    {
       "card_id": 27492,
       "name": "Wailord",
       "set_id": 5500063,
@@ -112717,18 +112729,6 @@
       "market_price_usd": 5.77,
       "market_price_as_of": "2026-10-27",
       "total_listings": 28
-    },
-    {
-      "card_id": 21377,
-      "name": "Gardenia's Vigor (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "202/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.76,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 103
     },
     {
       "card_id": 27131,
@@ -113161,6 +113161,18 @@
       "market_price_usd": 5.72,
       "market_price_as_of": "2026-10-31",
       "total_listings": 46
+    },
+    {
+      "card_id": 21321,
+      "name": "Temple of Sinnoh (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "214/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.72,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 89
     },
     {
       "card_id": 24637,
@@ -113907,18 +113919,6 @@
       "total_listings": 181
     },
     {
-      "card_id": 15119,
-      "name": "Elesa's Sparkle (Secret)",
-      "set_id": 5500208,
-      "set_name": "SWSH08: Fusion Strike",
-      "number": "275/264",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.63,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 131
-    },
-    {
       "card_id": 19672,
       "name": "Kirlia",
       "set_id": 5500141,
@@ -114085,18 +114085,6 @@
       "market_price_usd": 5.61,
       "market_price_as_of": "2026-11-27",
       "total_listings": 214
-    },
-    {
-      "card_id": 23006,
-      "name": "Whimsicott VSTAR (Secret)",
-      "set_id": 5500201,
-      "set_name": "SWSH09: Brilliant Stars",
-      "number": "175/172",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.61,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 140
     },
     {
       "card_id": 29377,
@@ -114975,6 +114963,18 @@
       "total_listings": 25
     },
     {
+      "card_id": 21377,
+      "name": "Gardenia's Vigor (Secret)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "202/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.53,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 110
+    },
+    {
       "card_id": 32846,
       "name": "Shuckle",
       "set_id": 5500205,
@@ -115239,18 +115239,6 @@
       "total_listings": 96
     },
     {
-      "card_id": 29228,
-      "name": "Eevee V - SWSH065 (Eevee Stamped)",
-      "set_id": 5500010,
-      "set_name": "Battle Academy 2022",
-      "number": "SWSH065",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 5.5,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 71
-    },
-    {
       "card_id": 36056,
       "name": "Celesteela",
       "set_id": 5500083,
@@ -115309,18 +115297,6 @@
       "market_price_usd": 5.49,
       "market_price_as_of": "2026-10-22",
       "total_listings": 121
-    },
-    {
-      "card_id": 21321,
-      "name": "Temple of Sinnoh (Secret)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "214/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.49,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 97
     },
     {
       "card_id": 30620,
@@ -116115,6 +116091,18 @@
       "total_listings": 66
     },
     {
+      "card_id": 14882,
+      "name": "Mew V",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "113/264",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.41,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 258
+    },
+    {
       "card_id": 27751,
       "name": "Mega Charizard X ex - 013/094",
       "set_id": 5500152,
@@ -116377,6 +116365,18 @@
       "market_price_usd": 5.38,
       "market_price_as_of": "2026-11-28",
       "total_listings": 136
+    },
+    {
+      "card_id": 21314,
+      "name": "Luxray V (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "168/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.38,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 140
     },
     {
       "card_id": 2153348,
@@ -117735,6 +117735,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 22988,
+      "name": "Cynthia's Ambition (Secret)",
+      "set_id": 5500201,
+      "set_name": "SWSH09: Brilliant Stars",
+      "number": "178/172",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.25,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 179
+    },
+    {
       "card_id": 30305,
       "name": "Bibarel",
       "set_id": 5500034,
@@ -118213,6 +118225,18 @@
       "market_price_usd": 5.2,
       "market_price_as_of": "2026-10-16",
       "total_listings": 162
+    },
+    {
+      "card_id": 38146,
+      "name": "Rapid Strike Urshifu V",
+      "set_id": 5500144,
+      "set_name": "SWSH09: Brilliant Stars Trainer Gallery",
+      "number": "TG20/TG30",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.2,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 237
     },
     {
       "card_id": 16827,
@@ -118887,6 +118911,18 @@
       "total_listings": 68
     },
     {
+      "card_id": 15119,
+      "name": "Elesa's Sparkle (Secret)",
+      "set_id": 5500208,
+      "set_name": "SWSH08: Fusion Strike",
+      "number": "275/264",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.12,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 144
+    },
+    {
       "card_id": 15455,
       "name": "Pheromosa GX - SM66",
       "set_id": 5500069,
@@ -118921,6 +118957,18 @@
       "market_price_usd": 5.12,
       "market_price_as_of": "2026-10-11",
       "total_listings": 451
+    },
+    {
+      "card_id": 21356,
+      "name": "Hisuian Sneasler V (Full Art)",
+      "set_id": 5500099,
+      "set_name": "SWSH10: Astral Radiance",
+      "number": "174/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.12,
+      "market_price_as_of": "2026-12-04",
+      "total_listings": 91
     },
     {
       "card_id": 2295883,
@@ -119041,18 +119089,6 @@
       "market_price_usd": 5.11,
       "market_price_as_of": "2026-11-29",
       "total_listings": 408
-    },
-    {
-      "card_id": 21356,
-      "name": "Hisuian Sneasler V (Full Art)",
-      "set_id": 5500099,
-      "set_name": "SWSH10: Astral Radiance",
-      "number": "174/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.11,
-      "market_price_as_of": "2026-10-17",
-      "total_listings": 88
     },
     {
       "card_id": 22682,
