@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-05T16:29:41.629216+00:00",
+  "generated_at": "2026-12-06T16:30:41.319415+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 60,
+  "next_set_index": 65,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 11,
-  "total_candidates": 10050,
-  "cards_with_price_history": 28455,
+  "api_calls": 9,
+  "total_candidates": 10056,
+  "cards_with_price_history": 28487,
   "candidates": [
     {
       "card_id": 20118,
@@ -2331,18 +2331,6 @@
       "total_listings": 20
     },
     {
-      "card_id": 22139,
-      "name": "Pikachu VMAX (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "188/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 169.36,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 94
-    },
-    {
       "card_id": 32072,
       "name": "Wigglytuff",
       "set_id": 5500230,
@@ -4633,6 +4621,18 @@
       "market_price_usd": 145.71,
       "market_price_as_of": "2026-11-05",
       "total_listings": 19
+    },
+    {
+      "card_id": 22139,
+      "name": "Pikachu VMAX (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "188/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 145.53,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 121
     },
     {
       "card_id": 33490,
@@ -8535,18 +8535,6 @@
       "total_listings": 13
     },
     {
-      "card_id": 31444,
-      "name": "Charizard VMAX",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV107/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 114.99,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 161
-    },
-    {
       "card_id": 33209,
       "name": "Pidgeot (Delta Species)",
       "set_id": 5500220,
@@ -9445,6 +9433,18 @@
       "market_price_usd": 107.5,
       "market_price_as_of": "2026-11-04",
       "total_listings": 1
+    },
+    {
+      "card_id": 31444,
+      "name": "Charizard VMAX",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV107/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 107.48,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 138
     },
     {
       "card_id": 34053,
@@ -31695,18 +31695,6 @@
       "total_listings": 65
     },
     {
-      "card_id": 22063,
-      "name": "Pikachu V (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "170/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 42.99,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 98
-    },
-    {
       "card_id": 19743,
       "name": "Blacephalon GX (Full Art)",
       "set_id": 5500141,
@@ -38533,6 +38521,18 @@
       "market_price_usd": 35.56,
       "market_price_as_of": "2026-11-10",
       "total_listings": 119
+    },
+    {
+      "card_id": 22063,
+      "name": "Pikachu V (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "170/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 35.55,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 82
     },
     {
       "card_id": 27197,
@@ -50523,18 +50523,6 @@
       "total_listings": 90
     },
     {
-      "card_id": 38222,
-      "name": "Pikachu - 25/25",
-      "set_id": 5500117,
-      "set_name": "McDonald's 25th Anniversary Promos",
-      "number": "025/025",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 25.29,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 300
-    },
-    {
       "card_id": 19918,
       "name": "M Aerodactyl EX",
       "set_id": 5500177,
@@ -52767,6 +52755,18 @@
       "total_listings": 128
     },
     {
+      "card_id": 38222,
+      "name": "Pikachu - 25/25",
+      "set_id": 5500117,
+      "set_name": "McDonald's 25th Anniversary Promos",
+      "number": "025/025",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 23.78,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 352
+    },
+    {
       "card_id": 37455,
       "name": "Dedenne GX - 195a/214",
       "set_id": 5500060,
@@ -54087,18 +54087,6 @@
       "total_listings": 4
     },
     {
-      "card_id": 21946,
-      "name": "Rayquaza",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "138/185",
-      "rarity": "Amazing Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.91,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 230
-    },
-    {
       "card_id": 24282,
       "name": "Whismur (117)",
       "set_id": 5500088,
@@ -54663,6 +54651,18 @@
       "total_listings": 8
     },
     {
+      "card_id": 21946,
+      "name": "Rayquaza",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "138/185",
+      "rarity": "Amazing Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.54,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 194
+    },
+    {
       "card_id": 34824,
       "name": "Trapinch - 068/101 (Delta Species)",
       "set_id": 5500221,
@@ -54889,18 +54889,6 @@
       "market_price_usd": 22.3,
       "market_price_as_of": "2026-11-19",
       "total_listings": 193
-    },
-    {
-      "card_id": 31431,
-      "name": "Morpeko",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV044/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.3,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 39
     },
     {
       "card_id": 33537,
@@ -56341,6 +56329,18 @@
       "market_price_usd": 21.36,
       "market_price_as_of": "2026-11-08",
       "total_listings": 120
+    },
+    {
+      "card_id": 31431,
+      "name": "Morpeko",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV044/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.35,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 66
     },
     {
       "card_id": 15304,
@@ -60975,18 +60975,6 @@
       "total_listings": 166
     },
     {
-      "card_id": 22008,
-      "name": "Pokemon Center Lady (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "185/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.28,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 113
-    },
-    {
       "card_id": 32238,
       "name": "Gastly",
       "set_id": 5500156,
@@ -64539,6 +64527,18 @@
       "total_listings": 239
     },
     {
+      "card_id": 31407,
+      "name": "Ditto VMAX",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV119/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.64,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 61
+    },
+    {
       "card_id": 33192,
       "name": "Aron",
       "set_id": 5500220,
@@ -64971,18 +64971,6 @@
       "total_listings": 7
     },
     {
-      "card_id": 31412,
-      "name": "Suicune",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV022/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.48,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 100
-    },
-    {
       "card_id": 30918,
       "name": "Salamence - 8/20 (Cosmos Holo)",
       "set_id": 5500103,
@@ -65245,6 +65233,18 @@
       "market_price_usd": 17.33,
       "market_price_as_of": "2026-11-26",
       "total_listings": 272
+    },
+    {
+      "card_id": 31458,
+      "name": "Galarian Ponyta",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV047/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.33,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 64
     },
     {
       "card_id": 32490,
@@ -66051,18 +66051,6 @@
       "total_listings": 81
     },
     {
-      "card_id": 31458,
-      "name": "Galarian Ponyta",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV047/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.99,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 56
-    },
-    {
       "card_id": 33896,
       "name": "Anorith",
       "set_id": 5500229,
@@ -66229,6 +66217,18 @@
       "market_price_usd": 16.91,
       "market_price_as_of": "2026-11-01",
       "total_listings": 194
+    },
+    {
+      "card_id": 31422,
+      "name": "Yamper",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV039/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.91,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 88
     },
     {
       "card_id": 35669,
@@ -66421,6 +66421,18 @@
       "market_price_usd": 16.81,
       "market_price_as_of": "2026-10-28",
       "total_listings": 23
+    },
+    {
+      "card_id": 31412,
+      "name": "Suicune",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV022/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.81,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 100
     },
     {
       "card_id": 6124,
@@ -66661,18 +66673,6 @@
       "market_price_usd": 16.74,
       "market_price_as_of": "2026-10-30",
       "total_listings": 192
-    },
-    {
-      "card_id": 31422,
-      "name": "Yamper",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV039/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.74,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 57
     },
     {
       "card_id": 33700,
@@ -67921,6 +67921,18 @@
       "market_price_usd": 16.25,
       "market_price_as_of": "2026-11-25",
       "total_listings": 30
+    },
+    {
+      "card_id": 22008,
+      "name": "Pokemon Center Lady (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "185/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.25,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 137
     },
     {
       "card_id": 34333,
@@ -74475,18 +74487,6 @@
       "total_listings": 75
     },
     {
-      "card_id": 31449,
-      "name": "Minccino",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV093/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.94,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 44
-    },
-    {
       "card_id": 38563,
       "name": "Ivysaur",
       "set_id": 5500128,
@@ -74881,18 +74881,6 @@
       "market_price_usd": 13.81,
       "market_price_as_of": "2026-10-27",
       "total_listings": 39
-    },
-    {
-      "card_id": 31443,
-      "name": "Galarian Rapidash",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV048/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.8,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 57
     },
     {
       "card_id": 36886,
@@ -75327,6 +75315,18 @@
       "total_listings": 222
     },
     {
+      "card_id": 22099,
+      "name": "Togekiss VMAX (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "191/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.62,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 52
+    },
+    {
       "card_id": 30510,
       "name": "Entei (15)",
       "set_id": 5500196,
@@ -75723,18 +75723,6 @@
       "total_listings": 94
     },
     {
-      "card_id": 31407,
-      "name": "Ditto VMAX",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV119/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.49,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 129
-    },
-    {
       "card_id": 34813,
       "name": "Sharpedo",
       "set_id": 5500078,
@@ -76009,6 +75997,18 @@
       "market_price_usd": 13.38,
       "market_price_as_of": "2026-11-28",
       "total_listings": 77
+    },
+    {
+      "card_id": 31449,
+      "name": "Minccino",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV093/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.38,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 72
     },
     {
       "card_id": 31832,
@@ -77763,18 +77763,6 @@
       "total_listings": 15
     },
     {
-      "card_id": 22099,
-      "name": "Togekiss VMAX (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "191/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.84,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 66
-    },
-    {
       "card_id": 32302,
       "name": "Light Venomoth",
       "set_id": 5500156,
@@ -78411,6 +78399,18 @@
       "total_listings": 35
     },
     {
+      "card_id": 31443,
+      "name": "Galarian Rapidash",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV048/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.62,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 80
+    },
+    {
       "card_id": 32482,
       "name": "Minun",
       "set_id": 5500207,
@@ -78457,18 +78457,6 @@
       "market_price_usd": 12.61,
       "market_price_as_of": "2026-11-25",
       "total_listings": 38
-    },
-    {
-      "card_id": 21948,
-      "name": "Pikachu VMAX",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "044/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.61,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 250
     },
     {
       "card_id": 36552,
@@ -78697,6 +78685,18 @@
       "market_price_usd": 12.53,
       "market_price_as_of": "2026-10-20",
       "total_listings": 56
+    },
+    {
+      "card_id": 31484,
+      "name": "Applin",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV012/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.52,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 32
     },
     {
       "card_id": 31889,
@@ -80715,18 +80715,6 @@
       "total_listings": 138
     },
     {
-      "card_id": 31467,
-      "name": "Cinccino",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV094/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.96,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 76
-    },
-    {
       "card_id": 3431,
       "name": "Holon Transceiver - 2007 (Jun Hasebe)",
       "set_id": 5500029,
@@ -82383,18 +82371,6 @@
       "total_listings": 64
     },
     {
-      "card_id": 31466,
-      "name": "Dreepy",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV060/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.5,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 84
-    },
-    {
       "card_id": 32088,
       "name": "Great Ball",
       "set_id": 5500230,
@@ -82635,6 +82611,18 @@
       "total_listings": 43
     },
     {
+      "card_id": 22044,
+      "name": "Nessa (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "196/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.43,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 67
+    },
+    {
       "card_id": 27494,
       "name": "Chingling",
       "set_id": 5500063,
@@ -82825,6 +82813,18 @@
       "market_price_usd": 11.38,
       "market_price_as_of": "2026-12-02",
       "total_listings": 147
+    },
+    {
+      "card_id": 38226,
+      "name": "Mudkip - 19/25",
+      "set_id": 5500117,
+      "set_name": "McDonald's 25th Anniversary Promos",
+      "number": "019/025",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 11.38,
+      "market_price_as_of": "2026-12-05",
+      "total_listings": 220
     },
     {
       "card_id": 13886,
@@ -83377,6 +83377,18 @@
       "market_price_usd": 11.21,
       "market_price_as_of": "2026-12-02",
       "total_listings": 101
+    },
+    {
+      "card_id": 31467,
+      "name": "Cinccino",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV094/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.21,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 78
     },
     {
       "card_id": 5857,
@@ -84579,6 +84591,18 @@
       "total_listings": 97
     },
     {
+      "card_id": 21948,
+      "name": "Pikachu VMAX",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "044/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.89,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 245
+    },
+    {
       "card_id": 26223,
       "name": "Metal Frying Pan (Secret)",
       "set_id": 5500192,
@@ -85239,18 +85263,6 @@
       "total_listings": 228
     },
     {
-      "card_id": 31484,
-      "name": "Applin",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV012/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.71,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 40
-    },
-    {
       "card_id": 34654,
       "name": "Nuzleaf",
       "set_id": 5500231,
@@ -85273,18 +85285,6 @@
       "market_price_usd": 10.71,
       "market_price_as_of": "2026-11-14",
       "total_listings": 65
-    },
-    {
-      "card_id": 22044,
-      "name": "Nessa (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "196/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.7,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 127
     },
     {
       "card_id": 34534,
@@ -87495,6 +87495,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 31429,
+      "name": "Appletun",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV014/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.14,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 81
+    },
+    {
       "card_id": 38600,
       "name": "Piplup",
       "set_id": 5500057,
@@ -87973,6 +87985,18 @@
       "market_price_usd": 10.01,
       "market_price_as_of": "2026-12-02",
       "total_listings": 169
+    },
+    {
+      "card_id": 21942,
+      "name": "Jirachi",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "119/185",
+      "rarity": "Amazing Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.01,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 158
     },
     {
       "card_id": 22371,
@@ -91359,6 +91383,18 @@
       "total_listings": 134
     },
     {
+      "card_id": 31383,
+      "name": "Ditto V",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV118/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.33,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 146
+    },
+    {
       "card_id": 32123,
       "name": "Metal Energy",
       "set_id": 5500089,
@@ -91621,6 +91657,18 @@
       "market_price_usd": 9.28,
       "market_price_as_of": "2026-10-23",
       "total_listings": 24
+    },
+    {
+      "card_id": 21956,
+      "name": "Celebi",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "009/185",
+      "rarity": "Amazing Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.27,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 122
     },
     {
       "card_id": 22783,
@@ -93687,18 +93735,6 @@
       "total_listings": 711
     },
     {
-      "card_id": 32967,
-      "name": "Poke Kid (Full Art)",
-      "set_id": 5500175,
-      "set_name": "Shining Fates",
-      "number": "070/072",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.85,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 151
-    },
-    {
       "card_id": 33571,
       "name": "Boost Energy",
       "set_id": 5500233,
@@ -93999,18 +94035,6 @@
       "total_listings": 104
     },
     {
-      "card_id": 31429,
-      "name": "Appletun",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV014/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.78,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 61
-    },
-    {
       "card_id": 6365,
       "name": "Skarmory FB - 83/147 (League Promo)",
       "set_id": 5500087,
@@ -94081,18 +94105,6 @@
       "market_price_usd": 8.76,
       "market_price_as_of": "2026-11-07",
       "total_listings": 41
-    },
-    {
-      "card_id": 38221,
-      "name": "Squirtle - 17/25",
-      "set_id": 5500117,
-      "set_name": "McDonald's 25th Anniversary Promos",
-      "number": "017/025",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 8.76,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 299
     },
     {
       "card_id": 602,
@@ -94263,30 +94275,6 @@
       "total_listings": 1
     },
     {
-      "card_id": 31383,
-      "name": "Ditto V",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV118/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.73,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 137
-    },
-    {
-      "card_id": 31385,
-      "name": "Koffing",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV076/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.73,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 129
-    },
-    {
       "card_id": 32351,
       "name": "Eelektrik",
       "set_id": 5500189,
@@ -94369,18 +94357,6 @@
       "market_price_usd": 8.71,
       "market_price_as_of": "2026-11-03",
       "total_listings": 57
-    },
-    {
-      "card_id": 32957,
-      "name": "Skyla (Full Art)",
-      "set_id": 5500175,
-      "set_name": "Shining Fates",
-      "number": "072/072",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.71,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 218
     },
     {
       "card_id": 33091,
@@ -94875,18 +94851,6 @@
       "total_listings": 123
     },
     {
-      "card_id": 31404,
-      "name": "Lapras VMAX",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV111/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.6,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 171
-    },
-    {
       "card_id": 31550,
       "name": "Scizor E4",
       "set_id": 5500173,
@@ -94921,6 +94885,18 @@
       "market_price_usd": 8.59,
       "market_price_as_of": "2026-11-26",
       "total_listings": 424
+    },
+    {
+      "card_id": 31404,
+      "name": "Lapras VMAX",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV111/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.59,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 177
     },
     {
       "card_id": 35163,
@@ -95101,6 +95077,18 @@
       "market_price_usd": 8.55,
       "market_price_as_of": "2026-11-01",
       "total_listings": 51
+    },
+    {
+      "card_id": 32967,
+      "name": "Poke Kid (Full Art)",
+      "set_id": 5500175,
+      "set_name": "Shining Fates",
+      "number": "070/072",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.55,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 178
     },
     {
       "card_id": 32089,
@@ -95823,18 +95811,6 @@
       "total_listings": 130
     },
     {
-      "card_id": 21942,
-      "name": "Jirachi",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "119/185",
-      "rarity": "Amazing Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.42,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 245
-    },
-    {
       "card_id": 32635,
       "name": "Super Scoop Up",
       "set_id": 5500234,
@@ -96277,18 +96253,6 @@
       "market_price_usd": 8.34,
       "market_price_as_of": "2026-11-25",
       "total_listings": 178
-    },
-    {
-      "card_id": 21995,
-      "name": "Nessa (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "183/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.34,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 198
     },
     {
       "card_id": 28689,
@@ -98259,6 +98223,18 @@
       "total_listings": 112
     },
     {
+      "card_id": 38221,
+      "name": "Squirtle - 17/25",
+      "set_id": 5500117,
+      "set_name": "McDonald's 25th Anniversary Promos",
+      "number": "017/025",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 7.98,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 332
+    },
+    {
       "card_id": 925,
       "name": "Nidorina - 2005 (Jeremy Maron)",
       "set_id": 5500029,
@@ -98787,18 +98763,6 @@
       "total_listings": 0
     },
     {
-      "card_id": 22067,
-      "name": "Ampharos V (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "171/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.88,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 109
-    },
-    {
       "card_id": 17231,
       "name": "Vileplume",
       "set_id": 5500030,
@@ -98809,18 +98773,6 @@
       "market_price_usd": 7.87,
       "market_price_as_of": "2026-11-28",
       "total_listings": 109
-    },
-    {
-      "card_id": 22023,
-      "name": "Bea (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "180/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.87,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 148
     },
     {
       "card_id": 30365,
@@ -99219,6 +99171,18 @@
       "total_listings": 41
     },
     {
+      "card_id": 31496,
+      "name": "Alcremie",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV058/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.8,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 93
+    },
+    {
       "card_id": 38605,
       "name": "Regigigas",
       "set_id": 5500057,
@@ -99505,6 +99469,18 @@
       "market_price_usd": 7.76,
       "market_price_as_of": "2026-12-05",
       "total_listings": 66
+    },
+    {
+      "card_id": 21995,
+      "name": "Nessa (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "183/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.76,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 192
     },
     {
       "card_id": 32487,
@@ -100117,18 +100093,6 @@
       "market_price_usd": 7.6,
       "market_price_as_of": "2026-10-24",
       "total_listings": 11
-    },
-    {
-      "card_id": 22013,
-      "name": "Leon (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "182/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.6,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 165
     },
     {
       "card_id": 27593,
@@ -101043,18 +101007,6 @@
       "total_listings": 0
     },
     {
-      "card_id": 31496,
-      "name": "Alcremie",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV058/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.43,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 77
-    },
-    {
       "card_id": 35217,
       "name": "Clefable",
       "set_id": 5500053,
@@ -101101,6 +101053,18 @@
       "market_price_usd": 7.42,
       "market_price_as_of": "2026-10-24",
       "total_listings": 31
+    },
+    {
+      "card_id": 22141,
+      "name": "Galarian Darmanitan VMAX (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "187/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.42,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 57
     },
     {
       "card_id": 25658,
@@ -101185,6 +101149,18 @@
       "market_price_usd": 7.41,
       "market_price_as_of": "2026-10-26",
       "total_listings": 367
+    },
+    {
+      "card_id": 31426,
+      "name": "Rotom",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV038/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.41,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 94
     },
     {
       "card_id": 34543,
@@ -101353,18 +101329,6 @@
       "market_price_usd": 7.39,
       "market_price_as_of": "2026-11-30",
       "total_listings": 115
-    },
-    {
-      "card_id": 22132,
-      "name": "Aegislash VMAX (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "190/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.39,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 88
     },
     {
       "card_id": 25232,
@@ -101713,6 +101677,18 @@
       "market_price_usd": 7.33,
       "market_price_as_of": "2026-11-09",
       "total_listings": 344
+    },
+    {
+      "card_id": 32957,
+      "name": "Skyla (Full Art)",
+      "set_id": 5500175,
+      "set_name": "Shining Fates",
+      "number": "072/072",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.33,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 238
     },
     {
       "card_id": 864,
@@ -102183,6 +102159,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 22067,
+      "name": "Ampharos V (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "171/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.23,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 79
+    },
+    {
       "card_id": 4068,
       "name": "Rayquaza - SWSH029 (Pixel Cosmos Holo)",
       "set_id": 5500123,
@@ -102253,18 +102241,6 @@
       "market_price_usd": 7.22,
       "market_price_as_of": "2026-11-04",
       "total_listings": 44
-    },
-    {
-      "card_id": 31491,
-      "name": "Milcery",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV057/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.22,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 49
     },
     {
       "card_id": 36047,
@@ -102723,6 +102699,18 @@
       "total_listings": 87
     },
     {
+      "card_id": 31393,
+      "name": "Eternatus V",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV121/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.14,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 113
+    },
+    {
       "card_id": 33892,
       "name": "Fire Energy",
       "set_id": 5500229,
@@ -102963,18 +102951,6 @@
       "total_listings": 231
     },
     {
-      "card_id": 38226,
-      "name": "Mudkip - 19/25",
-      "set_id": 5500117,
-      "set_name": "McDonald's 25th Anniversary Promos",
-      "number": "019/025",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 7.1,
-      "market_price_as_of": "2026-10-18",
-      "total_listings": 218
-    },
-    {
       "card_id": 6251,
       "name": "Grass Energy (2010 Play! Pokemon)",
       "set_id": 5500087,
@@ -103129,6 +103105,18 @@
       "market_price_usd": 7.06,
       "market_price_as_of": "2026-12-05",
       "total_listings": 65
+    },
+    {
+      "card_id": 31491,
+      "name": "Milcery",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV057/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.06,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 71
     },
     {
       "card_id": 34303,
@@ -104283,6 +104271,18 @@
       "total_listings": 20
     },
     {
+      "card_id": 38231,
+      "name": "Piplup - 20/25",
+      "set_id": 5500117,
+      "set_name": "McDonald's 25th Anniversary Promos",
+      "number": "020/025",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 6.9,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 231
+    },
+    {
       "card_id": 6212,
       "name": "Darkrai - 87/147 (Pokemon League)",
       "set_id": 5500087,
@@ -104667,6 +104667,18 @@
       "total_listings": 4
     },
     {
+      "card_id": 22132,
+      "name": "Aegislash VMAX (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "190/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.83,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 88
+    },
+    {
       "card_id": 26831,
       "name": "Guzzlord GX",
       "set_id": 5500043,
@@ -104701,6 +104713,18 @@
       "market_price_usd": 6.83,
       "market_price_as_of": "2026-11-27",
       "total_listings": 65
+    },
+    {
+      "card_id": 31385,
+      "name": "Koffing",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV076/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.83,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 152
     },
     {
       "card_id": 34793,
@@ -104749,18 +104773,6 @@
       "market_price_usd": 6.83,
       "market_price_as_of": "2026-12-02",
       "total_listings": 353
-    },
-    {
-      "card_id": 38231,
-      "name": "Piplup - 20/25",
-      "set_id": 5500117,
-      "set_name": "McDonald's 25th Anniversary Promos",
-      "number": "020/025",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 6.83,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 215
     },
     {
       "card_id": 6517,
@@ -104991,6 +105003,18 @@
       "total_listings": 192
     },
     {
+      "card_id": 31466,
+      "name": "Dreepy",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV060/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.79,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 95
+    },
+    {
       "card_id": 33266,
       "name": "Darkness Energy (Special)",
       "set_id": 5500220,
@@ -105181,6 +105205,18 @@
       "market_price_usd": 6.76,
       "market_price_as_of": "2026-10-23",
       "total_listings": 18
+    },
+    {
+      "card_id": 22013,
+      "name": "Leon (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "182/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.76,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 171
     },
     {
       "card_id": 24555,
@@ -105409,18 +105445,6 @@
       "market_price_usd": 6.73,
       "market_price_as_of": "2026-11-07",
       "total_listings": 113
-    },
-    {
-      "card_id": 31426,
-      "name": "Rotom",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV038/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.73,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 87
     },
     {
       "card_id": 100018036,
@@ -105697,18 +105721,6 @@
       "market_price_usd": 6.68,
       "market_price_as_of": "2026-10-31",
       "total_listings": 89
-    },
-    {
-      "card_id": 22102,
-      "name": "Bea (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "193/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.68,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 120
     },
     {
       "card_id": 22188,
@@ -106347,6 +106359,18 @@
       "total_listings": 35
     },
     {
+      "card_id": 22103,
+      "name": "Coalossal VMAX (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "189/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.59,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 104
+    },
+    {
       "card_id": 25004,
       "name": "Solgaleo GX (Full Art)",
       "set_id": 5500018,
@@ -106369,18 +106393,6 @@
       "market_price_usd": 6.59,
       "market_price_as_of": "2026-11-02",
       "total_listings": 131
-    },
-    {
-      "card_id": 31421,
-      "name": "Cinderace",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV017/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.59,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 92
     },
     {
       "card_id": 34313,
@@ -106489,6 +106501,18 @@
       "market_price_usd": 6.58,
       "market_price_as_of": "2026-10-31",
       "total_listings": 45
+    },
+    {
+      "card_id": 38223,
+      "name": "Bulbasaur - 1/25",
+      "set_id": 5500117,
+      "set_name": "McDonald's 25th Anniversary Promos",
+      "number": "001/025",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 6.58,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 282
     },
     {
       "card_id": 6564,
@@ -107163,6 +107187,18 @@
       "total_listings": 225
     },
     {
+      "card_id": 22019,
+      "name": "Galarian Obstagoon (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "198/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.47,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 99
+    },
+    {
       "card_id": 22689,
       "name": "Wailord",
       "set_id": 5500036,
@@ -107329,6 +107365,18 @@
       "market_price_usd": 6.45,
       "market_price_as_of": "2026-10-31",
       "total_listings": 85
+    },
+    {
+      "card_id": 22023,
+      "name": "Bea (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "180/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.45,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 177
     },
     {
       "card_id": 31207,
@@ -107521,6 +107569,18 @@
       "market_price_usd": 6.43,
       "market_price_as_of": "2026-11-17",
       "total_listings": 370
+    },
+    {
+      "card_id": 31391,
+      "name": "Eternatus VMAX",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV122/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.42,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 158
     },
     {
       "card_id": 32428,
@@ -108027,18 +108087,6 @@
       "total_listings": 52
     },
     {
-      "card_id": 22019,
-      "name": "Galarian Obstagoon (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "198/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.34,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 122
-    },
-    {
       "card_id": 23641,
       "name": "Mewtwo Spirit Link",
       "set_id": 5500195,
@@ -108085,6 +108133,18 @@
       "market_price_usd": 6.34,
       "market_price_as_of": "2026-11-08",
       "total_listings": 183
+    },
+    {
+      "card_id": 31417,
+      "name": "Arctozolt",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV046/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.34,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 88
     },
     {
       "card_id": 32772,
@@ -108183,18 +108243,6 @@
       "total_listings": 469
     },
     {
-      "card_id": 38223,
-      "name": "Bulbasaur - 1/25",
-      "set_id": 5500117,
-      "set_name": "McDonald's 25th Anniversary Promos",
-      "number": "001/025",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 6.33,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 240
-    },
-    {
       "card_id": 24578,
       "name": "Lycanroc GX (Full Art)",
       "set_id": 5500119,
@@ -108229,18 +108277,6 @@
       "market_price_usd": 6.32,
       "market_price_as_of": "2026-11-04",
       "total_listings": 105
-    },
-    {
-      "card_id": 31417,
-      "name": "Arctozolt",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV046/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.32,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 83
     },
     {
       "card_id": 32119,
@@ -109047,18 +109083,6 @@
       "total_listings": 5
     },
     {
-      "card_id": 22141,
-      "name": "Galarian Darmanitan VMAX (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "187/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.19,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 84
-    },
-    {
       "card_id": 27502,
       "name": "Raticate G",
       "set_id": 5500063,
@@ -109647,18 +109671,6 @@
       "total_listings": 324
     },
     {
-      "card_id": 31454,
-      "name": "Toxel",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV041/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.13,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 65
-    },
-    {
       "card_id": 38776,
       "name": "Pikipek - 11/12",
       "set_id": 5500145,
@@ -109813,6 +109825,18 @@
       "market_price_usd": 6.11,
       "market_price_as_of": "2026-11-17",
       "total_listings": 106
+    },
+    {
+      "card_id": 31421,
+      "name": "Cinderace",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV017/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.11,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 90
     },
     {
       "card_id": 36083,
@@ -110091,6 +110115,18 @@
       "total_listings": 111
     },
     {
+      "card_id": 31453,
+      "name": "Galarian Meowth",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV086/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.09,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 64
+    },
+    {
       "card_id": 35703,
       "name": "Roserade",
       "set_id": 5500167,
@@ -110329,18 +110365,6 @@
       "market_price_usd": 6.06,
       "market_price_as_of": "2026-11-02",
       "total_listings": 59
-    },
-    {
-      "card_id": 32976,
-      "name": "Alcremie V (Full Art)",
-      "set_id": 5500175,
-      "set_name": "Shining Fates",
-      "number": "064/072",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.06,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 181
     },
     {
       "card_id": 36051,
@@ -110607,18 +110631,6 @@
       "total_listings": 79
     },
     {
-      "card_id": 31393,
-      "name": "Eternatus V",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV121/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.03,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 124
-    },
-    {
       "card_id": 36156,
       "name": "Muk",
       "set_id": 5500137,
@@ -110749,6 +110761,18 @@
       "market_price_usd": 6.01,
       "market_price_as_of": "2026-10-30",
       "total_listings": 144
+    },
+    {
+      "card_id": 31448,
+      "name": "Decidueye",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV003/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.01,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 112
     },
     {
       "card_id": 32533,
@@ -111291,6 +111315,18 @@
       "total_listings": 83
     },
     {
+      "card_id": 37975,
+      "name": "Bulbasaur",
+      "set_id": 5500023,
+      "set_name": "First Partner Pack",
+      "number": "044/102",
+      "rarity": "Promo",
+      "printing": "Normal",
+      "market_price_usd": 5.95,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 45
+    },
+    {
       "card_id": 38170,
       "name": "Altaria",
       "set_id": 5500197,
@@ -111435,18 +111471,6 @@
       "total_listings": 198
     },
     {
-      "card_id": 22103,
-      "name": "Coalossal VMAX (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "189/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.93,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 108
-    },
-    {
       "card_id": 26875,
       "name": "Silvally GX (Full Art)",
       "set_id": 5500043,
@@ -111493,18 +111517,6 @@
       "market_price_usd": 5.92,
       "market_price_as_of": "2026-11-26",
       "total_listings": 337
-    },
-    {
-      "card_id": 22095,
-      "name": "Leon (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "195/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.92,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 97
     },
     {
       "card_id": 2295479,
@@ -111831,6 +111843,18 @@
       "total_listings": 229
     },
     {
+      "card_id": 22102,
+      "name": "Bea (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "193/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.88,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 110
+    },
+    {
       "card_id": 2302000,
       "name": "Telepathic Psychic Energy - 088/088 (Cosmos Holo)",
       "set_id": 5500194,
@@ -111949,18 +111973,6 @@
       "market_price_usd": 5.87,
       "market_price_as_of": "2026-10-11",
       "total_listings": 209
-    },
-    {
-      "card_id": 31448,
-      "name": "Decidueye",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV003/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.87,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 100
     },
     {
       "card_id": 33233,
@@ -112167,6 +112179,18 @@
       "total_listings": 99
     },
     {
+      "card_id": 32976,
+      "name": "Alcremie V (Full Art)",
+      "set_id": 5500175,
+      "set_name": "Shining Fates",
+      "number": "064/072",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.83,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 187
+    },
+    {
       "card_id": 6552,
       "name": "Water Energy (2010 Play! Pokemon)",
       "set_id": 5500087,
@@ -112273,18 +112297,6 @@
       "market_price_usd": 5.81,
       "market_price_as_of": "2026-11-07",
       "total_listings": 157
-    },
-    {
-      "card_id": 31391,
-      "name": "Eternatus VMAX",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV122/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.81,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 169
     },
     {
       "card_id": 35460,
@@ -112503,18 +112515,6 @@
       "total_listings": 33
     },
     {
-      "card_id": 31446,
-      "name": "Raboot",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV016/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.79,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 97
-    },
-    {
       "card_id": 36713,
       "name": "Solrock",
       "set_id": 5500218,
@@ -112573,6 +112573,18 @@
       "market_price_usd": 5.78,
       "market_price_as_of": "2026-10-26",
       "total_listings": 94
+    },
+    {
+      "card_id": 31454,
+      "name": "Toxel",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV041/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.78,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 80
     },
     {
       "card_id": 34081,
@@ -112981,30 +112993,6 @@
       "market_price_usd": 5.74,
       "market_price_as_of": "2026-11-08",
       "total_listings": 166
-    },
-    {
-      "card_id": 31409,
-      "name": "Snom",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV033/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.74,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 87
-    },
-    {
-      "card_id": 31453,
-      "name": "Galarian Meowth",
-      "set_id": 5500042,
-      "set_name": "Shining Fates: Shiny Vault",
-      "number": "SV086/SV122",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.74,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 73
     },
     {
       "card_id": 32348,
@@ -113581,6 +113569,18 @@
       "market_price_usd": 5.68,
       "market_price_as_of": "2026-12-05",
       "total_listings": 92
+    },
+    {
+      "card_id": 22122,
+      "name": "Orbeetle VMAX (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "186/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.68,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 112
     },
     {
       "card_id": 25787,
@@ -114363,6 +114363,18 @@
       "total_listings": 61
     },
     {
+      "card_id": 32947,
+      "name": "Ditto VMAX",
+      "set_id": 5500175,
+      "set_name": "Shining Fates",
+      "number": "051/072",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.59,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 205
+    },
+    {
       "card_id": 34539,
       "name": "Buizel",
       "set_id": 5500135,
@@ -114469,6 +114481,18 @@
       "market_price_usd": 5.58,
       "market_price_as_of": "2026-11-30",
       "total_listings": 240
+    },
+    {
+      "card_id": 22095,
+      "name": "Leon (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "195/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.58,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 132
     },
     {
       "card_id": 26646,
@@ -114601,18 +114625,6 @@
       "market_price_usd": 5.57,
       "market_price_as_of": "2026-10-09",
       "total_listings": 447
-    },
-    {
-      "card_id": 22122,
-      "name": "Orbeetle VMAX (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "186/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.57,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 117
     },
     {
       "card_id": 27515,
@@ -115275,6 +115287,18 @@
       "total_listings": 51
     },
     {
+      "card_id": 21952,
+      "name": "Zacian",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "082/185",
+      "rarity": "Amazing Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.5,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 191
+    },
+    {
       "card_id": 28398,
       "name": "Hitmonchan",
       "set_id": 5500113,
@@ -115285,6 +115309,18 @@
       "market_price_usd": 5.5,
       "market_price_as_of": "2026-11-07",
       "total_listings": 96
+    },
+    {
+      "card_id": 31409,
+      "name": "Snom",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV033/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.5,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 118
     },
     {
       "card_id": 36056,
@@ -115633,6 +115669,18 @@
       "market_price_usd": 5.46,
       "market_price_as_of": "2026-11-28",
       "total_listings": 243
+    },
+    {
+      "card_id": 21941,
+      "name": "Raikou",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "050/185",
+      "rarity": "Amazing Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.46,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 155
     },
     {
       "card_id": 231,
@@ -117435,18 +117483,6 @@
       "total_listings": 115
     },
     {
-      "card_id": 22006,
-      "name": "Allister (Full Art)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "179/185",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.28,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 132
-    },
-    {
       "card_id": 28435,
       "name": "Gliscor (55)",
       "set_id": 5500113,
@@ -118311,6 +118347,18 @@
       "total_listings": 87
     },
     {
+      "card_id": 22006,
+      "name": "Allister (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "179/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.19,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 117
+    },
+    {
       "card_id": 31029,
       "name": "Unown [M]",
       "set_id": 5500046,
@@ -118621,6 +118669,18 @@
       "market_price_usd": 5.15,
       "market_price_as_of": "2026-10-24",
       "total_listings": 8
+    },
+    {
+      "card_id": 22120,
+      "name": "Allister (Secret)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "192/185",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.15,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 84
     },
     {
       "card_id": 22754,
@@ -119221,6 +119281,18 @@
       "market_price_usd": 5.11,
       "market_price_as_of": "2026-12-02",
       "total_listings": 31
+    },
+    {
+      "card_id": 22097,
+      "name": "Steelix V (Full Art)",
+      "set_id": 5500178,
+      "set_name": "SWSH04: Vivid Voltage",
+      "number": "176/185",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.1,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 135
     },
     {
       "card_id": 2295449,
@@ -119847,6 +119919,18 @@
       "total_listings": 21
     },
     {
+      "card_id": 31446,
+      "name": "Raboot",
+      "set_id": 5500042,
+      "set_name": "Shining Fates: Shiny Vault",
+      "number": "SV016/SV122",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.04,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 106
+    },
+    {
       "card_id": 33604,
       "name": "Crystal Shard",
       "set_id": 5500233,
@@ -120157,18 +120241,6 @@
       "market_price_usd": 5.01,
       "market_price_as_of": "2026-10-20",
       "total_listings": 73
-    },
-    {
-      "card_id": 22120,
-      "name": "Allister (Secret)",
-      "set_id": 5500178,
-      "set_name": "SWSH04: Vivid Voltage",
-      "number": "192/185",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.01,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 101
     },
     {
       "card_id": 22212,
