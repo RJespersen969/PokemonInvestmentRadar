@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-06T16:30:41.319415+00:00",
+  "generated_at": "2026-12-07T20:56:42.240711+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 65,
+  "next_set_index": 70,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 9,
-  "total_candidates": 10056,
-  "cards_with_price_history": 28487,
+  "api_calls": 13,
+  "total_candidates": 10064,
+  "cards_with_price_history": 28503,
   "candidates": [
     {
       "card_id": 20118,
@@ -2845,6 +2845,18 @@
       "market_price_usd": 162.47,
       "market_price_as_of": "2026-11-16",
       "total_listings": 20
+    },
+    {
+      "card_id": 34143,
+      "name": "Charizard VMAX (Secret)",
+      "set_id": 5500028,
+      "set_name": "Champion's Path",
+      "number": "74/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 162.16,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 99
     },
     {
       "card_id": 36607,
@@ -9483,18 +9495,6 @@
       "total_listings": 189
     },
     {
-      "card_id": 17511,
-      "name": "Snorlax VMAX (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "206/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 106.99,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 40
-    },
-    {
       "card_id": 38042,
       "name": "M Gardevoir EX (Full Art)",
       "set_id": 5500133,
@@ -9781,6 +9781,18 @@
       "market_price_usd": 104.95,
       "market_price_as_of": "2026-11-11",
       "total_listings": 11
+    },
+    {
+      "card_id": 17511,
+      "name": "Snorlax VMAX (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "206/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 104.89,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 57
     },
     {
       "card_id": 19829,
@@ -25023,18 +25035,6 @@
       "total_listings": 85
     },
     {
-      "card_id": 21029,
-      "name": "Boss's Orders (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "189/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 53.77,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 78
-    },
-    {
       "card_id": 31030,
       "name": "Celebi",
       "set_id": 5500046,
@@ -25045,6 +25045,18 @@
       "market_price_usd": 53.68,
       "market_price_as_of": "2026-11-07",
       "total_listings": 72
+    },
+    {
+      "card_id": 21029,
+      "name": "Boss's Orders (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "189/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 53.64,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 78
     },
     {
       "card_id": 32152,
@@ -26065,6 +26077,18 @@
       "market_price_usd": 51.64,
       "market_price_as_of": "2026-12-05",
       "total_listings": 32
+    },
+    {
+      "card_id": 17404,
+      "name": "Snorlax VMAX",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "142/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 51.62,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 80
     },
     {
       "card_id": 19523,
@@ -28839,18 +28863,6 @@
       "total_listings": 65
     },
     {
-      "card_id": 17404,
-      "name": "Snorlax VMAX",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "142/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 47.15,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 133
-    },
-    {
       "card_id": 26587,
       "name": "Skarmory (63)",
       "set_id": 5500166,
@@ -31539,18 +31551,6 @@
       "total_listings": 160
     },
     {
-      "card_id": 21025,
-      "name": "Boss's Orders (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "200/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 43.17,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 32
-    },
-    {
       "card_id": 36743,
       "name": "Deoxys VSTAR",
       "set_id": 5500218,
@@ -32655,6 +32655,18 @@
       "total_listings": 42
     },
     {
+      "card_id": 21025,
+      "name": "Boss's Orders (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "200/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 41.54,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 45
+    },
+    {
       "card_id": 34637,
       "name": "Rain Castform",
       "set_id": 5500231,
@@ -33565,6 +33577,18 @@
       "market_price_usd": 40.33,
       "market_price_as_of": "2026-11-10",
       "total_listings": 79
+    },
+    {
+      "card_id": 21063,
+      "name": "Ninetales V (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "177/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.32,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 34
     },
     {
       "card_id": 31294,
@@ -35415,18 +35439,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 22450,
-      "name": "Charizard VMAX",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "020/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.74,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 229
-    },
-    {
       "card_id": 33250,
       "name": "Relicanth",
       "set_id": 5500220,
@@ -36279,18 +36291,6 @@
       "total_listings": 33
     },
     {
-      "card_id": 21063,
-      "name": "Ninetales V (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "177/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 37.8,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 41
-    },
-    {
       "card_id": 34299,
       "name": "Flareon",
       "set_id": 5500102,
@@ -36841,6 +36841,18 @@
       "market_price_usd": 37.08,
       "market_price_as_of": "2026-11-03",
       "total_listings": 157
+    },
+    {
+      "card_id": 22450,
+      "name": "Charizard VMAX",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "020/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 37.07,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 188
     },
     {
       "card_id": 33502,
@@ -39327,18 +39339,6 @@
       "total_listings": 27
     },
     {
-      "card_id": 17481,
-      "name": "Marnie (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "200/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 34.86,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 125
-    },
-    {
       "card_id": 29461,
       "name": "Sabrina's Golduck",
       "set_id": 5500085,
@@ -41067,18 +41067,6 @@
       "total_listings": 85
     },
     {
-      "card_id": 17458,
-      "name": "Snorlax V (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "197/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.99,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 60
-    },
-    {
       "card_id": 236,
       "name": "Dark Tyranitar (19) - 2005 (Takashi Yoneda)",
       "set_id": 5500029,
@@ -42001,6 +41989,18 @@
       "market_price_usd": 32.07,
       "market_price_as_of": "2026-11-12",
       "total_listings": 47
+    },
+    {
+      "card_id": 17458,
+      "name": "Snorlax V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "197/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.05,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 46
     },
     {
       "card_id": 32590,
@@ -43837,6 +43837,18 @@
       "market_price_usd": 30.29,
       "market_price_as_of": "2026-11-04",
       "total_listings": 15
+    },
+    {
+      "card_id": 17481,
+      "name": "Marnie (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "200/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.28,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 158
     },
     {
       "card_id": 14628,
@@ -48375,18 +48387,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 17523,
-      "name": "Morpeko VMAX (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "204/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.81,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 29
-    },
-    {
       "card_id": 32280,
       "name": "Pokemon Personality Test",
       "set_id": 5500156,
@@ -50487,6 +50487,18 @@
       "total_listings": 36
     },
     {
+      "card_id": 21129,
+      "name": "Toxtricity VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "196/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.3,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 37
+    },
+    {
       "card_id": 4534,
       "name": "Groudon - 81/168 (Cosmos Holo) (Gamestop Promo)",
       "set_id": 5500123,
@@ -51313,6 +51325,18 @@
       "market_price_usd": 24.82,
       "market_price_as_of": "2026-11-30",
       "total_listings": 149
+    },
+    {
+      "card_id": 17523,
+      "name": "Morpeko VMAX (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "204/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.81,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 35
     },
     {
       "card_id": 12669,
@@ -52995,6 +53019,18 @@
       "total_listings": 72
     },
     {
+      "card_id": 17557,
+      "name": "Lapras VMAX (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "203/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.52,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 65
+    },
+    {
       "card_id": 29897,
       "name": "Brock's Sandslash",
       "set_id": 5500157,
@@ -53895,18 +53931,6 @@
       "total_listings": 121
     },
     {
-      "card_id": 21133,
-      "name": "Dragapult VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "197/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.04,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 32
-    },
-    {
       "card_id": 28499,
       "name": "Metagross",
       "set_id": 5500113,
@@ -53917,18 +53941,6 @@
       "market_price_usd": 23.03,
       "market_price_as_of": "2026-11-06",
       "total_listings": 42
-    },
-    {
-      "card_id": 21129,
-      "name": "Toxtricity VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "196/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.02,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 34
     },
     {
       "card_id": 6388,
@@ -54097,6 +54109,18 @@
       "market_price_usd": 22.91,
       "market_price_as_of": "2026-10-23",
       "total_listings": 151
+    },
+    {
+      "card_id": 21133,
+      "name": "Dragapult VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "197/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.9,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 44
     },
     {
       "card_id": 35952,
@@ -56079,18 +56103,6 @@
       "total_listings": 16
     },
     {
-      "card_id": 17557,
-      "name": "Lapras VMAX (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "203/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.54,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 66
-    },
-    {
       "card_id": 33665,
       "name": "Ralts - 68/109",
       "set_id": 5500228,
@@ -57183,18 +57195,6 @@
       "total_listings": 131
     },
     {
-      "card_id": 17562,
-      "name": "Zacian V (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "211/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.82,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 83
-    },
-    {
       "card_id": 32041,
       "name": "Nidorino",
       "set_id": 5500230,
@@ -57313,6 +57313,18 @@
       "market_price_usd": 20.78,
       "market_price_as_of": "2026-11-08",
       "total_listings": 248
+    },
+    {
+      "card_id": 20926,
+      "name": "Magikarp",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "039/192",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.77,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 372
     },
     {
       "card_id": 32762,
@@ -58983,18 +58995,6 @@
       "total_listings": 55
     },
     {
-      "card_id": 21017,
-      "name": "Sonia (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "192/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.0,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 114
-    },
-    {
       "card_id": 2298980,
       "name": "Colress's Tenacity - 057/064 (Ultra Ball League)",
       "set_id": 5500237,
@@ -59955,18 +59955,6 @@
       "total_listings": 9
     },
     {
-      "card_id": 20926,
-      "name": "Magikarp",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "039/192",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.74,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 291
-    },
-    {
       "card_id": 38133,
       "name": "Flareon",
       "set_id": 5500144,
@@ -60277,18 +60265,6 @@
       "market_price_usd": 19.58,
       "market_price_as_of": "2026-11-04",
       "total_listings": 16
-    },
-    {
-      "card_id": 17515,
-      "name": "Marnie (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "208/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.57,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 115
     },
     {
       "card_id": 22843,
@@ -60711,18 +60687,6 @@
       "total_listings": 88
     },
     {
-      "card_id": 21130,
-      "name": "Cinderace VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "194/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.37,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 46
-    },
-    {
       "card_id": 26883,
       "name": "Olivia (Full Art)",
       "set_id": 5500043,
@@ -61081,6 +61045,18 @@
       "market_price_usd": 19.25,
       "market_price_as_of": "2026-10-23",
       "total_listings": 24
+    },
+    {
+      "card_id": 34138,
+      "name": "Gardevoir VMAX (Secret)",
+      "set_id": 5500028,
+      "set_name": "Champion's Path",
+      "number": "76/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.25,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 73
     },
     {
       "card_id": 5806,
@@ -62355,6 +62331,18 @@
       "total_listings": 29
     },
     {
+      "card_id": 21017,
+      "name": "Sonia (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "192/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.62,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 113
+    },
+    {
       "card_id": 26315,
       "name": "Charizard EX",
       "set_id": 5500147,
@@ -63517,6 +63505,18 @@
       "market_price_usd": 18.12,
       "market_price_as_of": "2026-11-04",
       "total_listings": 9
+    },
+    {
+      "card_id": 17562,
+      "name": "Zacian V (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "211/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.11,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 92
     },
     {
       "card_id": 4506,
@@ -65019,16 +65019,16 @@
       "total_listings": 96
     },
     {
-      "card_id": 22580,
-      "name": "Butterfree VMAX (Secret)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "190/189",
+      "card_id": 17515,
+      "name": "Marnie (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "208/202",
       "rarity": "Secret Rare",
       "printing": "Holofoil",
       "market_price_usd": 17.42,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 100
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 121
     },
     {
       "card_id": 36784,
@@ -65271,18 +65271,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 34138,
-      "name": "Gardevoir VMAX (Secret)",
-      "set_id": 5500028,
-      "set_name": "Champion's Path",
-      "number": "76/73",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.33,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 63
-    },
-    {
       "card_id": 13466,
       "name": "Lacey - 175/131",
       "set_id": 5500017,
@@ -65377,6 +65365,18 @@
       "market_price_usd": 17.28,
       "market_price_as_of": "2026-11-04",
       "total_listings": 49
+    },
+    {
+      "card_id": 22580,
+      "name": "Butterfree VMAX (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "190/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.27,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 96
     },
     {
       "card_id": 15628,
@@ -66289,6 +66289,18 @@
       "market_price_usd": 16.87,
       "market_price_as_of": "2026-10-24",
       "total_listings": 17
+    },
+    {
+      "card_id": 21003,
+      "name": "Frosmoth (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "204/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.87,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 26
     },
     {
       "card_id": 28236,
@@ -67659,6 +67671,18 @@
       "total_listings": 9
     },
     {
+      "card_id": 21132,
+      "name": "Milotic V (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "179/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.35,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 62
+    },
+    {
       "card_id": 2302212,
       "name": "Mega Dragonite ex - 152/217",
       "set_id": 5500194,
@@ -68523,6 +68547,18 @@
       "total_listings": 175
     },
     {
+      "card_id": 21130,
+      "name": "Cinderace VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "194/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.98,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 38
+    },
+    {
       "card_id": 36335,
       "name": "Imposter Oak's Revenge",
       "set_id": 5500190,
@@ -69075,6 +69111,18 @@
       "total_listings": 2
     },
     {
+      "card_id": 20949,
+      "name": "Ninetales",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "025/192",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.74,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 219
+    },
+    {
       "card_id": 25380,
       "name": "Yveltal EX",
       "set_id": 5500120,
@@ -69205,18 +69253,6 @@
       "market_price_usd": 15.72,
       "market_price_as_of": "2026-10-27",
       "total_listings": 7
-    },
-    {
-      "card_id": 21132,
-      "name": "Milotic V (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "179/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.71,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 65
     },
     {
       "card_id": 33533,
@@ -70249,6 +70285,18 @@
       "market_price_usd": 15.26,
       "market_price_as_of": "2026-10-21",
       "total_listings": 100
+    },
+    {
+      "card_id": 17476,
+      "name": "Morpeko V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "190/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.26,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 51
     },
     {
       "card_id": 27468,
@@ -71919,18 +71967,6 @@
       "total_listings": 222
     },
     {
-      "card_id": 21136,
-      "name": "Sonia (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "203/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.76,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 55
-    },
-    {
       "card_id": 14374,
       "name": "Dewott - 106/086",
       "set_id": 5500153,
@@ -72193,30 +72229,6 @@
       "market_price_usd": 14.67,
       "market_price_as_of": "2026-11-05",
       "total_listings": 86
-    },
-    {
-      "card_id": 21003,
-      "name": "Frosmoth (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "204/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.66,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 60
-    },
-    {
-      "card_id": 22604,
-      "name": "Salamence VMAX (Secret)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "194/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.66,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 96
     },
     {
       "card_id": 30261,
@@ -73731,6 +73743,18 @@
       "total_listings": 95
     },
     {
+      "card_id": 17548,
+      "name": "Zamazenta V (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "212/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.17,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 45
+    },
+    {
       "card_id": 31328,
       "name": "Cleffa",
       "set_id": 5500037,
@@ -74631,6 +74655,18 @@
       "total_listings": 11
     },
     {
+      "card_id": 21136,
+      "name": "Sonia (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "203/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.89,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 49
+    },
+    {
       "card_id": 38265,
       "name": "Cinccino",
       "set_id": 5500098,
@@ -74701,6 +74737,18 @@
       "market_price_usd": 13.86,
       "market_price_as_of": "2026-11-17",
       "total_listings": 131
+    },
+    {
+      "card_id": 29648,
+      "name": "Charizard GX - 9/68 (#60 Charizard Stamped)",
+      "set_id": 5500131,
+      "set_name": "Battle Academy",
+      "number": "009/068",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.85,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 120
     },
     {
       "card_id": 34657,
@@ -74905,6 +74953,18 @@
       "market_price_usd": 13.8,
       "market_price_as_of": "2026-10-23",
       "total_listings": 71
+    },
+    {
+      "card_id": 22565,
+      "name": "Scizor VMAX (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "193/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.79,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 66
     },
     {
       "card_id": 26370,
@@ -75843,6 +75903,18 @@
       "total_listings": 74
     },
     {
+      "card_id": 21096,
+      "name": "Galarian Perrserker (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "205/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.44,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 57
+    },
+    {
       "card_id": 27538,
       "name": "Croagunk",
       "set_id": 5500063,
@@ -75925,6 +75997,18 @@
       "market_price_usd": 13.41,
       "market_price_as_of": "2026-10-21",
       "total_listings": 44
+    },
+    {
+      "card_id": 21105,
+      "name": "Inteleon VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "195/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.41,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 38
     },
     {
       "card_id": 25628,
@@ -76203,18 +76287,6 @@
       "total_listings": 116
     },
     {
-      "card_id": 29648,
-      "name": "Charizard GX - 9/68 (#60 Charizard Stamped)",
-      "set_id": 5500131,
-      "set_name": "Battle Academy",
-      "number": "009/068",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 13.31,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 130
-    },
-    {
       "card_id": 37493,
       "name": "Alolan Vulpix - 21a/145",
       "set_id": 5500060,
@@ -76383,18 +76455,6 @@
       "total_listings": 53
     },
     {
-      "card_id": 17548,
-      "name": "Zamazenta V (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "212/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.25,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 74
-    },
-    {
       "card_id": 25352,
       "name": "Jigglypuff (88)",
       "set_id": 5500120,
@@ -76429,18 +76489,6 @@
       "market_price_usd": 13.25,
       "market_price_as_of": "2026-11-10",
       "total_listings": 87
-    },
-    {
-      "card_id": 21096,
-      "name": "Galarian Perrserker (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "205/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.24,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 57
     },
     {
       "card_id": 5571,
@@ -77151,6 +77199,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 22604,
+      "name": "Salamence VMAX (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "194/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.01,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 109
+    },
+    {
       "card_id": 38058,
       "name": "Chikorita",
       "set_id": 5500133,
@@ -77185,18 +77245,6 @@
       "market_price_usd": 13.0,
       "market_price_as_of": "2026-10-28",
       "total_listings": 8
-    },
-    {
-      "card_id": 17499,
-      "name": "Sableye V (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "194/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.0,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 90
     },
     {
       "card_id": 19536,
@@ -77497,6 +77545,18 @@
       "market_price_usd": 12.94,
       "market_price_as_of": "2026-12-05",
       "total_listings": 124
+    },
+    {
+      "card_id": 17499,
+      "name": "Sableye V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "194/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.93,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 64
     },
     {
       "card_id": 26608,
@@ -78675,18 +78735,6 @@
       "total_listings": 87
     },
     {
-      "card_id": 17476,
-      "name": "Morpeko V (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "190/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.53,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 56
-    },
-    {
       "card_id": 31484,
       "name": "Applin",
       "set_id": 5500042,
@@ -79419,18 +79467,6 @@
       "total_listings": 192
     },
     {
-      "card_id": 21105,
-      "name": "Inteleon VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "195/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.32,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 42
-    },
-    {
       "card_id": 24643,
       "name": "Rescue Stretcher (Secret)",
       "set_id": 5500119,
@@ -79681,6 +79717,18 @@
       "market_price_usd": 12.25,
       "market_price_as_of": "2026-10-27",
       "total_listings": 15
+    },
+    {
+      "card_id": 17369,
+      "name": "Gengar",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "085/202",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.24,
+      "market_price_as_of": "2026-12-06",
+      "total_listings": 152
     },
     {
       "card_id": 33726,
@@ -80029,18 +80077,6 @@
       "market_price_usd": 12.11,
       "market_price_as_of": "2026-10-21",
       "total_listings": 143
-    },
-    {
-      "card_id": 21112,
-      "name": "Rillaboom VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "193/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.1,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 58
     },
     {
       "card_id": 32504,
@@ -80847,6 +80883,18 @@
       "total_listings": 35
     },
     {
+      "card_id": 21112,
+      "name": "Rillaboom VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "193/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.91,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 49
+    },
+    {
       "card_id": 23302,
       "name": "Flapple VMAX (Secret)",
       "set_id": 5500041,
@@ -81205,6 +81253,18 @@
       "market_price_usd": 11.81,
       "market_price_as_of": "2026-11-23",
       "total_listings": 251
+    },
+    {
+      "card_id": 17383,
+      "name": "Snorlax V",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "141/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.81,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 168
     },
     {
       "card_id": 22829,
@@ -81999,18 +82059,6 @@
       "total_listings": 134
     },
     {
-      "card_id": 21057,
-      "name": "Dragapult V (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "183/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.6,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 107
-    },
-    {
       "card_id": 38836,
       "name": "Alolan Sandshrew - 4/12",
       "set_id": 5500203,
@@ -82057,18 +82105,6 @@
       "market_price_usd": 11.58,
       "market_price_as_of": "2026-10-26",
       "total_listings": 38
-    },
-    {
-      "card_id": 22565,
-      "name": "Scizor VMAX (Secret)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "193/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.58,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 93
     },
     {
       "card_id": 24766,
@@ -82501,18 +82537,6 @@
       "market_price_usd": 11.47,
       "market_price_as_of": "2026-10-26",
       "total_listings": 71
-    },
-    {
-      "card_id": 17444,
-      "name": "Air Balloon (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "213/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.46,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 119
     },
     {
       "card_id": 31230,
@@ -83811,6 +83835,18 @@
       "total_listings": 354
     },
     {
+      "card_id": 21057,
+      "name": "Dragapult V (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "183/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.09,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 109
+    },
+    {
       "card_id": 19649,
       "name": "Pupitar",
       "set_id": 5500141,
@@ -84519,18 +84555,6 @@
       "total_listings": 48
     },
     {
-      "card_id": 17545,
-      "name": "Quick Ball (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "216/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.9,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 114
-    },
-    {
       "card_id": 4161,
       "name": "Team Rocket's Tyranitar (Prerelease)",
       "set_id": 5500123,
@@ -85237,6 +85261,18 @@
       "market_price_usd": 10.72,
       "market_price_as_of": "2026-11-05",
       "total_listings": 36
+    },
+    {
+      "card_id": 17444,
+      "name": "Air Balloon (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "213/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.71,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 127
     },
     {
       "card_id": 18304,
@@ -86379,18 +86415,6 @@
       "total_listings": 34
     },
     {
-      "card_id": 20949,
-      "name": "Ninetales",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "025/192",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.39,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 194
-    },
-    {
       "card_id": 4178,
       "name": "Reshiram (Phantasmal Flames Stamped)",
       "set_id": 5500123,
@@ -86773,6 +86797,18 @@
       "market_price_usd": 10.31,
       "market_price_as_of": "2026-11-28",
       "total_listings": 91
+    },
+    {
+      "card_id": 22518,
+      "name": "Eternatus VMAX (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "192/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.31,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 99
     },
     {
       "card_id": 24749,
@@ -87433,6 +87469,18 @@
       "market_price_usd": 10.15,
       "market_price_as_of": "2026-11-30",
       "total_listings": 268
+    },
+    {
+      "card_id": 17545,
+      "name": "Quick Ball (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "216/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.15,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 107
     },
     {
       "card_id": 19717,
@@ -88477,18 +88525,6 @@
       "market_price_usd": 9.98,
       "market_price_as_of": "2026-11-30",
       "total_listings": 226
-    },
-    {
-      "card_id": 22518,
-      "name": "Eternatus VMAX (Secret)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "192/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.98,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 123
     },
     {
       "card_id": 32546,
@@ -91143,6 +91179,18 @@
       "total_listings": 58
     },
     {
+      "card_id": 29651,
+      "name": "Mewtwo GX - 31/68 (Mewtwo Stamped)",
+      "set_id": 5500131,
+      "set_name": "Battle Academy",
+      "number": "031/068",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 9.37,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 85
+    },
+    {
       "card_id": 34030,
       "name": "Lum Berry",
       "set_id": 5500222,
@@ -91263,18 +91311,6 @@
       "total_listings": 79
     },
     {
-      "card_id": 29651,
-      "name": "Mewtwo GX - 31/68 (Mewtwo Stamped)",
-      "set_id": 5500131,
-      "set_name": "Battle Academy",
-      "number": "031/068",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 9.34,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 101
-    },
-    {
       "card_id": 31363,
       "name": "Jumpluff",
       "set_id": 5500037,
@@ -91357,18 +91393,6 @@
       "market_price_usd": 9.33,
       "market_price_as_of": "2026-10-24",
       "total_listings": 2
-    },
-    {
-      "card_id": 17369,
-      "name": "Gengar",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "085/202",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.33,
-      "market_price_as_of": "2026-10-19",
-      "total_listings": 197
     },
     {
       "card_id": 24720,
@@ -91597,18 +91621,6 @@
       "market_price_usd": 9.3,
       "market_price_as_of": "2026-11-04",
       "total_listings": 93
-    },
-    {
-      "card_id": 17383,
-      "name": "Snorlax V",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "141/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.29,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 157
     },
     {
       "card_id": 36224,
@@ -92931,6 +92943,18 @@
       "total_listings": 4
     },
     {
+      "card_id": 17462,
+      "name": "Lapras V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "189/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.99,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 42
+    },
+    {
       "card_id": 28370,
       "name": "Riolu",
       "set_id": 5500113,
@@ -93841,6 +93865,18 @@
       "market_price_usd": 8.8,
       "market_price_as_of": "2026-10-21",
       "total_listings": 127
+    },
+    {
+      "card_id": 21138,
+      "name": "Oleana (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "202/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.8,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 55
     },
     {
       "card_id": 28263,
@@ -94839,6 +94875,18 @@
       "total_listings": 140
     },
     {
+      "card_id": 22429,
+      "name": "Charizard V",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "019/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.6,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 175
+    },
+    {
       "card_id": 25007,
       "name": "Team Skull Grunt (Full Art)",
       "set_id": 5500018,
@@ -95247,6 +95295,18 @@
       "total_listings": 281
     },
     {
+      "card_id": 21137,
+      "name": "Malamar VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "198/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.51,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 50
+    },
+    {
       "card_id": 30069,
       "name": "Pecharunt ex - 039/064",
       "set_id": 5500139,
@@ -95365,18 +95425,6 @@
       "market_price_usd": 8.5,
       "market_price_as_of": "2026-10-23",
       "total_listings": 79
-    },
-    {
-      "card_id": 21137,
-      "name": "Malamar VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "198/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.5,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 51
     },
     {
       "card_id": 26114,
@@ -95917,6 +95965,18 @@
       "market_price_usd": 8.39,
       "market_price_as_of": "2026-10-21",
       "total_listings": 205
+    },
+    {
+      "card_id": 21114,
+      "name": "Copperajah VMAX (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "199/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.39,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 81
     },
     {
       "card_id": 32822,
@@ -97527,18 +97587,6 @@
       "total_listings": 238
     },
     {
-      "card_id": 21011,
-      "name": "Oleana (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "191/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.07,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 110
-    },
-    {
       "card_id": 21630,
       "name": "Regidrago VSTAR (Secret)",
       "set_id": 5500161,
@@ -97561,18 +97609,6 @@
       "market_price_usd": 8.07,
       "market_price_as_of": "2026-10-31",
       "total_listings": 42
-    },
-    {
-      "card_id": 21114,
-      "name": "Copperajah VMAX (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "199/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.06,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 75
     },
     {
       "card_id": 33934,
@@ -99243,6 +99279,18 @@
       "total_listings": 17
     },
     {
+      "card_id": 21119,
+      "name": "Cinderace V (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "178/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.79,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 36
+    },
+    {
       "card_id": 26993,
       "name": "Trapinch",
       "set_id": 5500140,
@@ -99529,18 +99577,6 @@
       "market_price_usd": 7.75,
       "market_price_as_of": "2026-10-31",
       "total_listings": 32
-    },
-    {
-      "card_id": 21138,
-      "name": "Oleana (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "202/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.75,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 59
     },
     {
       "card_id": 28380,
@@ -100479,6 +100515,18 @@
       "total_listings": 19
     },
     {
+      "card_id": 21011,
+      "name": "Oleana (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "191/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.52,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 110
+    },
+    {
       "card_id": 36015,
       "name": "Full Flame",
       "set_id": 5500223,
@@ -100573,18 +100621,6 @@
       "market_price_usd": 7.51,
       "market_price_as_of": "2026-12-04",
       "total_listings": 207
-    },
-    {
-      "card_id": 22510,
-      "name": "Rillaboom (Secret)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "197/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.51,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 128
     },
     {
       "card_id": 38327,
@@ -101823,6 +101859,18 @@
       "total_listings": 62
     },
     {
+      "card_id": 22493,
+      "name": "Butterfree V (Full Art)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "177/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.3,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 91
+    },
+    {
       "card_id": 24314,
       "name": "Sceptile",
       "set_id": 5500088,
@@ -101893,6 +101941,18 @@
       "market_price_usd": 7.29,
       "market_price_as_of": "2026-11-01",
       "total_listings": 141
+    },
+    {
+      "card_id": 29652,
+      "name": "Charizard - 3/70 (#39 Charizard Stamped)",
+      "set_id": 5500131,
+      "set_name": "Battle Academy",
+      "number": "003/070",
+      "rarity": "Promo",
+      "printing": "Normal",
+      "market_price_usd": 7.28,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 59
     },
     {
       "card_id": 31077,
@@ -102303,16 +102363,16 @@
       "total_listings": 89
     },
     {
-      "card_id": 22429,
-      "name": "Charizard V",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "019/189",
+      "card_id": 17389,
+      "name": "Lapras VMAX",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "050/202",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
       "market_price_usd": 7.21,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 214
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 94
     },
     {
       "card_id": 28144,
@@ -103911,18 +103971,6 @@
       "total_listings": 34
     },
     {
-      "card_id": 17462,
-      "name": "Lapras V (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "189/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.96,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 64
-    },
-    {
       "card_id": 34989,
       "name": "Aipom (51)",
       "set_id": 5500174,
@@ -104977,6 +105025,18 @@
       "market_price_usd": 6.79,
       "market_price_as_of": "2026-12-03",
       "total_listings": 88
+    },
+    {
+      "card_id": 22435,
+      "name": "Butterfree VMAX",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "002/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.79,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 172
     },
     {
       "card_id": 243,
@@ -106287,18 +106347,6 @@
       "total_listings": 98
     },
     {
-      "card_id": 21119,
-      "name": "Cinderace V (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "178/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.6,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 82
-    },
-    {
       "card_id": 35548,
       "name": "Totodile",
       "set_id": 5500058,
@@ -106537,6 +106585,18 @@
       "market_price_usd": 6.57,
       "market_price_as_of": "2026-10-23",
       "total_listings": 10
+    },
+    {
+      "card_id": 17487,
+      "name": "Zacian V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "195/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.57,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 88
     },
     {
       "card_id": 21289,
@@ -106863,18 +106923,6 @@
       "total_listings": 305
     },
     {
-      "card_id": 34129,
-      "name": "Drednaw VMAX (Secret)",
-      "set_id": 5500028,
-      "set_name": "Champion's Path",
-      "number": "75/73",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.52,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 121
-    },
-    {
       "card_id": 35454,
       "name": "Team Aqua Schemer",
       "set_id": 5500225,
@@ -106969,18 +107017,6 @@
       "market_price_usd": 6.51,
       "market_price_as_of": "2026-12-02",
       "total_listings": 35
-    },
-    {
-      "card_id": 21141,
-      "name": "Milo (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "201/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.5,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 59
     },
     {
       "card_id": 26906,
@@ -107089,6 +107125,18 @@
       "market_price_usd": 6.49,
       "market_price_as_of": "2026-11-25",
       "total_listings": 498
+    },
+    {
+      "card_id": 22510,
+      "name": "Rillaboom (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "197/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.49,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 99
     },
     {
       "card_id": 31820,
@@ -107499,18 +107547,6 @@
       "total_listings": 83
     },
     {
-      "card_id": 22522,
-      "name": "Centiskorch VMAX (Secret)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "191/189",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.43,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 141
-    },
-    {
       "card_id": 24790,
       "name": "Shaymin (15)",
       "set_id": 5500013,
@@ -107617,6 +107653,18 @@
       "market_price_usd": 6.41,
       "market_price_as_of": "2026-11-26",
       "total_listings": 511
+    },
+    {
+      "card_id": 22479,
+      "name": "Houndoom V (Full Art)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "178/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.41,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 71
     },
     {
       "card_id": 30781,
@@ -107811,18 +107859,6 @@
       "total_listings": 71
     },
     {
-      "card_id": 22427,
-      "name": "Mew V",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "069/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.38,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 244
-    },
-    {
       "card_id": 28446,
       "name": "Tauros",
       "set_id": 5500113,
@@ -107907,16 +107943,16 @@
       "total_listings": 43
     },
     {
-      "card_id": 29652,
-      "name": "Charizard - 3/70 (#39 Charizard Stamped)",
-      "set_id": 5500131,
-      "set_name": "Battle Academy",
-      "number": "003/070",
-      "rarity": "Promo",
-      "printing": "Normal",
-      "market_price_usd": 6.37,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 69
+      "card_id": 17559,
+      "name": "Stonjourner VMAX (Secret)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "205/202",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.36,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 102
     },
     {
       "card_id": 31333,
@@ -108651,6 +108687,18 @@
       "total_listings": 6
     },
     {
+      "card_id": 21141,
+      "name": "Milo (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "201/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.25,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 59
+    },
+    {
       "card_id": 30917,
       "name": "Crobat - 56/149 (Cosmos Holo)",
       "set_id": 5500103,
@@ -108697,18 +108745,6 @@
       "market_price_usd": 6.24,
       "market_price_as_of": "2026-12-05",
       "total_listings": 228
-    },
-    {
-      "card_id": 22479,
-      "name": "Houndoom V (Full Art)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "178/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.24,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 129
     },
     {
       "card_id": 24081,
@@ -109441,6 +109477,18 @@
       "market_price_usd": 6.16,
       "market_price_as_of": "2026-10-27",
       "total_listings": 20
+    },
+    {
+      "card_id": 22522,
+      "name": "Centiskorch VMAX (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "191/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.15,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 109
     },
     {
       "card_id": 27540,
@@ -110367,6 +110415,18 @@
       "total_listings": 59
     },
     {
+      "card_id": 34129,
+      "name": "Drednaw VMAX (Secret)",
+      "set_id": 5500028,
+      "set_name": "Champion's Path",
+      "number": "75/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.06,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 99
+    },
+    {
       "card_id": 36051,
       "name": "Gabite",
       "set_id": 5500083,
@@ -110667,18 +110727,6 @@
       "total_listings": 60
     },
     {
-      "card_id": 17559,
-      "name": "Stonjourner VMAX (Secret)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "205/202",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.02,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 99
-    },
-    {
       "card_id": 17861,
       "name": "Duraludon VMAX (Secret)",
       "set_id": 5500048,
@@ -110907,6 +110955,18 @@
       "total_listings": 5
     },
     {
+      "card_id": 17503,
+      "name": "Wobbuffet V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "191/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.99,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 68
+    },
+    {
       "card_id": 1818,
       "name": "Uxie - 2010 (Mychael Bryan)",
       "set_id": 5500029,
@@ -111063,6 +111123,18 @@
       "total_listings": 98
     },
     {
+      "card_id": 22427,
+      "name": "Mew V",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "069/189",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.98,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 219
+    },
+    {
       "card_id": 27942,
       "name": "Arcanine",
       "set_id": 5500188,
@@ -111157,18 +111229,6 @@
       "market_price_usd": 5.97,
       "market_price_as_of": "2026-11-28",
       "total_listings": 87
-    },
-    {
-      "card_id": 21056,
-      "name": "Toxtricity V (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "182/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.97,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 74
     },
     {
       "card_id": 25171,
@@ -111361,18 +111421,6 @@
       "market_price_usd": 5.94,
       "market_price_as_of": "2026-10-13",
       "total_listings": 327
-    },
-    {
-      "card_id": 22493,
-      "name": "Butterfree V (Full Art)",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "177/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.94,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 101
     },
     {
       "card_id": 27635,
@@ -112335,18 +112383,6 @@
       "total_listings": 34
     },
     {
-      "card_id": 17487,
-      "name": "Zacian V (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "195/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.8,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 110
-    },
-    {
       "card_id": 2163502,
       "name": "Mega Zeraora ex - 098/084",
       "set_id": 5500216,
@@ -112585,18 +112621,6 @@
       "market_price_usd": 5.78,
       "market_price_as_of": "2026-12-06",
       "total_listings": 80
-    },
-    {
-      "card_id": 34081,
-      "name": "Alcremie VMAX",
-      "set_id": 5500028,
-      "set_name": "Champion's Path",
-      "number": "23/73",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.78,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 129
     },
     {
       "card_id": 34460,
@@ -114819,18 +114843,6 @@
       "total_listings": 79
     },
     {
-      "card_id": 22435,
-      "name": "Butterfree VMAX",
-      "set_id": 5500107,
-      "set_name": "SWSH03: Darkness Ablaze",
-      "number": "002/189",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.55,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 166
-    },
-    {
       "card_id": 35724,
       "name": "Octillery",
       "set_id": 5500167,
@@ -115167,6 +115179,18 @@
       "total_listings": 14
     },
     {
+      "card_id": 20968,
+      "name": "Ninetales V",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "026/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.51,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 166
+    },
+    {
       "card_id": 28670,
       "name": "Virbank City Gym",
       "set_id": 5500155,
@@ -115417,6 +115441,18 @@
       "market_price_usd": 5.49,
       "market_price_as_of": "2026-10-28",
       "total_listings": 67
+    },
+    {
+      "card_id": 34081,
+      "name": "Alcremie VMAX",
+      "set_id": 5500028,
+      "set_name": "Champion's Path",
+      "number": "23/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.49,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 162
     },
     {
       "card_id": 34548,
@@ -115957,6 +115993,18 @@
       "market_price_usd": 5.44,
       "market_price_as_of": "2026-12-05",
       "total_listings": 10
+    },
+    {
+      "card_id": 21056,
+      "name": "Toxtricity V (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "182/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.44,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 55
     },
     {
       "card_id": 29109,
@@ -117375,6 +117423,18 @@
       "total_listings": 334
     },
     {
+      "card_id": 21049,
+      "name": "Scoop Up Net (Secret)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "207/192",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.29,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 114
+    },
+    {
       "card_id": 21383,
       "name": "Adaman (Secret)",
       "set_id": 5500099,
@@ -117469,18 +117529,6 @@
       "market_price_usd": 5.28,
       "market_price_as_of": "2026-11-26",
       "total_listings": 477
-    },
-    {
-      "card_id": 21049,
-      "name": "Scoop Up Net (Secret)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "207/192",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.28,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 115
     },
     {
       "card_id": 28435,
@@ -118131,6 +118179,30 @@
       "total_listings": 11
     },
     {
+      "card_id": 17388,
+      "name": "Galarian Rapidash",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "082/202",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.21,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 165
+    },
+    {
+      "card_id": 17480,
+      "name": "Torkoal V (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "188/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.21,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 117
+    },
+    {
       "card_id": 18916,
       "name": "Agatha (Full Art)",
       "set_id": 5500170,
@@ -118405,6 +118477,18 @@
       "market_price_usd": 5.18,
       "market_price_as_of": "2026-11-27",
       "total_listings": 338
+    },
+    {
+      "card_id": 21111,
+      "name": "Malamar V (Full Art)",
+      "set_id": 5500094,
+      "set_name": "SWSH02: Rebel Clash",
+      "number": "186/192",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.18,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 79
     },
     {
       "card_id": 32353,
@@ -119295,6 +119379,18 @@
       "total_listings": 135
     },
     {
+      "card_id": 22550,
+      "name": "Coalossal (Secret)",
+      "set_id": 5500107,
+      "set_name": "SWSH03: Darkness Ablaze",
+      "number": "198/189",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.1,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 118
+    },
+    {
       "card_id": 2295449,
       "name": "Lillie's Clefairy ex - 2025 (Riley McKay)",
       "set_id": 5500029,
@@ -119521,6 +119617,18 @@
       "market_price_usd": 5.08,
       "market_price_as_of": "2026-10-10",
       "total_listings": 82
+    },
+    {
+      "card_id": 17522,
+      "name": "Professor's Research (Full Art)",
+      "set_id": 5500025,
+      "set_name": "SWSH01: Sword & Shield Base Set",
+      "number": "201/202",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.08,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 137
     },
     {
       "card_id": 2133411,
@@ -119761,18 +119869,6 @@
       "market_price_usd": 5.06,
       "market_price_as_of": "2026-11-21",
       "total_listings": 143
-    },
-    {
-      "card_id": 17503,
-      "name": "Wobbuffet V (Full Art)",
-      "set_id": 5500025,
-      "set_name": "SWSH01: Sword & Shield Base Set",
-      "number": "191/202",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.05,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 128
     },
     {
       "card_id": 25144,
@@ -120075,6 +120171,18 @@
       "total_listings": 144
     },
     {
+      "card_id": 34070,
+      "name": "Gardevoir VMAX",
+      "set_id": 5500028,
+      "set_name": "Champion's Path",
+      "number": "17/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.03,
+      "market_price_as_of": "2026-12-07",
+      "total_listings": 198
+    },
+    {
       "card_id": 38147,
       "name": "Single Strike Urshifu V",
       "set_id": 5500144,
@@ -120229,18 +120337,6 @@
       "market_price_usd": 5.01,
       "market_price_as_of": "2026-12-03",
       "total_listings": 113
-    },
-    {
-      "card_id": 21111,
-      "name": "Malamar V (Full Art)",
-      "set_id": 5500094,
-      "set_name": "SWSH02: Rebel Clash",
-      "number": "186/192",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.01,
-      "market_price_as_of": "2026-10-20",
-      "total_listings": 73
     },
     {
       "card_id": 22212,
