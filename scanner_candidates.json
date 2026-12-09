@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-08T19:40:49.945511+00:00",
+  "generated_at": "2026-12-09T22:40:34.897928+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 75,
+  "next_set_index": 80,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
   "api_calls": 11,
-  "total_candidates": 10078,
-  "cards_with_price_history": 28506,
+  "total_candidates": 10087,
+  "cards_with_price_history": 28519,
   "candidates": [
     {
       "card_id": 20118,
@@ -1695,6 +1695,18 @@
       "total_listings": 36
     },
     {
+      "card_id": 22378,
+      "name": "Pikachu & Zekrom GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "162/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 178.07,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 39
+    },
+    {
       "card_id": 33425,
       "name": "Voltorb",
       "set_id": 5500062,
@@ -1803,16 +1815,16 @@
       "total_listings": 71
     },
     {
-      "card_id": 22378,
-      "name": "Pikachu & Zekrom GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "162/181",
+      "card_id": 16931,
+      "name": "Slowpoke & Psyduck GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "217/236",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 176.29,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 27
+      "market_price_usd": 176.45,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 17
     },
     {
       "card_id": 28158,
@@ -2559,6 +2571,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 17023,
+      "name": "Dragonite GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "248/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 166.4,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 21
+    },
+    {
       "card_id": 31962,
       "name": "Chandelure (Secret)",
       "set_id": 5500176,
@@ -3027,18 +3051,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 16931,
-      "name": "Slowpoke & Psyduck GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "217/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 160.62,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 13
-    },
-    {
       "card_id": 33808,
       "name": "Electabuzz",
       "set_id": 5500007,
@@ -3327,6 +3339,18 @@
       "total_listings": 85
     },
     {
+      "card_id": 22391,
+      "name": "Celebi & Venusaur GX (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "182/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 158.01,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 17
+    },
+    {
       "card_id": 13475,
       "name": "Flareon ex - 146/131",
       "set_id": 5500017,
@@ -3349,6 +3373,18 @@
       "market_price_usd": 157.5,
       "market_price_as_of": "2026-10-27",
       "total_listings": 8
+    },
+    {
+      "card_id": 19501,
+      "name": "Red's Challenge (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "213/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 156.97,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 25
     },
     {
       "card_id": 4786,
@@ -3409,6 +3445,18 @@
       "market_price_usd": 156.58,
       "market_price_as_of": "2026-10-25",
       "total_listings": 64
+    },
+    {
+      "card_id": 17013,
+      "name": "Raichu & Alolan Raichu GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "241/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 156.36,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 17
     },
     {
       "card_id": 32300,
@@ -3591,6 +3639,18 @@
       "total_listings": 56
     },
     {
+      "card_id": 22387,
+      "name": "Magikarp & Wailord GX (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "183/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 154.48,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 19
+    },
+    {
       "card_id": 35235,
       "name": "Bulbasaur - 045/100",
       "set_id": 5500227,
@@ -3615,18 +3675,6 @@
       "total_listings": 42
     },
     {
-      "card_id": 19501,
-      "name": "Red's Challenge (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "213/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 153.68,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 21
-    },
-    {
       "card_id": 33331,
       "name": "Dark Tyranitar - 019/109",
       "set_id": 5500226,
@@ -3649,18 +3697,6 @@
       "market_price_usd": 153.45,
       "market_price_as_of": "2026-10-30",
       "total_listings": 117
-    },
-    {
-      "card_id": 17023,
-      "name": "Dragonite GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "248/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 152.71,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 23
     },
     {
       "card_id": 30055,
@@ -3805,18 +3841,6 @@
       "market_price_usd": 151.11,
       "market_price_as_of": "2026-11-16",
       "total_listings": 13
-    },
-    {
-      "card_id": 17013,
-      "name": "Raichu & Alolan Raichu GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "241/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 150.87,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 19
     },
     {
       "card_id": 35275,
@@ -4443,18 +4467,6 @@
       "total_listings": 3
     },
     {
-      "card_id": 16856,
-      "name": "Mewtwo & Mew GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "71/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 148.23,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 43
-    },
-    {
       "card_id": 32906,
       "name": "Togetic",
       "set_id": 5500205,
@@ -4575,28 +4587,28 @@
       "total_listings": 11
     },
     {
-      "card_id": 22391,
-      "name": "Celebi & Venusaur GX (Secret)",
+      "card_id": 22323,
+      "name": "Erika's Hospitality (Full Art)",
       "set_id": 5500079,
       "set_name": "SM - Team Up",
-      "number": "182/181",
-      "rarity": "Secret Rare",
+      "number": "174/181",
+      "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 146.6,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 15
+      "market_price_usd": 146.75,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 39
     },
     {
-      "card_id": 22387,
-      "name": "Magikarp & Wailord GX (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "183/181",
-      "rarity": "Secret Rare",
+      "card_id": 16856,
+      "name": "Mewtwo & Mew GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "71/236",
+      "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 146.24,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 21
+      "market_price_usd": 146.72,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 39
     },
     {
       "card_id": 13481,
@@ -4621,18 +4633,6 @@
       "market_price_usd": 146.07,
       "market_price_as_of": "2026-11-17",
       "total_listings": 124
-    },
-    {
-      "card_id": 22323,
-      "name": "Erika's Hospitality (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "174/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 145.97,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 29
     },
     {
       "card_id": 4457,
@@ -4887,6 +4887,18 @@
       "total_listings": 5
     },
     {
+      "card_id": 16817,
+      "name": "Slowpoke & Psyduck GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "35/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 143.87,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 48
+    },
+    {
       "card_id": 36674,
       "name": "Pidgeot (8)",
       "set_id": 5500126,
@@ -4969,6 +4981,18 @@
       "market_price_usd": 143.49,
       "market_price_as_of": "2026-11-16",
       "total_listings": 25
+    },
+    {
+      "card_id": 19539,
+      "name": "Blastoise GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "218/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 143.39,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 13
     },
     {
       "card_id": 35915,
@@ -5067,18 +5091,6 @@
       "total_listings": 209
     },
     {
-      "card_id": 16817,
-      "name": "Slowpoke & Psyduck GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "35/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 141.87,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 53
-    },
-    {
       "card_id": 36757,
       "name": "Arceus VSTAR (Secret)",
       "set_id": 5500218,
@@ -5089,18 +5101,6 @@
       "market_price_usd": 141.75,
       "market_price_as_of": "2026-11-30",
       "total_listings": 112
-    },
-    {
-      "card_id": 19539,
-      "name": "Blastoise GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "218/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 141.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 8
     },
     {
       "card_id": 16713,
@@ -5523,6 +5523,18 @@
       "total_listings": 120
     },
     {
+      "card_id": 17010,
+      "name": "Rowlet & Alolan Exeggutor GX (Alternate Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "215/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 139.48,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 32
+    },
+    {
       "card_id": 4368,
       "name": "Charizard - 19/113 (Cosmos Holo)",
       "set_id": 5500123,
@@ -5533,6 +5545,18 @@
       "market_price_usd": 139.06,
       "market_price_as_of": "2026-10-23",
       "total_listings": 53
+    },
+    {
+      "card_id": 22359,
+      "name": "Magikarp & Wailord GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "160/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 138.95,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 30
     },
     {
       "card_id": 25977,
@@ -5557,18 +5581,6 @@
       "market_price_usd": 138.6,
       "market_price_as_of": "2026-11-30",
       "total_listings": 14
-    },
-    {
-      "card_id": 17010,
-      "name": "Rowlet & Alolan Exeggutor GX (Alternate Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "215/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 138.32,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 33
     },
     {
       "card_id": 32021,
@@ -5653,18 +5665,6 @@
       "market_price_usd": 137.34,
       "market_price_as_of": "2026-11-09",
       "total_listings": 5
-    },
-    {
-      "card_id": 22359,
-      "name": "Magikarp & Wailord GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "160/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 136.81,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 21
     },
     {
       "card_id": 6143,
@@ -5905,6 +5905,18 @@
       "market_price_usd": 134.84,
       "market_price_as_of": "2026-11-20",
       "total_listings": 234
+    },
+    {
+      "card_id": 19551,
+      "name": "Gardevoir & Sylveon GX (204) (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "204/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 134.36,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 27
     },
     {
       "card_id": 4994,
@@ -6783,6 +6795,18 @@
       "total_listings": 8
     },
     {
+      "card_id": 19553,
+      "name": "Greninja & Zoroark GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "222/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 125.76,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 8
+    },
+    {
       "card_id": 28466,
       "name": "Azelf LV.X",
       "set_id": 5500113,
@@ -7299,18 +7323,6 @@
       "total_listings": 25
     },
     {
-      "card_id": 19551,
-      "name": "Gardevoir & Sylveon GX (204) (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "204/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 123.01,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 15
-    },
-    {
       "card_id": 35099,
       "name": "Aggron ex",
       "set_id": 5500235,
@@ -7563,6 +7575,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 22348,
+      "name": "Latias & Latios GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "169/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 120.69,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 41
+    },
+    {
       "card_id": 663,
       "name": "Lugia ex - 2006 (Hiroki Yano)",
       "set_id": 5500029,
@@ -7573,18 +7597,6 @@
       "market_price_usd": 120.66,
       "market_price_as_of": "2026-10-23",
       "total_listings": 12
-    },
-    {
-      "card_id": 22348,
-      "name": "Latias & Latios GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "169/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 120.37,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 38
     },
     {
       "card_id": 33822,
@@ -7801,18 +7813,6 @@
       "market_price_usd": 119.87,
       "market_price_as_of": "2026-11-19",
       "total_listings": 4
-    },
-    {
-      "card_id": 19553,
-      "name": "Greninja & Zoroark GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "222/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 119.86,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 9
     },
     {
       "card_id": 19912,
@@ -9135,18 +9135,6 @@
       "total_listings": 167
     },
     {
-      "card_id": 19493,
-      "name": "Green's Exploration (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "209/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 109.67,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 36
-    },
-    {
       "card_id": 16688,
       "name": "Arceus & Dialga & Palkia GX (Secret)",
       "set_id": 5500206,
@@ -9291,6 +9279,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 19493,
+      "name": "Green's Exploration (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "209/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 108.62,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 34
+    },
+    {
       "card_id": 34633,
       "name": "Togepi",
       "set_id": 5500231,
@@ -9339,6 +9339,18 @@
       "total_listings": 91
     },
     {
+      "card_id": 19557,
+      "name": "Muk & Alolan Muk GX (197) (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "197/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 108.15,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 26
+    },
+    {
       "card_id": 26554,
       "name": "Golem (14)",
       "set_id": 5500166,
@@ -9385,18 +9397,6 @@
       "market_price_usd": 107.99,
       "market_price_as_of": "2026-11-18",
       "total_listings": 231
-    },
-    {
-      "card_id": 19557,
-      "name": "Muk & Alolan Muk GX (197) (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "197/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 107.96,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 19
     },
     {
       "card_id": 33787,
@@ -10635,6 +10635,18 @@
       "total_listings": 23
     },
     {
+      "card_id": 19528,
+      "name": "Reshiram & Charizard GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "194/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 100.02,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 31
+    },
+    {
       "card_id": 2301860,
       "name": "Dreepy (Library Exclusive)",
       "set_id": 5500123,
@@ -11259,6 +11271,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 22294,
+      "name": "Eevee & Snorlax GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "120/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 99.18,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 36
+    },
+    {
       "card_id": 35410,
       "name": "Minun",
       "set_id": 5500224,
@@ -11667,6 +11691,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 22221,
+      "name": "Latias & Latios GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "113/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 96.9,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 58
+    },
+    {
       "card_id": 32268,
       "name": "Light Vaporeon",
       "set_id": 5500156,
@@ -11835,18 +11871,6 @@
       "total_listings": 54
     },
     {
-      "card_id": 16807,
-      "name": "Umbreon & Darkrai GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "125/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 96.26,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 68
-    },
-    {
       "card_id": 33456,
       "name": "Hypno",
       "set_id": 5500062,
@@ -11869,18 +11893,6 @@
       "market_price_usd": 96.24,
       "market_price_as_of": "2026-11-18",
       "total_listings": 220
-    },
-    {
-      "card_id": 19528,
-      "name": "Reshiram & Charizard GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "194/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 96.16,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 29
     },
     {
       "card_id": 16652,
@@ -12255,6 +12267,18 @@
       "total_listings": 41
     },
     {
+      "card_id": 19548,
+      "name": "Pheromosa & Buzzwole GX (192) (Alternate Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "192/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 93.99,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 40
+    },
+    {
       "card_id": 34358,
       "name": "Leafeon",
       "set_id": 5500102,
@@ -12289,6 +12313,18 @@
       "market_price_usd": 93.74,
       "market_price_as_of": "2026-11-10",
       "total_listings": 94
+    },
+    {
+      "card_id": 38806,
+      "name": "Psyduck - 2/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "002/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 93.71,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 42
     },
     {
       "card_id": 5901,
@@ -12423,18 +12459,6 @@
       "total_listings": 14
     },
     {
-      "card_id": 38806,
-      "name": "Psyduck - 2/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "002/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 93.13,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 53
-    },
-    {
       "card_id": 32296,
       "name": "Light Flareon",
       "set_id": 5500156,
@@ -12483,18 +12507,6 @@
       "total_listings": 26
     },
     {
-      "card_id": 19548,
-      "name": "Pheromosa & Buzzwole GX (192) (Alternate Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "192/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 92.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 37
-    },
-    {
       "card_id": 14838,
       "name": "Melmetal - SM181 (Prerelease) [Staff]",
       "set_id": 5500076,
@@ -12541,18 +12553,6 @@
       "market_price_usd": 92.62,
       "market_price_as_of": "2026-11-04",
       "total_listings": 37
-    },
-    {
-      "card_id": 22294,
-      "name": "Eevee & Snorlax GX",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "120/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 92.59,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 47
     },
     {
       "card_id": 18188,
@@ -13251,6 +13251,18 @@
       "total_listings": 69
     },
     {
+      "card_id": 16807,
+      "name": "Umbreon & Darkrai GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "125/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 89.81,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 69
+    },
+    {
       "card_id": 32593,
       "name": "Drowzee",
       "set_id": 5500234,
@@ -13359,18 +13371,6 @@
       "total_listings": 4
     },
     {
-      "card_id": 16979,
-      "name": "Mega Sableye & Tyranitar GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "245/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 89.09,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 28
-    },
-    {
       "card_id": 25871,
       "name": "Rapidash",
       "set_id": 5500011,
@@ -13417,6 +13417,18 @@
       "market_price_usd": 88.97,
       "market_price_as_of": "2026-11-16",
       "total_listings": 17
+    },
+    {
+      "card_id": 16979,
+      "name": "Mega Sableye & Tyranitar GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "245/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 88.9,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 23
     },
     {
       "card_id": 33491,
@@ -14103,18 +14115,6 @@
       "total_listings": 355
     },
     {
-      "card_id": 22357,
-      "name": "Jasmine (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "177/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 85.2,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 29
-    },
-    {
       "card_id": 15274,
       "name": "Umbreon & Darkrai GX - SM241",
       "set_id": 5500069,
@@ -14391,18 +14391,6 @@
       "total_listings": 49
     },
     {
-      "card_id": 19550,
-      "name": "Lucario & Melmetal GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "224/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 84.19,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 24
-    },
-    {
       "card_id": 6760,
       "name": "Combusken - 13/111 (Arena Cup Championships) [Staff]",
       "set_id": 5500087,
@@ -14413,6 +14401,18 @@
       "market_price_usd": 84.19,
       "market_price_as_of": "2026-10-27",
       "total_listings": 1
+    },
+    {
+      "card_id": 22357,
+      "name": "Jasmine (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "177/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 84.06,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 44
     },
     {
       "card_id": 20115,
@@ -14485,6 +14485,18 @@
       "market_price_usd": 83.66,
       "market_price_as_of": "2026-11-14",
       "total_listings": 37
+    },
+    {
+      "card_id": 19550,
+      "name": "Lucario & Melmetal GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "224/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 83.57,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 25
     },
     {
       "card_id": 19402,
@@ -14617,18 +14629,6 @@
       "market_price_usd": 82.83,
       "market_price_as_of": "2026-11-06",
       "total_listings": 28
-    },
-    {
-      "card_id": 19404,
-      "name": "Gardevoir & Sylveon GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "130/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.81,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 38
     },
     {
       "card_id": 16048,
@@ -14869,18 +14869,6 @@
       "market_price_usd": 81.84,
       "market_price_as_of": "2026-12-02",
       "total_listings": 130
-    },
-    {
-      "card_id": 22221,
-      "name": "Latias & Latios GX",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "113/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 81.79,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 61
     },
     {
       "card_id": 5020,
@@ -15159,18 +15147,6 @@
       "total_listings": 130
     },
     {
-      "card_id": 22327,
-      "name": "Brock's Grit (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "172/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 80.7,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 37
-    },
-    {
       "card_id": 38802,
       "name": "Torchic - 3/12",
       "set_id": 5500172,
@@ -15229,6 +15205,18 @@
       "market_price_usd": 80.53,
       "market_price_as_of": "2026-11-16",
       "total_listings": 12
+    },
+    {
+      "card_id": 19402,
+      "name": "Snorlax",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "158/214",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 80.5,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 87
     },
     {
       "card_id": 16735,
@@ -15867,6 +15855,18 @@
       "total_listings": 93
     },
     {
+      "card_id": 19532,
+      "name": "Marshadow & Machamp GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "221/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 79.31,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 23
+    },
+    {
       "card_id": 27989,
       "name": "Gyarados EX (Full Art)",
       "set_id": 5500188,
@@ -16239,18 +16239,6 @@
       "total_listings": 94
     },
     {
-      "card_id": 16994,
-      "name": "Latios GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "243/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 77.73,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 38
-    },
-    {
       "card_id": 28098,
       "name": "Croconaw",
       "set_id": 5500232,
@@ -16261,6 +16249,18 @@
       "market_price_usd": 77.65,
       "market_price_as_of": "2026-11-12",
       "total_listings": 72
+    },
+    {
+      "card_id": 19404,
+      "name": "Gardevoir & Sylveon GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "130/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 77.54,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 64
     },
     {
       "card_id": 26020,
@@ -17655,18 +17655,6 @@
       "total_listings": 9
     },
     {
-      "card_id": 19532,
-      "name": "Marshadow & Machamp GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "221/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 72.93,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 23
-    },
-    {
       "card_id": 25684,
       "name": "Gardevoir EX (155 Full Art)",
       "set_id": 5500118,
@@ -17737,6 +17725,18 @@
       "market_price_usd": 72.65,
       "market_price_as_of": "2026-11-04",
       "total_listings": 32
+    },
+    {
+      "card_id": 19556,
+      "name": "Greninja & Zoroark GX (200) (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "200/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 72.63,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 33
     },
     {
       "card_id": 33312,
@@ -17893,6 +17893,18 @@
       "market_price_usd": 71.55,
       "market_price_as_of": "2026-11-07",
       "total_listings": 13
+    },
+    {
+      "card_id": 16994,
+      "name": "Latios GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "243/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 71.53,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 26
     },
     {
       "card_id": 6267,
@@ -18109,6 +18121,18 @@
       "market_price_usd": 71.12,
       "market_price_as_of": "2026-11-17",
       "total_listings": 153
+    },
+    {
+      "card_id": 19344,
+      "name": "Gengar",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "70/214",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 71.1,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 126
     },
     {
       "card_id": 34519,
@@ -18843,18 +18867,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 19556,
-      "name": "Greninja & Zoroark GX (200) (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "200/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 68.93,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 35
-    },
-    {
       "card_id": 6349,
       "name": "Lightning Energy - 91/95 (Play! Pokemon)",
       "set_id": 5500087,
@@ -19131,6 +19143,18 @@
       "total_listings": 42
     },
     {
+      "card_id": 16949,
+      "name": "Dragonite GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "229/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 67.9,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 23
+    },
+    {
       "card_id": 25865,
       "name": "Pokemon Park",
       "set_id": 5500011,
@@ -19201,6 +19225,18 @@
       "market_price_usd": 67.7,
       "market_price_as_of": "2026-11-05",
       "total_listings": 29
+    },
+    {
+      "card_id": 22327,
+      "name": "Brock's Grit (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "172/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 67.63,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 44
     },
     {
       "card_id": 24873,
@@ -19345,6 +19381,18 @@
       "market_price_usd": 67.31,
       "market_price_as_of": "2026-11-07",
       "total_listings": 12
+    },
+    {
+      "card_id": 22374,
+      "name": "Celebi & Venusaur GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "159/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 67.27,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 32
     },
     {
       "card_id": 24379,
@@ -19995,16 +20043,16 @@
       "total_listings": 372
     },
     {
-      "card_id": 16897,
-      "name": "Blue's Tactics (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "231/236",
+      "card_id": 22254,
+      "name": "Celebi & Venusaur GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "1/181",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 65.39,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 19
+      "market_price_usd": 65.28,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 65
     },
     {
       "card_id": 35979,
@@ -20427,18 +20475,6 @@
       "total_listings": 109
     },
     {
-      "card_id": 19344,
-      "name": "Gengar",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "70/214",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 64.61,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 117
-    },
-    {
       "card_id": 34833,
       "name": "Croconaw (Delta Species)",
       "set_id": 5500221,
@@ -20521,6 +20557,18 @@
       "market_price_usd": 64.38,
       "market_price_as_of": "2026-11-17",
       "total_listings": 31
+    },
+    {
+      "card_id": 22375,
+      "name": "Ampharos GX (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "185/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 64.26,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 19
     },
     {
       "card_id": 19906,
@@ -20691,18 +20739,6 @@
       "total_listings": 221
     },
     {
-      "card_id": 22374,
-      "name": "Celebi & Venusaur GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "159/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 63.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 26
-    },
-    {
       "card_id": 35364,
       "name": "Dragonair - 14/97",
       "set_id": 5500224,
@@ -20859,18 +20895,6 @@
       "total_listings": 107
     },
     {
-      "card_id": 22375,
-      "name": "Ampharos GX (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "185/181",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 63.32,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 14
-    },
-    {
       "card_id": 33598,
       "name": "Ludicolo - 010/107",
       "set_id": 5500233,
@@ -20953,18 +20977,6 @@
       "market_price_usd": 63.16,
       "market_price_as_of": "2026-11-16",
       "total_listings": 13
-    },
-    {
-      "card_id": 22254,
-      "name": "Celebi & Venusaur GX",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "1/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 63.13,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 41
     },
     {
       "card_id": 33778,
@@ -21399,18 +21411,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 16949,
-      "name": "Dragonite GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "229/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 61.88,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 22
-    },
-    {
       "card_id": 28073,
       "name": "Shuckle",
       "set_id": 5500232,
@@ -21687,18 +21687,6 @@
       "total_listings": 97
     },
     {
-      "card_id": 22350,
-      "name": "Evelyn (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "175/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 60.99,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 42
-    },
-    {
       "card_id": 32273,
       "name": "Light Machamp",
       "set_id": 5500156,
@@ -21709,6 +21697,18 @@
       "market_price_usd": 60.98,
       "market_price_as_of": "2026-11-16",
       "total_listings": 78
+    },
+    {
+      "card_id": 16897,
+      "name": "Blue's Tactics (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "231/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 60.94,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 30
     },
     {
       "card_id": 35274,
@@ -22131,6 +22131,18 @@
       "total_listings": 1
     },
     {
+      "card_id": 22350,
+      "name": "Evelyn (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "175/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 60.0,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 43
+    },
+    {
       "card_id": 25877,
       "name": "Elekid",
       "set_id": 5500011,
@@ -22405,18 +22417,6 @@
       "market_price_usd": 59.74,
       "market_price_as_of": "2026-11-20",
       "total_listings": 15
-    },
-    {
-      "card_id": 19347,
-      "name": "Reshiram & Charizard GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "20/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 59.72,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 111
     },
     {
       "card_id": 38148,
@@ -23511,6 +23511,18 @@
       "total_listings": 52
     },
     {
+      "card_id": 19347,
+      "name": "Reshiram & Charizard GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "20/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 57.46,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 123
+    },
+    {
       "card_id": 38145,
       "name": "Sylveon VMAX",
       "set_id": 5500144,
@@ -23749,18 +23761,6 @@
       "market_price_usd": 56.65,
       "market_price_as_of": "2026-12-08",
       "total_listings": 7
-    },
-    {
-      "card_id": 16945,
-      "name": "Raichu & Alolan Raichu GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "220/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 56.65,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 41
     },
     {
       "card_id": 4711,
@@ -24399,6 +24399,18 @@
       "total_listings": 104
     },
     {
+      "card_id": 16945,
+      "name": "Raichu & Alolan Raichu GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "220/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 55.12,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 32
+    },
+    {
       "card_id": 18981,
       "name": "Galarian Zapdos V (Alternate Full Art)",
       "set_id": 5500170,
@@ -24409,6 +24421,18 @@
       "market_price_usd": 55.08,
       "market_price_as_of": "2026-12-05",
       "total_listings": 108
+    },
+    {
+      "card_id": 19386,
+      "name": "Greninja & Zoroark GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "107/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 55.08,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 67
     },
     {
       "card_id": 34861,
@@ -24903,18 +24927,6 @@
       "total_listings": 286
     },
     {
-      "card_id": 19386,
-      "name": "Greninja & Zoroark GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "107/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 54.29,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 51
-    },
-    {
       "card_id": 33732,
       "name": "Machoke",
       "set_id": 5500007,
@@ -25047,18 +25059,6 @@
       "total_listings": 83
     },
     {
-      "card_id": 22340,
-      "name": "Morgan (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "178/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 53.82,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 21
-    },
-    {
       "card_id": 33766,
       "name": "Caterpie",
       "set_id": 5500007,
@@ -25117,6 +25117,18 @@
       "market_price_usd": 53.64,
       "market_price_as_of": "2026-12-07",
       "total_listings": 78
+    },
+    {
+      "card_id": 19559,
+      "name": "Dedenne GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "219/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 53.57,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 17
     },
     {
       "card_id": 32152,
@@ -25539,6 +25551,18 @@
       "total_listings": 44
     },
     {
+      "card_id": 16815,
+      "name": "Espeon & Deoxys GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "72/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 52.71,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 66
+    },
+    {
       "card_id": 32303,
       "name": "Dark Omastar",
       "set_id": 5500156,
@@ -25707,6 +25731,18 @@
       "total_listings": 57
     },
     {
+      "card_id": 22340,
+      "name": "Morgan (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "178/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 52.49,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 25
+    },
+    {
       "card_id": 33807,
       "name": "Pokemon Trader",
       "set_id": 5500007,
@@ -25729,18 +25765,6 @@
       "market_price_usd": 52.46,
       "market_price_as_of": "2026-11-12",
       "total_listings": 118
-    },
-    {
-      "card_id": 22334,
-      "name": "Dana (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "173/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 52.45,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 38
     },
     {
       "card_id": 23005,
@@ -25959,6 +25983,18 @@
       "total_listings": 25
     },
     {
+      "card_id": 22334,
+      "name": "Dana (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "173/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 51.89,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 32
+    },
+    {
       "card_id": 38449,
       "name": "Pikachu (Flying)",
       "set_id": 5500075,
@@ -26005,6 +26041,18 @@
       "market_price_usd": 51.76,
       "market_price_as_of": "2026-10-25",
       "total_listings": 69
+    },
+    {
+      "card_id": 38812,
+      "name": "Slowpoke - 5/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "005/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 51.73,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 32
     },
     {
       "card_id": 32004,
@@ -26127,18 +26175,6 @@
       "total_listings": 80
     },
     {
-      "card_id": 19523,
-      "name": "Welder (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "214/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.59,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 46
-    },
-    {
       "card_id": 27976,
       "name": "Skyla",
       "set_id": 5500188,
@@ -26235,18 +26271,6 @@
       "total_listings": 79
     },
     {
-      "card_id": 22191,
-      "name": "Pikachu & Zekrom GX",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "33/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.41,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 190
-    },
-    {
       "card_id": 18470,
       "name": "Mawile - 039 (Prerelease) [Staff]",
       "set_id": 5500070,
@@ -26307,18 +26331,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 16972,
-      "name": "Viridian Forest (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "256/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.22,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 23
-    },
-    {
       "card_id": 16670,
       "name": "Mega Lopunny & Jigglypuff GX (Full Art)",
       "set_id": 5500206,
@@ -26341,18 +26353,6 @@
       "market_price_usd": 51.14,
       "market_price_as_of": "2026-10-27",
       "total_listings": 8
-    },
-    {
-      "card_id": 16815,
-      "name": "Espeon & Deoxys GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "72/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.13,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 63
     },
     {
       "card_id": 4712,
@@ -26509,6 +26509,18 @@
       "market_price_usd": 50.75,
       "market_price_as_of": "2026-10-27",
       "total_listings": 2
+    },
+    {
+      "card_id": 17022,
+      "name": "Rowlet & Alolan Exeggutor GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "237/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 50.72,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 13
     },
     {
       "card_id": 38860,
@@ -27375,6 +27387,18 @@
       "total_listings": 47
     },
     {
+      "card_id": 22386,
+      "name": "Hoopa GX (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "187/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 49.5,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 27
+    },
+    {
       "card_id": 25741,
       "name": "Exeggcute (76)",
       "set_id": 5500011,
@@ -27481,6 +27505,30 @@
       "market_price_usd": 49.44,
       "market_price_as_of": "2026-10-26",
       "total_listings": 10
+    },
+    {
+      "card_id": 16972,
+      "name": "Viridian Forest (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "256/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 49.43,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 21
+    },
+    {
+      "card_id": 19523,
+      "name": "Welder (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "214/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 49.43,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 43
     },
     {
       "card_id": 32052,
@@ -28299,18 +28347,6 @@
       "total_listings": 29
     },
     {
-      "card_id": 19559,
-      "name": "Dedenne GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "219/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 48.06,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 13
-    },
-    {
       "card_id": 37503,
       "name": "M Sharpedo EX - XY200a",
       "set_id": 5500060,
@@ -28453,6 +28489,18 @@
       "market_price_usd": 47.89,
       "market_price_as_of": "2026-11-16",
       "total_listings": 37
+    },
+    {
+      "card_id": 16809,
+      "name": "Mega Sableye & Tyranitar GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "126/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 47.88,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 57
     },
     {
       "card_id": 15394,
@@ -28743,6 +28791,18 @@
       "total_listings": 4
     },
     {
+      "card_id": 22272,
+      "name": "Electrode",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "39/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 47.43,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 77
+    },
+    {
       "card_id": 28220,
       "name": "Rayquaza EX -BW47",
       "set_id": 5500091,
@@ -28791,18 +28851,6 @@
       "total_listings": 120
     },
     {
-      "card_id": 22272,
-      "name": "Electrode",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "39/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 47.32,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 48
-    },
-    {
       "card_id": 36717,
       "name": "Entei V",
       "set_id": 5500218,
@@ -28837,6 +28885,18 @@
       "market_price_usd": 47.22,
       "market_price_as_of": "2026-11-16",
       "total_listings": 38
+    },
+    {
+      "card_id": 16905,
+      "name": "Mega Sableye & Tyranitar GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "225/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 47.21,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 18
     },
     {
       "card_id": 27443,
@@ -29331,6 +29391,18 @@
       "total_listings": 153
     },
     {
+      "card_id": 22235,
+      "name": "Charizard",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "14/181",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 46.44,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 138
+    },
+    {
       "card_id": 12865,
       "name": "Gyarados - 19/100 (DP Stormfront)",
       "set_id": 5500101,
@@ -29401,18 +29473,6 @@
       "market_price_usd": 46.2,
       "market_price_as_of": "2026-11-09",
       "total_listings": 250
-    },
-    {
-      "card_id": 17022,
-      "name": "Rowlet & Alolan Exeggutor GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "237/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 46.18,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 13
     },
     {
       "card_id": 32649,
@@ -29715,18 +29775,6 @@
       "total_listings": 138
     },
     {
-      "card_id": 22386,
-      "name": "Hoopa GX (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "187/181",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.72,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 16
-    },
-    {
       "card_id": 6593,
       "name": "Lillie's Determination (Regional Championships)",
       "set_id": 5500087,
@@ -29775,18 +29823,6 @@
       "total_listings": 7
     },
     {
-      "card_id": 16809,
-      "name": "Mega Sableye & Tyranitar GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "126/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.68,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 51
-    },
-    {
       "card_id": 25662,
       "name": "Aggron EX (153 Full Art)",
       "set_id": 5500118,
@@ -29797,18 +29833,6 @@
       "market_price_usd": 45.65,
       "market_price_as_of": "2026-10-30",
       "total_listings": 55
-    },
-    {
-      "card_id": 19516,
-      "name": "Lucario & Melmetal GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "203/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.64,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 26
     },
     {
       "card_id": 35954,
@@ -29845,18 +29869,6 @@
       "market_price_usd": 45.58,
       "market_price_as_of": "2026-10-26",
       "total_listings": 24
-    },
-    {
-      "card_id": 16905,
-      "name": "Mega Sableye & Tyranitar GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "225/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.55,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 20
     },
     {
       "card_id": 26507,
@@ -29979,18 +29991,6 @@
       "total_listings": 40
     },
     {
-      "card_id": 19519,
-      "name": "Pokegear 3.0 (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "233/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 72
-    },
-    {
       "card_id": 1961,
       "name": "Suicune ex - 2004 (Reed Weichler)",
       "set_id": 5500029,
@@ -30037,6 +30037,18 @@
       "market_price_usd": 45.32,
       "market_price_as_of": "2026-10-23",
       "total_listings": 24
+    },
+    {
+      "card_id": 22191,
+      "name": "Pikachu & Zekrom GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "33/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 45.3,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 202
     },
     {
       "card_id": 36928,
@@ -30289,6 +30301,18 @@
       "market_price_usd": 45.02,
       "market_price_as_of": "2026-11-13",
       "total_listings": 32
+    },
+    {
+      "card_id": 19516,
+      "name": "Lucario & Melmetal GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "203/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 45.0,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 26
     },
     {
       "card_id": 26567,
@@ -30579,6 +30603,18 @@
       "total_listings": 46
     },
     {
+      "card_id": 19555,
+      "name": "Marshadow & Machamp GX (198) (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "198/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 44.76,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 37
+    },
+    {
       "card_id": 34663,
       "name": "Banette",
       "set_id": 5500231,
@@ -30661,18 +30697,6 @@
       "market_price_usd": 44.57,
       "market_price_as_of": "2026-10-26",
       "total_listings": 12
-    },
-    {
-      "card_id": 38808,
-      "name": "Eevee - 11/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "011/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 44.54,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 48
     },
     {
       "card_id": 35311,
@@ -30877,18 +30901,6 @@
       "market_price_usd": 44.25,
       "market_price_as_of": "2026-11-11",
       "total_listings": 60
-    },
-    {
-      "card_id": 22370,
-      "name": "Nita (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "180/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 44.24,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 36
     },
     {
       "card_id": 33172,
@@ -31167,6 +31179,18 @@
       "total_listings": 278
     },
     {
+      "card_id": 22370,
+      "name": "Nita (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "180/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.78,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 35
+    },
+    {
       "card_id": 23561,
       "name": "Mega Absol ex - 180/132",
       "set_id": 5500179,
@@ -31213,18 +31237,6 @@
       "market_price_usd": 43.68,
       "market_price_as_of": "2026-11-12",
       "total_listings": 74
-    },
-    {
-      "card_id": 19555,
-      "name": "Marshadow & Machamp GX (198) (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "198/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 43.64,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 33
     },
     {
       "card_id": 33911,
@@ -31285,6 +31297,30 @@
       "market_price_usd": 43.61,
       "market_price_as_of": "2026-11-03",
       "total_listings": 16
+    },
+    {
+      "card_id": 38808,
+      "name": "Eevee - 11/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "011/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 43.61,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 42
+    },
+    {
+      "card_id": 22377,
+      "name": "Ingo & Emmet (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "176/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.59,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 40
     },
     {
       "card_id": 36569,
@@ -31443,18 +31479,6 @@
       "total_listings": 71
     },
     {
-      "card_id": 22377,
-      "name": "Ingo & Emmet (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "176/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 43.32,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 29
-    },
-    {
       "card_id": 13470,
       "name": "Iron Valiant ex",
       "set_id": 5500017,
@@ -31477,6 +31501,18 @@
       "market_price_usd": 43.29,
       "market_price_as_of": "2026-11-10",
       "total_listings": 161
+    },
+    {
+      "card_id": 19519,
+      "name": "Pokegear 3.0 (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "233/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.27,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 80
     },
     {
       "card_id": 30885,
@@ -31933,6 +31969,18 @@
       "market_price_usd": 42.67,
       "market_price_as_of": "2026-11-16",
       "total_listings": 21
+    },
+    {
+      "card_id": 38807,
+      "name": "Pikachu - 4/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "004/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 42.67,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 64
     },
     {
       "card_id": 24976,
@@ -33231,18 +33279,6 @@
       "total_listings": 115
     },
     {
-      "card_id": 22235,
-      "name": "Charizard",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "14/181",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 40.85,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 141
-    },
-    {
       "card_id": 36382,
       "name": "Rainbow Energy (17)",
       "set_id": 5500190,
@@ -33337,18 +33373,6 @@
       "market_price_usd": 40.72,
       "market_price_as_of": "2026-10-29",
       "total_listings": 85
-    },
-    {
-      "card_id": 19527,
-      "name": "Pheromosa & Buzzwole GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "215/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 40.7,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 19
     },
     {
       "card_id": 28139,
@@ -33483,6 +33507,18 @@
       "total_listings": 100
     },
     {
+      "card_id": 19565,
+      "name": "Muk & Alolan Muk GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "220/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.51,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 23
+    },
+    {
       "card_id": 27303,
       "name": "M Lucario EX",
       "set_id": 5500027,
@@ -33543,6 +33579,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 16992,
+      "name": "Poke Maniac (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "236/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.44,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 38
+    },
+    {
       "card_id": 35477,
       "name": "Team Aqua's Spheal - 57/95",
       "set_id": 5500225,
@@ -33567,6 +33615,18 @@
       "total_listings": 141
     },
     {
+      "card_id": 19527,
+      "name": "Pheromosa & Buzzwole GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "215/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.41,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 28
+    },
+    {
       "card_id": 13,
       "name": "Mewtwo & Mew GX - 2019 (Henry Brand)",
       "set_id": 5500029,
@@ -33577,18 +33637,6 @@
       "market_price_usd": 40.39,
       "market_price_as_of": "2026-10-24",
       "total_listings": 10
-    },
-    {
-      "card_id": 38807,
-      "name": "Pikachu - 4/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "004/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 40.36,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 71
     },
     {
       "card_id": 17814,
@@ -33685,6 +33733,18 @@
       "market_price_usd": 40.3,
       "market_price_as_of": "2026-12-02",
       "total_listings": 23
+    },
+    {
+      "card_id": 16787,
+      "name": "Raichu & Alolan Raichu GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "54/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.28,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 85
     },
     {
       "card_id": 28890,
@@ -34839,18 +34899,6 @@
       "total_listings": 260
     },
     {
-      "card_id": 38812,
-      "name": "Slowpoke - 5/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "005/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 39.3,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 25
-    },
-    {
       "card_id": 35307,
       "name": "Igglybuff",
       "set_id": 5500227,
@@ -34981,18 +35029,6 @@
       "market_price_usd": 39.16,
       "market_price_as_of": "2026-11-07",
       "total_listings": 49
-    },
-    {
-      "card_id": 16787,
-      "name": "Raichu & Alolan Raichu GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "54/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 39.15,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 61
     },
     {
       "card_id": 5666,
@@ -35247,18 +35283,6 @@
       "total_listings": 106
     },
     {
-      "card_id": 16992,
-      "name": "Poke Maniac (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "236/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.98,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 18
-    },
-    {
       "card_id": 35288,
       "name": "Wigglytuff",
       "set_id": 5500227,
@@ -35281,18 +35305,6 @@
       "market_price_usd": 38.95,
       "market_price_as_of": "2026-11-01",
       "total_listings": 36
-    },
-    {
-      "card_id": 19565,
-      "name": "Muk & Alolan Muk GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "220/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.92,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 24
     },
     {
       "card_id": 18751,
@@ -37671,6 +37683,18 @@
       "total_listings": 22
     },
     {
+      "card_id": 22224,
+      "name": "Lugia",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "131/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 36.44,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 40
+    },
+    {
       "card_id": 36137,
       "name": "Scyther (36)",
       "set_id": 5500137,
@@ -37789,18 +37813,6 @@
       "market_price_usd": 36.37,
       "market_price_as_of": "2026-10-28",
       "total_listings": 91
-    },
-    {
-      "card_id": 19480,
-      "name": "Koga's Trap (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "211/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 36.36,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 21
     },
     {
       "card_id": 19878,
@@ -38175,6 +38187,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 19480,
+      "name": "Koga's Trap (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "211/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 35.91,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 29
+    },
+    {
       "card_id": 6639,
       "name": "Marowak - 78/162 (Pokemon League) [1st Place]",
       "set_id": 5500087,
@@ -38295,18 +38319,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 19341,
-      "name": "Cleffa",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "131/214",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 35.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 151
-    },
-    {
       "card_id": 32237,
       "name": "Totodile",
       "set_id": 5500156,
@@ -38425,18 +38437,6 @@
       "market_price_usd": 35.69,
       "market_price_as_of": "2026-11-09",
       "total_listings": 5
-    },
-    {
-      "card_id": 19437,
-      "name": "Greninja",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "117/214",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 35.66,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 60
     },
     {
       "card_id": 12716,
@@ -38631,6 +38631,18 @@
       "total_listings": 252
     },
     {
+      "card_id": 19437,
+      "name": "Greninja",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "117/214",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 35.48,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 118
+    },
+    {
       "card_id": 35442,
       "name": "Team Aqua's Carvanha - 48/95",
       "set_id": 5500225,
@@ -38727,6 +38739,18 @@
       "total_listings": 288
     },
     {
+      "card_id": 19341,
+      "name": "Cleffa",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "131/214",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 35.37,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 224
+    },
+    {
       "card_id": 15275,
       "name": "Rayquaza GX - 177a/168",
       "set_id": 5500069,
@@ -38773,6 +38797,18 @@
       "market_price_usd": 35.35,
       "market_price_as_of": "2026-10-23",
       "total_listings": 84
+    },
+    {
+      "card_id": 19425,
+      "name": "Marshadow & Machamp GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "82/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 35.34,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 54
     },
     {
       "card_id": 32597,
@@ -39891,6 +39927,18 @@
       "total_listings": 81
     },
     {
+      "card_id": 19552,
+      "name": "Dedenne GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "195/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 34.25,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 44
+    },
+    {
       "card_id": 25917,
       "name": "Pupitar",
       "set_id": 5500011,
@@ -40261,6 +40309,18 @@
       "market_price_usd": 33.86,
       "market_price_as_of": "2026-11-12",
       "total_listings": 152
+    },
+    {
+      "card_id": 16985,
+      "name": "Latios GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "223/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 33.85,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 26
     },
     {
       "card_id": 36593,
@@ -40705,6 +40765,18 @@
       "market_price_usd": 33.46,
       "market_price_as_of": "2026-10-27",
       "total_listings": 7
+    },
+    {
+      "card_id": 17005,
+      "name": "Rowlet & Alolan Exeggutor GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "214/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 33.42,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 20
     },
     {
       "card_id": 35672,
@@ -41187,18 +41259,6 @@
       "total_listings": 4
     },
     {
-      "card_id": 19552,
-      "name": "Dedenne GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "195/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.91,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 26
-    },
-    {
       "card_id": 15601,
       "name": "Baxcalibur - 210/193",
       "set_id": 5500150,
@@ -41535,6 +41595,18 @@
       "total_listings": 90
     },
     {
+      "card_id": 22344,
+      "name": "Ampharos GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "163/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.57,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 11
+    },
+    {
       "card_id": 34725,
       "name": "Gastly",
       "set_id": 5500078,
@@ -41787,18 +41859,6 @@
       "total_listings": 20
     },
     {
-      "card_id": 19425,
-      "name": "Marshadow & Machamp GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "82/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.39,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 76
-    },
-    {
       "card_id": 29414,
       "name": "Sabrina's Psychic Control",
       "set_id": 5500085,
@@ -42013,6 +42073,18 @@
       "market_price_usd": 32.08,
       "market_price_as_of": "2026-12-02",
       "total_listings": 4
+    },
+    {
+      "card_id": 19417,
+      "name": "Lucario & Melmetal GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "120/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.07,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 74
     },
     {
       "card_id": 28143,
@@ -42555,18 +42627,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 19417,
-      "name": "Lucario & Melmetal GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "120/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 31.59,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 64
-    },
-    {
       "card_id": 20032,
       "name": "Greninja EX - XY20",
       "set_id": 5500177,
@@ -42601,6 +42661,18 @@
       "market_price_usd": 31.57,
       "market_price_as_of": "2026-10-26",
       "total_listings": 32
+    },
+    {
+      "card_id": 19500,
+      "name": "Whimsicott GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "226/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.55,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 13
     },
     {
       "card_id": 16533,
@@ -43083,18 +43155,6 @@
       "total_listings": 4
     },
     {
-      "card_id": 19538,
-      "name": "Muk & Alolan Muk GX (196) (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "196/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 31.15,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 31
-    },
-    {
       "card_id": 14449,
       "name": "Leavanny - 089/086",
       "set_id": 5500153,
@@ -43273,18 +43333,6 @@
       "market_price_usd": 30.8,
       "market_price_as_of": "2026-11-23",
       "total_listings": 258
-    },
-    {
-      "card_id": 17005,
-      "name": "Rowlet & Alolan Exeggutor GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "214/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.77,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 20
     },
     {
       "card_id": 38624,
@@ -43957,6 +44005,18 @@
       "market_price_usd": 30.22,
       "market_price_as_of": "2026-11-13",
       "total_listings": 70
+    },
+    {
+      "card_id": 19538,
+      "name": "Muk & Alolan Muk GX (196) (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "196/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.2,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 28
     },
     {
       "card_id": 29121,
@@ -45759,18 +45819,6 @@
       "total_listings": 61
     },
     {
-      "card_id": 22344,
-      "name": "Ampharos GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "163/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 28.91,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 11
-    },
-    {
       "card_id": 32153,
       "name": "Charizard EX",
       "set_id": 5500089,
@@ -46129,6 +46177,18 @@
       "market_price_usd": 28.6,
       "market_price_as_of": "2026-11-18",
       "total_listings": 317
+    },
+    {
+      "card_id": 22369,
+      "name": "Incineroar GX (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "188/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 28.56,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 17
     },
     {
       "card_id": 23323,
@@ -47115,18 +47175,6 @@
       "total_listings": 148
     },
     {
-      "card_id": 16768,
-      "name": "Dwebble",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "10/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 27.72,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 226
-    },
-    {
       "card_id": 32618,
       "name": "Poochyena",
       "set_id": 5500234,
@@ -47149,18 +47197,6 @@
       "market_price_usd": 27.69,
       "market_price_as_of": "2026-11-26",
       "total_listings": 184
-    },
-    {
-      "card_id": 22207,
-      "name": "Shaymin Prism Star",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "10/181",
-      "rarity": "Prism Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 27.69,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 49
     },
     {
       "card_id": 31307,
@@ -47211,6 +47247,18 @@
       "total_listings": 43
     },
     {
+      "card_id": 38814,
+      "name": "Cubone - 7/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "007/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 27.65,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 36
+    },
+    {
       "card_id": 38577,
       "name": "Lucario",
       "set_id": 5500202,
@@ -47233,18 +47281,6 @@
       "market_price_usd": 27.55,
       "market_price_as_of": "2026-11-25",
       "total_listings": 69
-    },
-    {
-      "card_id": 16985,
-      "name": "Latios GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "223/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 27.55,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 56
     },
     {
       "card_id": 20745,
@@ -47329,30 +47365,6 @@
       "market_price_usd": 27.5,
       "market_price_as_of": "2026-11-04",
       "total_listings": 39
-    },
-    {
-      "card_id": 16955,
-      "name": "Mawile GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "246/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 27.49,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 5
-    },
-    {
-      "card_id": 19500,
-      "name": "Whimsicott GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "226/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 27.49,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 8
     },
     {
       "card_id": 26909,
@@ -48123,6 +48135,18 @@
       "total_listings": 193
     },
     {
+      "card_id": 16955,
+      "name": "Mawile GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "246/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 27.03,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 4
+    },
+    {
       "card_id": 35289,
       "name": "Manectric",
       "set_id": 5500227,
@@ -48241,18 +48265,6 @@
       "market_price_usd": 26.97,
       "market_price_as_of": "2026-10-28",
       "total_listings": 17
-    },
-    {
-      "card_id": 22224,
-      "name": "Lugia",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "131/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 26.96,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 46
     },
     {
       "card_id": 25785,
@@ -49047,18 +49059,6 @@
       "total_listings": 52
     },
     {
-      "card_id": 22369,
-      "name": "Incineroar GX (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "188/181",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.33,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 14
-    },
-    {
       "card_id": 15301,
       "name": "Espeon & Deoxys GX Oversized - SM240 (SM Black Star Promo)",
       "set_id": 5500069,
@@ -49609,18 +49609,6 @@
       "market_price_usd": 25.98,
       "market_price_as_of": "2026-12-08",
       "total_listings": 36
-    },
-    {
-      "card_id": 38814,
-      "name": "Cubone - 7/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "007/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 25.96,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 38
     },
     {
       "card_id": 20820,
@@ -50703,6 +50691,18 @@
       "total_listings": 120
     },
     {
+      "card_id": 16801,
+      "name": "Lucario",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "117/236",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 25.2,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 157
+    },
+    {
       "card_id": 32059,
       "name": "Kingler",
       "set_id": 5500230,
@@ -50869,6 +50869,18 @@
       "market_price_usd": 25.07,
       "market_price_as_of": "2026-11-05",
       "total_listings": 236
+    },
+    {
+      "card_id": 17002,
+      "name": "Keldeo GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "240/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.06,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 10
     },
     {
       "card_id": 35449,
@@ -51351,6 +51363,18 @@
       "total_listings": 106
     },
     {
+      "card_id": 19370,
+      "name": "Mew",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "76/214",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 24.91,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 64
+    },
+    {
       "card_id": 26056,
       "name": "Mirage Stadium",
       "set_id": 5500160,
@@ -51423,18 +51447,6 @@
       "total_listings": 60
     },
     {
-      "card_id": 19567,
-      "name": "Pheromosa & Buzzwole GX (191) (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "191/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 26
-    },
-    {
       "card_id": 34407,
       "name": "Pichu",
       "set_id": 5500035,
@@ -51493,6 +51505,18 @@
       "market_price_usd": 24.76,
       "market_price_as_of": "2026-11-28",
       "total_listings": 140
+    },
+    {
+      "card_id": 19567,
+      "name": "Pheromosa & Buzzwole GX (191) (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "191/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.76,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 37
     },
     {
       "card_id": 14099,
@@ -51901,18 +51925,6 @@
       "market_price_usd": 24.46,
       "market_price_as_of": "2026-10-24",
       "total_listings": 13
-    },
-    {
-      "card_id": 19387,
-      "name": "Muk & Alolan Muk GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "61/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.45,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 58
     },
     {
       "card_id": 36904,
@@ -52527,18 +52539,6 @@
       "total_listings": 151
     },
     {
-      "card_id": 22227,
-      "name": "Blastoise",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "25/181",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 24.01,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 114
-    },
-    {
       "card_id": 34688,
       "name": "Pinsir",
       "set_id": 5500231,
@@ -52609,6 +52609,18 @@
       "market_price_usd": 23.99,
       "market_price_as_of": "2026-12-08",
       "total_listings": 168
+    },
+    {
+      "card_id": 22227,
+      "name": "Blastoise",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "25/181",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 23.99,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 136
     },
     {
       "card_id": 29215,
@@ -53055,18 +53067,6 @@
       "total_listings": 141
     },
     {
-      "card_id": 38811,
-      "name": "Growlithe - 1/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "001/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 23.59,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 55
-    },
-    {
       "card_id": 35277,
       "name": "Luvdisc",
       "set_id": 5500227,
@@ -53355,18 +53355,6 @@
       "total_listings": 66
     },
     {
-      "card_id": 16801,
-      "name": "Lucario",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "117/236",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 23.42,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 104
-    },
-    {
       "card_id": 33107,
       "name": "Palkia EX (Team Plasma)",
       "set_id": 5500064,
@@ -53437,18 +53425,6 @@
       "market_price_usd": 23.37,
       "market_price_as_of": "2026-10-30",
       "total_listings": 42
-    },
-    {
-      "card_id": 17002,
-      "name": "Keldeo GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "240/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.36,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 7
     },
     {
       "card_id": 32485,
@@ -53869,6 +53845,18 @@
       "market_price_usd": 23.13,
       "market_price_as_of": "2026-10-26",
       "total_listings": 40
+    },
+    {
+      "card_id": 16810,
+      "name": "Rowlet & Alolan Exeggutor GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "1/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.13,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 72
     },
     {
       "card_id": 19631,
@@ -54879,6 +54867,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 22193,
+      "name": "Mimikyu",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "112/181",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 22.4,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 92
+    },
+    {
       "card_id": 24438,
       "name": "Bill's Maintenance (Full Art)",
       "set_id": 5500088,
@@ -54913,6 +54913,18 @@
       "market_price_usd": 22.38,
       "market_price_as_of": "2026-11-15",
       "total_listings": 104
+    },
+    {
+      "card_id": 38811,
+      "name": "Growlithe - 1/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "001/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 22.34,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 55
     },
     {
       "card_id": 33509,
@@ -55009,18 +55021,6 @@
       "market_price_usd": 22.28,
       "market_price_as_of": "2026-11-14",
       "total_listings": 144
-    },
-    {
-      "card_id": 16810,
-      "name": "Rowlet & Alolan Exeggutor GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "1/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.27,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 62
     },
     {
       "card_id": 30128,
@@ -55225,6 +55225,18 @@
       "market_price_usd": 22.17,
       "market_price_as_of": "2026-10-26",
       "total_listings": 26
+    },
+    {
+      "card_id": 16983,
+      "name": "Aerodactyl GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "244/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.17,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 31
     },
     {
       "card_id": 22831,
@@ -55479,18 +55491,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 16983,
-      "name": "Aerodactyl GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "244/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.99,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 24
-    },
-    {
       "card_id": 2295360,
       "name": "Professor's Research [Professor Kukui] - 222",
       "set_id": 5500026,
@@ -55609,6 +55609,30 @@
       "market_price_usd": 21.95,
       "market_price_as_of": "2026-11-20",
       "total_listings": 54
+    },
+    {
+      "card_id": 19564,
+      "name": "Venomoth GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "216/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.93,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 20
+    },
+    {
+      "card_id": 22345,
+      "name": "Hoopa GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "166/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.93,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 30
     },
     {
       "card_id": 34613,
@@ -56283,18 +56307,6 @@
       "total_listings": 162
     },
     {
-      "card_id": 19542,
-      "name": "Janine (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "210/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.48,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 47
-    },
-    {
       "card_id": 35526,
       "name": "Team Aqua's Mightyena - 15/95",
       "set_id": 5500225,
@@ -56473,6 +56485,18 @@
       "market_price_usd": 21.33,
       "market_price_as_of": "2026-11-24",
       "total_listings": 236
+    },
+    {
+      "card_id": 19562,
+      "name": "Persian GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "227/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.32,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 16
     },
     {
       "card_id": 36458,
@@ -57099,6 +57123,18 @@
       "total_listings": 53
     },
     {
+      "card_id": 16768,
+      "name": "Dwebble",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "10/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.97,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 283
+    },
+    {
       "card_id": 32730,
       "name": "Blaziken",
       "set_id": 5500204,
@@ -57327,18 +57363,6 @@
       "total_listings": 18
     },
     {
-      "card_id": 16772,
-      "name": "Munchlax",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "173/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 195
-    },
-    {
       "card_id": 35938,
       "name": "Chinchou",
       "set_id": 5500223,
@@ -57363,6 +57387,18 @@
       "total_listings": 2
     },
     {
+      "card_id": 19542,
+      "name": "Janine (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "210/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.79,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 56
+    },
+    {
       "card_id": 100162804,
       "name": "Eevee - 114/103",
       "set_id": 5500236,
@@ -57373,18 +57409,6 @@
       "market_price_usd": 20.78,
       "market_price_as_of": "2026-11-23",
       "total_listings": 160
-    },
-    {
-      "card_id": 19562,
-      "name": "Persian GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "227/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.78,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 10
     },
     {
       "card_id": 30341,
@@ -58239,6 +58263,18 @@
       "total_listings": 24
     },
     {
+      "card_id": 19392,
+      "name": "Blastoise GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "35/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.42,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 54
+    },
+    {
       "card_id": 35042,
       "name": "Sandshrew",
       "set_id": 5500235,
@@ -58261,6 +58297,18 @@
       "market_price_usd": 20.39,
       "market_price_as_of": "2026-12-08",
       "total_listings": 132
+    },
+    {
+      "card_id": 19387,
+      "name": "Muk & Alolan Muk GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "61/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.39,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 64
     },
     {
       "card_id": 27563,
@@ -58587,18 +58635,6 @@
       "total_listings": 5
     },
     {
-      "card_id": 22345,
-      "name": "Hoopa GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "166/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.22,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 34
-    },
-    {
       "card_id": 14570,
       "name": "Pikachu - SM76",
       "set_id": 5500076,
@@ -58743,18 +58779,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 19335,
-      "name": "Surprise Box",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "187/214",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.17,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 235
-    },
-    {
       "card_id": 28726,
       "name": "Infernape (Team Plasma)",
       "set_id": 5500155,
@@ -58851,18 +58875,6 @@
       "total_listings": 202
     },
     {
-      "card_id": 19564,
-      "name": "Venomoth GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "216/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.11,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 19
-    },
-    {
       "card_id": 16718,
       "name": "Roller Skater (Full Art)",
       "set_id": 5500206,
@@ -58885,6 +58897,18 @@
       "market_price_usd": 20.09,
       "market_price_as_of": "2026-11-08",
       "total_listings": 266
+    },
+    {
+      "card_id": 16996,
+      "name": "Reset Stamp (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "253/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.08,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 14
     },
     {
       "card_id": 33927,
@@ -60243,18 +60267,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 19392,
-      "name": "Blastoise GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "35/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.62,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 80
-    },
-    {
       "card_id": 33722,
       "name": "Aron - 25/109",
       "set_id": 5500228,
@@ -60325,18 +60337,6 @@
       "market_price_usd": 19.59,
       "market_price_as_of": "2026-11-07",
       "total_listings": 190
-    },
-    {
-      "card_id": 16773,
-      "name": "Munna",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "88/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.58,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 178
     },
     {
       "card_id": 18175,
@@ -60973,6 +60973,18 @@
       "market_price_usd": 19.31,
       "market_price_as_of": "2026-11-30",
       "total_listings": 50
+    },
+    {
+      "card_id": 16848,
+      "name": "Dragonite GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "152/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.3,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 49
     },
     {
       "card_id": 19616,
@@ -61899,6 +61911,18 @@
       "total_listings": 1
     },
     {
+      "card_id": 16772,
+      "name": "Munchlax",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "173/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 18.85,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 227
+    },
+    {
       "card_id": 17196,
       "name": "Jigglypuff",
       "set_id": 5500030,
@@ -62005,18 +62029,6 @@
       "market_price_usd": 18.79,
       "market_price_as_of": "2026-10-23",
       "total_listings": 7
-    },
-    {
-      "card_id": 22383,
-      "name": "Cobalion GX (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "189/181",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.78,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 17
     },
     {
       "card_id": 29866,
@@ -62199,6 +62211,18 @@
       "total_listings": 91
     },
     {
+      "card_id": 22383,
+      "name": "Cobalion GX (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "189/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.72,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 28
+    },
+    {
       "card_id": 33204,
       "name": "Corphish - 062/110",
       "set_id": 5500220,
@@ -62269,6 +62293,18 @@
       "market_price_usd": 18.69,
       "market_price_as_of": "2026-11-30",
       "total_listings": 144
+    },
+    {
+      "card_id": 16947,
+      "name": "U-Turn Board (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "255/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.69,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 29
     },
     {
       "card_id": 12792,
@@ -63387,18 +63423,6 @@
       "total_listings": 126
     },
     {
-      "card_id": 16848,
-      "name": "Dragonite GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "152/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.22,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 58
-    },
-    {
       "card_id": 86,
       "name": "Eevee (Delta Species) - 2007 (Jun Hasebe)",
       "set_id": 5500029,
@@ -63541,18 +63565,6 @@
       "market_price_usd": 18.15,
       "market_price_as_of": "2026-11-18",
       "total_listings": 329
-    },
-    {
-      "card_id": 19367,
-      "name": "Dedenne GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "57/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.13,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 70
     },
     {
       "card_id": 33190,
@@ -64299,18 +64311,6 @@
       "total_listings": 599
     },
     {
-      "card_id": 16766,
-      "name": "Pikachu (56)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "56/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 254
-    },
-    {
       "card_id": 12754,
       "name": "Vileplume - 045/165",
       "set_id": 5500101,
@@ -64345,18 +64345,6 @@
       "market_price_usd": 17.79,
       "market_price_as_of": "2026-11-26",
       "total_listings": 443
-    },
-    {
-      "card_id": 22182,
-      "name": "Psyduck",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "26/181",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.79,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 183
     },
     {
       "card_id": 6680,
@@ -64527,18 +64515,6 @@
       "total_listings": 16
     },
     {
-      "card_id": 22193,
-      "name": "Mimikyu",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "112/181",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.7,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 120
-    },
-    {
       "card_id": 25686,
       "name": "Sceptile (Omega)",
       "set_id": 5500118,
@@ -64695,6 +64671,18 @@
       "total_listings": 103
     },
     {
+      "card_id": 16773,
+      "name": "Munna",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "88/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.61,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 291
+    },
+    {
       "card_id": 15462,
       "name": "M Lucario EX - 55a/111",
       "set_id": 5500069,
@@ -64705,18 +64693,6 @@
       "market_price_usd": 17.6,
       "market_price_as_of": "2026-10-28",
       "total_listings": 21
-    },
-    {
-      "card_id": 22239,
-      "name": "Alolan Ninetales",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "111/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.6,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 75
     },
     {
       "card_id": 33901,
@@ -64813,18 +64789,6 @@
       "market_price_usd": 17.59,
       "market_price_as_of": "2026-11-08",
       "total_listings": 76
-    },
-    {
-      "card_id": 22203,
-      "name": "Farfetch'd",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "127/181",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.58,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 179
     },
     {
       "card_id": 14595,
@@ -65091,6 +65055,18 @@
       "total_listings": 58
     },
     {
+      "card_id": 16766,
+      "name": "Pikachu (56)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "56/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.44,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 299
+    },
+    {
       "card_id": 26982,
       "name": "Lopunny",
       "set_id": 5500140,
@@ -65197,18 +65173,6 @@
       "market_price_usd": 17.39,
       "market_price_as_of": "2026-11-06",
       "total_listings": 65
-    },
-    {
-      "card_id": 16947,
-      "name": "U-Turn Board (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "255/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 27
     },
     {
       "card_id": 30215,
@@ -65979,6 +65943,18 @@
       "total_listings": 100
     },
     {
+      "card_id": 22271,
+      "name": "Jirachi",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "99/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.03,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 18
+    },
+    {
       "card_id": 2299713,
       "name": "Zarude - 088 (Pokemon Center Exclusive)",
       "set_id": 5500111,
@@ -66289,6 +66265,18 @@
       "market_price_usd": 16.91,
       "market_price_as_of": "2026-11-26",
       "total_listings": 358
+    },
+    {
+      "card_id": 22182,
+      "name": "Psyduck",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "26/181",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.91,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 230
     },
     {
       "card_id": 31130,
@@ -66853,6 +66841,18 @@
       "market_price_usd": 16.71,
       "market_price_as_of": "2026-10-27",
       "total_listings": 13
+    },
+    {
+      "card_id": 22239,
+      "name": "Alolan Ninetales",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "111/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.7,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 74
     },
     {
       "card_id": 30175,
@@ -67695,18 +67695,6 @@
       "total_listings": 390
     },
     {
-      "card_id": 19342,
-      "name": "Meowth",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "147/214",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.37,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 224
-    },
-    {
       "card_id": 35262,
       "name": "Cacnea",
       "set_id": 5500227,
@@ -68365,6 +68353,18 @@
       "market_price_usd": 16.1,
       "market_price_as_of": "2026-10-28",
       "total_listings": 14
+    },
+    {
+      "card_id": 19367,
+      "name": "Dedenne GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "57/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.1,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 63
     },
     {
       "card_id": 31154,
@@ -69133,6 +69133,18 @@
       "market_price_usd": 15.8,
       "market_price_as_of": "2026-11-08",
       "total_listings": 38
+    },
+    {
+      "card_id": 38815,
+      "name": "Horsea - 3/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "003/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 15.8,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 81
     },
     {
       "card_id": 519,
@@ -70095,18 +70107,6 @@
       "total_listings": 222
     },
     {
-      "card_id": 16915,
-      "name": "Coach Trainer (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "233/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.42,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 35
-    },
-    {
       "card_id": 14704,
       "name": "Articuno - SM144",
       "set_id": 5500076,
@@ -70227,6 +70227,18 @@
       "total_listings": 57
     },
     {
+      "card_id": 19349,
+      "name": "Pyukumuku",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "53/214",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.35,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 209
+    },
+    {
       "card_id": 36660,
       "name": "Clefable (17)",
       "set_id": 5500126,
@@ -70249,18 +70261,6 @@
       "market_price_usd": 15.35,
       "market_price_as_of": "2026-10-27",
       "total_listings": 9
-    },
-    {
-      "card_id": 16932,
-      "name": "Channeler (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "232/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.34,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 26
     },
     {
       "card_id": 2163544,
@@ -70395,6 +70395,18 @@
       "total_listings": 233
     },
     {
+      "card_id": 16826,
+      "name": "Jirachi GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "79/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.26,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 41
+    },
+    {
       "card_id": 17476,
       "name": "Morpeko V (Full Art)",
       "set_id": 5500025,
@@ -70429,6 +70441,18 @@
       "market_price_usd": 15.26,
       "market_price_as_of": "2026-11-04",
       "total_listings": 24
+    },
+    {
+      "card_id": 16932,
+      "name": "Channeler (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "232/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.25,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 28
     },
     {
       "card_id": 32024,
@@ -70923,6 +70947,18 @@
       "total_listings": 224
     },
     {
+      "card_id": 22352,
+      "name": "Nanu (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "179/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.07,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 40
+    },
+    {
       "card_id": 37479,
       "name": "Slowking - 21/122 (Cosmos Holo)",
       "set_id": 5500060,
@@ -70981,6 +71017,18 @@
       "market_price_usd": 15.05,
       "market_price_as_of": "2026-11-25",
       "total_listings": 161
+    },
+    {
+      "card_id": 16915,
+      "name": "Coach Trainer (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "233/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.05,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 44
     },
     {
       "card_id": 31529,
@@ -71211,6 +71259,18 @@
       "total_listings": 1
     },
     {
+      "card_id": 22203,
+      "name": "Farfetch'd",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "127/181",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.0,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 248
+    },
+    {
       "card_id": 28317,
       "name": "Keldeo - BW60",
       "set_id": 5500091,
@@ -71377,6 +71437,18 @@
       "market_price_usd": 14.99,
       "market_price_as_of": "2026-10-28",
       "total_listings": 3
+    },
+    {
+      "card_id": 19342,
+      "name": "Meowth",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "147/214",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.99,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 319
     },
     {
       "card_id": 25828,
@@ -71785,6 +71857,18 @@
       "market_price_usd": 14.9,
       "market_price_as_of": "2026-10-26",
       "total_listings": 62
+    },
+    {
+      "card_id": 16791,
+      "name": "Lapras",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "36/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.9,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 122
     },
     {
       "card_id": 18986,
@@ -72207,6 +72291,18 @@
       "total_listings": 61
     },
     {
+      "card_id": 16919,
+      "name": "Cherish Ball (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "250/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.7,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 51
+    },
+    {
       "card_id": 17862,
       "name": "Cresselia (Secret)",
       "set_id": 5500048,
@@ -72289,18 +72385,6 @@
       "market_price_usd": 14.69,
       "market_price_as_of": "2026-11-06",
       "total_listings": 88
-    },
-    {
-      "card_id": 22352,
-      "name": "Nanu (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "179/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.68,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 28
     },
     {
       "card_id": 35218,
@@ -72687,30 +72771,6 @@
       "total_listings": 70
     },
     {
-      "card_id": 16919,
-      "name": "Cherish Ball (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "250/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.57,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 56
-    },
-    {
-      "card_id": 38815,
-      "name": "Horsea - 3/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "003/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 14.57,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 78
-    },
-    {
       "card_id": 30963,
       "name": "Vivillon - 17/146 (Cosmos Holo)",
       "set_id": 5500103,
@@ -72949,18 +73009,6 @@
       "market_price_usd": 14.47,
       "market_price_as_of": "2026-11-25",
       "total_listings": 140
-    },
-    {
-      "card_id": 16996,
-      "name": "Reset Stamp (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "253/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.47,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 11
     },
     {
       "card_id": 35082,
@@ -73263,18 +73311,6 @@
       "total_listings": 52
     },
     {
-      "card_id": 22185,
-      "name": "Squirtle (22)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "22/181",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 14.36,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 207
-    },
-    {
       "card_id": 34626,
       "name": "Surskit",
       "set_id": 5500231,
@@ -73297,6 +73333,18 @@
       "market_price_usd": 14.35,
       "market_price_as_of": "2026-10-24",
       "total_listings": 7
+    },
+    {
+      "card_id": 19536,
+      "name": "Whimsicott GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "206/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.35,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 25
     },
     {
       "card_id": 21375,
@@ -74091,18 +74139,6 @@
       "total_listings": 42
     },
     {
-      "card_id": 19349,
-      "name": "Pyukumuku",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "53/214",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 14.1,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 142
-    },
-    {
       "card_id": 35030,
       "name": "Lotad - 66/100",
       "set_id": 5500235,
@@ -74187,18 +74223,6 @@
       "total_listings": 86
     },
     {
-      "card_id": 16826,
-      "name": "Jirachi GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "79/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.07,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 47
-    },
-    {
       "card_id": 33869,
       "name": "Steven's Advice",
       "set_id": 5500229,
@@ -74247,18 +74271,6 @@
       "total_listings": 88
     },
     {
-      "card_id": 37759,
-      "name": "Charizard",
-      "set_id": 5500068,
-      "set_name": "Detective Pikachu",
-      "number": "5/18",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.06,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 148
-    },
-    {
       "card_id": 31367,
       "name": "Noctowl",
       "set_id": 5500037,
@@ -74269,6 +74281,18 @@
       "market_price_usd": 14.05,
       "market_price_as_of": "2026-11-04",
       "total_listings": 31
+    },
+    {
+      "card_id": 37758,
+      "name": "Detective Pikachu",
+      "set_id": 5500068,
+      "set_name": "Detective Pikachu",
+      "number": "10/18",
+      "rarity": "Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.05,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 127
     },
     {
       "card_id": 5633,
@@ -74751,28 +74775,16 @@
       "total_listings": 31
     },
     {
-      "card_id": 19401,
-      "name": "Pheromosa & Buzzwole GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "1/214",
+      "card_id": 16816,
+      "name": "Latios GX",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "78/236",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 13.9,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 69
-    },
-    {
-      "card_id": 22271,
-      "name": "Jirachi",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "99/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 13.9,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 11
+      "market_price_usd": 13.89,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 58
     },
     {
       "card_id": 21136,
@@ -74955,6 +74967,18 @@
       "total_listings": 33
     },
     {
+      "card_id": 37759,
+      "name": "Charizard",
+      "set_id": 5500068,
+      "set_name": "Detective Pikachu",
+      "number": "5/18",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.83,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 124
+    },
+    {
       "card_id": 17250,
       "name": "Koraidon ex",
       "set_id": 5500030,
@@ -75013,18 +75037,6 @@
       "market_price_usd": 13.81,
       "market_price_as_of": "2026-11-05",
       "total_listings": 62
-    },
-    {
-      "card_id": 37758,
-      "name": "Detective Pikachu",
-      "set_id": 5500068,
-      "set_name": "Detective Pikachu",
-      "number": "10/18",
-      "rarity": "Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.81,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 145
     },
     {
       "card_id": 38494,
@@ -75303,6 +75315,18 @@
       "total_listings": 94
     },
     {
+      "card_id": 38809,
+      "name": "Porygon - 12/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "012/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.7,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 75
+    },
+    {
       "card_id": 36099,
       "name": "Electrode GX",
       "set_id": 5500083,
@@ -75421,18 +75445,6 @@
       "market_price_usd": 13.66,
       "market_price_as_of": "2026-11-10",
       "total_listings": 102
-    },
-    {
-      "card_id": 38809,
-      "name": "Porygon - 12/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "012/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 13.66,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 66
     },
     {
       "card_id": 15760,
@@ -75675,6 +75687,18 @@
       "total_listings": 45
     },
     {
+      "card_id": 19401,
+      "name": "Pheromosa & Buzzwole GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "1/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.57,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 73
+    },
+    {
       "card_id": 15295,
       "name": "Light Toxtricity - SWSH137",
       "set_id": 5500069,
@@ -75721,6 +75745,18 @@
       "market_price_usd": 13.54,
       "market_price_as_of": "2026-11-25",
       "total_listings": 100
+    },
+    {
+      "card_id": 16976,
+      "name": "Naganadel GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "230/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.54,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 17
     },
     {
       "card_id": 4879,
@@ -76155,6 +76191,18 @@
       "total_listings": 111
     },
     {
+      "card_id": 19335,
+      "name": "Surprise Box",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "187/214",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.39,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 325
+    },
+    {
       "card_id": 20000,
       "name": "Ho-Oh",
       "set_id": 5500177,
@@ -76285,6 +76333,18 @@
       "market_price_usd": 13.35,
       "market_price_as_of": "2026-11-30",
       "total_listings": 121
+    },
+    {
+      "card_id": 16920,
+      "name": "Keldeo GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "219/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.35,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 21
     },
     {
       "card_id": 18346,
@@ -76429,6 +76489,18 @@
       "market_price_usd": 13.3,
       "market_price_as_of": "2026-11-17",
       "total_listings": 303
+    },
+    {
+      "card_id": 22230,
+      "name": "Gyarados",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "30/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.29,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 74
     },
     {
       "card_id": 36793,
@@ -76751,8 +76823,8 @@
       "rarity": "Rare",
       "printing": "Reverse Holofoil",
       "market_price_usd": 13.16,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 80
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 104
     },
     {
       "card_id": 33117,
@@ -77031,18 +77103,6 @@
       "total_listings": 168
     },
     {
-      "card_id": 19371,
-      "name": "Wigglytuff",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "135/214",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 13.08,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 114
-    },
-    {
       "card_id": 23710,
       "name": "Glalie EX (Full Art)",
       "set_id": 5500195,
@@ -77113,18 +77173,6 @@
       "market_price_usd": 13.06,
       "market_price_as_of": "2026-12-08",
       "total_listings": 233
-    },
-    {
-      "card_id": 16816,
-      "name": "Latios GX",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "78/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.06,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 53
     },
     {
       "card_id": 29389,
@@ -77341,18 +77389,6 @@
       "market_price_usd": 13.0,
       "market_price_as_of": "2026-10-28",
       "total_listings": 8
-    },
-    {
-      "card_id": 19536,
-      "name": "Whimsicott GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "206/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.0,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 21
     },
     {
       "card_id": 27441,
@@ -78063,6 +78099,18 @@
       "total_listings": 60
     },
     {
+      "card_id": 22371,
+      "name": "Incineroar GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "167/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.79,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 12
+    },
+    {
       "card_id": 24426,
       "name": "Electrode GX (Full Art)",
       "set_id": 5500088,
@@ -78435,6 +78483,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 22217,
+      "name": "Dragonite",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "119/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.66,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 70
+    },
+    {
       "card_id": 26122,
       "name": "Cubone",
       "set_id": 5500192,
@@ -78639,6 +78699,18 @@
       "total_listings": 28
     },
     {
+      "card_id": 19371,
+      "name": "Wigglytuff",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "135/214",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.59,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 161
+    },
+    {
       "card_id": 21861,
       "name": "Erika's Invitation - 203/165",
       "set_id": 5500171,
@@ -78795,18 +78867,6 @@
       "total_listings": 32
     },
     {
-      "card_id": 16920,
-      "name": "Keldeo GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "219/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.53,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 28
-    },
-    {
       "card_id": 17165,
       "name": "Charmeleon - 110/091",
       "set_id": 5500030,
@@ -78951,18 +79011,6 @@
       "total_listings": 288
     },
     {
-      "card_id": 37767,
-      "name": "Ditto",
-      "set_id": 5500068,
-      "set_name": "Detective Pikachu",
-      "number": "17/18",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.5,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 107
-    },
-    {
       "card_id": 38346,
       "name": "Lucario",
       "set_id": 5500132,
@@ -79095,18 +79143,6 @@
       "total_listings": 51
     },
     {
-      "card_id": 16791,
-      "name": "Lapras",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "36/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 12.45,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 72
-    },
-    {
       "card_id": 28656,
       "name": "Hypnotoxic Laser (Team Plasma)",
       "set_id": 5500155,
@@ -79227,16 +79263,16 @@
       "total_listings": 28
     },
     {
-      "card_id": 16954,
-      "name": "Mawile GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "227/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
+      "card_id": 22185,
+      "name": "Squirtle (22)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "22/181",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
       "market_price_usd": 12.42,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 19
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 238
     },
     {
       "card_id": 13821,
@@ -79309,6 +79345,18 @@
       "market_price_usd": 12.39,
       "market_price_as_of": "2026-10-22",
       "total_listings": 113
+    },
+    {
+      "card_id": 22207,
+      "name": "Shaymin Prism Star",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "10/181",
+      "rarity": "Prism Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.39,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 105
     },
     {
       "card_id": 37850,
@@ -79695,18 +79743,6 @@
       "total_listings": 225
     },
     {
-      "card_id": 38816,
-      "name": "Machop - 6/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "006/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.29,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 73
-    },
-    {
       "card_id": 13834,
       "name": "Tirtouga (Master Ball Pattern)",
       "set_id": 5500093,
@@ -79899,6 +79935,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 38813,
+      "name": "Magnemite - 8/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "008/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.22,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 78
+    },
+    {
       "card_id": 32442,
       "name": "Archeops",
       "set_id": 5500189,
@@ -79909,6 +79957,18 @@
       "market_price_usd": 12.21,
       "market_price_as_of": "2026-11-03",
       "total_listings": 61
+    },
+    {
+      "card_id": 16954,
+      "name": "Mawile GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "227/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.2,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 15
     },
     {
       "card_id": 2300510,
@@ -80175,16 +80235,16 @@
       "total_listings": 37
     },
     {
-      "card_id": 38813,
-      "name": "Magnemite - 8/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "008/012",
-      "rarity": "Promo",
+      "card_id": 16966,
+      "name": "Naganadel GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "249/236",
+      "rarity": "Secret Rare",
       "printing": "Holofoil",
-      "market_price_usd": 12.15,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 75
+      "market_price_usd": 12.14,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 13
     },
     {
       "card_id": 28256,
@@ -80713,18 +80773,6 @@
       "market_price_usd": 11.99,
       "market_price_as_of": "2026-11-25",
       "total_listings": 125
-    },
-    {
-      "card_id": 16966,
-      "name": "Naganadel GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "249/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.99,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 12
     },
     {
       "card_id": 30449,
@@ -81267,6 +81315,18 @@
       "total_listings": 411
     },
     {
+      "card_id": 38816,
+      "name": "Machop - 6/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "006/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 11.84,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 70
+    },
+    {
       "card_id": 6100,
       "name": "Ice Rider Calyrex V - 045/198",
       "set_id": 5500194,
@@ -81687,18 +81747,6 @@
       "total_listings": 23
     },
     {
-      "card_id": 16941,
-      "name": "Recycle Energy (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "257/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.75,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 29
-    },
-    {
       "card_id": 25796,
       "name": "Darkness Energy",
       "set_id": 5500011,
@@ -81745,6 +81793,18 @@
       "market_price_usd": 11.74,
       "market_price_as_of": "2026-10-26",
       "total_listings": 108
+    },
+    {
+      "card_id": 16941,
+      "name": "Recycle Energy (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "257/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.72,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 29
     },
     {
       "card_id": 26846,
@@ -82009,18 +82069,6 @@
       "market_price_usd": 11.66,
       "market_price_as_of": "2026-11-05",
       "total_listings": 181
-    },
-    {
-      "card_id": 37764,
-      "name": "Mewtwo",
-      "set_id": 5500068,
-      "set_name": "Detective Pikachu",
-      "number": "12/18",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.66,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 140
     },
     {
       "card_id": 5120,
@@ -82527,6 +82575,18 @@
       "total_listings": 133
     },
     {
+      "card_id": 19545,
+      "name": "Honchkrow GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "223/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.51,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 27
+    },
+    {
       "card_id": 29419,
       "name": "Giovanni's Nidorino",
       "set_id": 5500085,
@@ -82669,18 +82729,6 @@
       "market_price_usd": 11.48,
       "market_price_as_of": "2026-11-30",
       "total_listings": 158
-    },
-    {
-      "card_id": 16808,
-      "name": "Relicanth",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "111/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.48,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 89
     },
     {
       "card_id": 23460,
@@ -82959,18 +83007,6 @@
       "total_listings": 138
     },
     {
-      "card_id": 22306,
-      "name": "Pokemon Communication (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "196/181",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.39,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 52
-    },
-    {
       "card_id": 28955,
       "name": "Articuno (17 Delta)",
       "set_id": 5500095,
@@ -83103,6 +83139,18 @@
       "total_listings": 143
     },
     {
+      "card_id": 16956,
+      "name": "Heatran GX (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "238/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.35,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 18
+    },
+    {
       "card_id": 24676,
       "name": "Tapu Bulu GX (Secret)",
       "set_id": 5500119,
@@ -83127,16 +83175,16 @@
       "total_listings": 56
     },
     {
-      "card_id": 16998,
-      "name": "Grimsley (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "234/236",
-      "rarity": "Ultra Rare",
+      "card_id": 37767,
+      "name": "Ditto",
+      "set_id": 5500068,
+      "set_name": "Detective Pikachu",
+      "number": "17/18",
+      "rarity": "Holo Rare",
       "printing": "Holofoil",
-      "market_price_usd": 11.34,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 50
+      "market_price_usd": 11.35,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 91
     },
     {
       "card_id": 23962,
@@ -83259,6 +83307,18 @@
       "total_listings": 73
     },
     {
+      "card_id": 16998,
+      "name": "Grimsley (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "234/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.29,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 67
+    },
+    {
       "card_id": 14740,
       "name": "Moltres - SM143",
       "set_id": 5500076,
@@ -83281,18 +83341,6 @@
       "market_price_usd": 11.28,
       "market_price_as_of": "2026-11-30",
       "total_listings": 149
-    },
-    {
-      "card_id": 22230,
-      "name": "Gyarados",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "30/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.28,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 90
     },
     {
       "card_id": 22826,
@@ -83413,18 +83461,6 @@
       "market_price_usd": 11.24,
       "market_price_as_of": "2026-12-08",
       "total_listings": 56
-    },
-    {
-      "card_id": 19545,
-      "name": "Honchkrow GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "223/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.23,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 22
     },
     {
       "card_id": 19905,
@@ -85479,6 +85515,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 16808,
+      "name": "Relicanth",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "111/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.7,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 144
+    },
+    {
       "card_id": 34534,
       "name": "Tangela",
       "set_id": 5500135,
@@ -85947,18 +85995,6 @@
       "total_listings": 20
     },
     {
-      "card_id": 16956,
-      "name": "Heatran GX (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "238/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.57,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 22
-    },
-    {
       "card_id": 31190,
       "name": "Krookodile (Team Plasma)",
       "set_id": 5500106,
@@ -86211,6 +86247,18 @@
       "total_listings": 29
     },
     {
+      "card_id": 19533,
+      "name": "Celesteela GX (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "228/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.51,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 21
+    },
+    {
       "card_id": 28652,
       "name": "Colress (Team Plasma)",
       "set_id": 5500155,
@@ -86329,6 +86377,18 @@
       "market_price_usd": 10.49,
       "market_price_as_of": "2026-11-05",
       "total_listings": 21
+    },
+    {
+      "card_id": 16819,
+      "name": "Whimsicott",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "144/236",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.47,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 150
     },
     {
       "card_id": 2136056,
@@ -87075,6 +87135,18 @@
       "total_listings": 9
     },
     {
+      "card_id": 16774,
+      "name": "Dedenne",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "145/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.28,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 147
+    },
+    {
       "card_id": 36712,
       "name": "Magmortar",
       "set_id": 5500218,
@@ -87373,18 +87445,6 @@
       "market_price_usd": 10.21,
       "market_price_as_of": "2026-10-28",
       "total_listings": 20
-    },
-    {
-      "card_id": 16976,
-      "name": "Naganadel GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "230/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.21,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 12
     },
     {
       "card_id": 17257,
@@ -87807,16 +87867,16 @@
       "total_listings": 185
     },
     {
-      "card_id": 16819,
-      "name": "Whimsicott",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "144/236",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
+      "card_id": 22306,
+      "name": "Pokemon Communication (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "196/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
       "market_price_usd": 10.1,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 96
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 49
     },
     {
       "card_id": 24572,
@@ -87915,6 +87975,18 @@
       "total_listings": 33
     },
     {
+      "card_id": 22262,
+      "name": "Ampharos GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "43/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.07,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 63
+    },
+    {
       "card_id": 2296078,
       "name": "Gardevoir ex - 2025 (Riley McKay) [Gold Stamped]",
       "set_id": 5500029,
@@ -87963,28 +88035,16 @@
       "total_listings": 45
     },
     {
-      "card_id": 16774,
-      "name": "Dedenne",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "145/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.05,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 102
-    },
-    {
-      "card_id": 19533,
-      "name": "Celesteela GX (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "228/214",
-      "rarity": "Secret Rare",
+      "card_id": 37764,
+      "name": "Mewtwo",
+      "set_id": 5500068,
+      "set_name": "Detective Pikachu",
+      "number": "12/18",
+      "rarity": "Holo Rare",
       "printing": "Holofoil",
       "market_price_usd": 10.05,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 25
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 88
     },
     {
       "card_id": 13387,
@@ -88143,18 +88203,6 @@
       "total_listings": 158
     },
     {
-      "card_id": 22371,
-      "name": "Incineroar GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "167/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.01,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 15
-    },
-    {
       "card_id": 26133,
       "name": "Pheromosa",
       "set_id": 5500192,
@@ -88189,6 +88237,18 @@
       "market_price_usd": 10.0,
       "market_price_as_of": "2026-04-20",
       "total_listings": 0
+    },
+    {
+      "card_id": 16770,
+      "name": "Misty's Favor",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "202/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.0,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 211
     },
     {
       "card_id": 1734,
@@ -89031,18 +89091,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 22262,
-      "name": "Ampharos GX",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "43/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.88,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 75
-    },
-    {
       "card_id": 32479,
       "name": "Gothorita",
       "set_id": 5500207,
@@ -89257,18 +89305,6 @@
       "market_price_usd": 9.84,
       "market_price_as_of": "2026-12-08",
       "total_listings": 142
-    },
-    {
-      "card_id": 22186,
-      "name": "Squirtle (23)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "23/181",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.84,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 236
     },
     {
       "card_id": 19255,
@@ -89763,18 +89799,6 @@
       "total_listings": 200
     },
     {
-      "card_id": 22241,
-      "name": "Lapras",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "31/181",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.71,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 136
-    },
-    {
       "card_id": 100162871,
       "name": "Sprigatito - 105/103",
       "set_id": 5500236,
@@ -89797,18 +89821,6 @@
       "market_price_usd": 9.7,
       "market_price_as_of": "2026-10-26",
       "total_listings": 19
-    },
-    {
-      "card_id": 16770,
-      "name": "Misty's Favor",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "202/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.7,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 164
     },
     {
       "card_id": 31312,
@@ -90109,6 +90121,18 @@
       "market_price_usd": 9.63,
       "market_price_as_of": "2026-11-17",
       "total_listings": 263
+    },
+    {
+      "card_id": 38817,
+      "name": "Chansey - 10/12",
+      "set_id": 5500193,
+      "set_name": "McDonald's Promos 2018",
+      "number": "010/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 9.63,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 51
     },
     {
       "card_id": 28825,
@@ -91107,18 +91131,6 @@
       "total_listings": 111
     },
     {
-      "card_id": 22217,
-      "name": "Dragonite",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "119/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.41,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 74
-    },
-    {
       "card_id": 29012,
       "name": "Latios EX",
       "set_id": 5500095,
@@ -91261,6 +91273,18 @@
       "market_price_usd": 9.38,
       "market_price_as_of": "2026-11-28",
       "total_listings": 22
+    },
+    {
+      "card_id": 19355,
+      "name": "Mewtwo",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "75/214",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.37,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 127
     },
     {
       "card_id": 2302272,
@@ -91729,6 +91753,18 @@
       "market_price_usd": 9.29,
       "market_price_as_of": "2026-12-08",
       "total_listings": 74
+    },
+    {
+      "card_id": 22186,
+      "name": "Squirtle (23)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "23/181",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.28,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 287
     },
     {
       "card_id": 29139,
@@ -92271,6 +92307,18 @@
       "total_listings": 22
     },
     {
+      "card_id": 22188,
+      "name": "Charmander (12)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "12/181",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.15,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 247
+    },
+    {
       "card_id": 237,
       "name": "Rayquaza GX - 2018 (Pedro Eugenio Torres)",
       "set_id": 5500029,
@@ -92425,18 +92473,6 @@
       "market_price_usd": 9.12,
       "market_price_as_of": "2026-11-08",
       "total_listings": 126
-    },
-    {
-      "card_id": 37760,
-      "name": "Greninja",
-      "set_id": 5500068,
-      "set_name": "Detective Pikachu",
-      "number": "9/18",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.12,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 156
     },
     {
       "card_id": 38668,
@@ -93999,6 +94035,18 @@
       "total_listings": 90
     },
     {
+      "card_id": 16960,
+      "name": "Aerodactyl GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "224/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.8,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 13
+    },
+    {
       "card_id": 21138,
       "name": "Oleana (Secret)",
       "set_id": 5500094,
@@ -94779,6 +94827,18 @@
       "total_listings": 89
     },
     {
+      "card_id": 22285,
+      "name": "Hoopa GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "96/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.66,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 53
+    },
+    {
       "card_id": 26542,
       "name": "Power Charge",
       "set_id": 5500166,
@@ -95029,18 +95089,6 @@
       "market_price_usd": 8.62,
       "market_price_as_of": "2026-10-23",
       "total_listings": 112
-    },
-    {
-      "card_id": 19334,
-      "name": "Oddish (6)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "6/214",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.6,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 140
     },
     {
       "card_id": 22429,
@@ -96279,6 +96327,18 @@
       "total_listings": 144
     },
     {
+      "card_id": 16828,
+      "name": "Celebi",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "4/236",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.37,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 37
+    },
+    {
       "card_id": 18023,
       "name": "Spheal - 199/191",
       "set_id": 5500180,
@@ -96337,18 +96397,6 @@
       "market_price_usd": 8.36,
       "market_price_as_of": "2026-12-08",
       "total_listings": 275
-    },
-    {
-      "card_id": 19336,
-      "name": "Pikachu",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "54/214",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.36,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 157
     },
     {
       "card_id": 19949,
@@ -96495,6 +96543,18 @@
       "total_listings": 54
     },
     {
+      "card_id": 37760,
+      "name": "Greninja",
+      "set_id": 5500068,
+      "set_name": "Detective Pikachu",
+      "number": "9/18",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.34,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 139
+    },
+    {
       "card_id": 2137602,
       "name": "Aurorus (Perfect Order Stamped)",
       "set_id": 5500123,
@@ -96529,18 +96589,6 @@
       "market_price_usd": 8.33,
       "market_price_as_of": "2026-10-23",
       "total_listings": 51
-    },
-    {
-      "card_id": 19355,
-      "name": "Mewtwo",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "75/214",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.32,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 124
     },
     {
       "card_id": 20008,
@@ -96603,6 +96651,18 @@
       "total_listings": 28
     },
     {
+      "card_id": 22364,
+      "name": "Cobalion GX (Full Art)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "168/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.31,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 44
+    },
+    {
       "card_id": 13648,
       "name": "Palpitoad - 104/086",
       "set_id": 5500093,
@@ -96613,6 +96673,18 @@
       "market_price_usd": 8.3,
       "market_price_as_of": "2026-11-25",
       "total_listings": 202
+    },
+    {
+      "card_id": 19514,
+      "name": "Celesteela GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "208/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.3,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 13
     },
     {
       "card_id": 2136202,
@@ -96781,6 +96853,18 @@
       "market_price_usd": 8.27,
       "market_price_as_of": "2026-11-17",
       "total_listings": 210
+    },
+    {
+      "card_id": 19405,
+      "name": "Arcanine",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "22/214",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.26,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 75
     },
     {
       "card_id": 30403,
@@ -97071,18 +97155,6 @@
       "total_listings": 102
     },
     {
-      "card_id": 19561,
-      "name": "Fire Crystal (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "231/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.21,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 66
-    },
-    {
       "card_id": 21396,
       "name": "Kleavor VSTAR (Secret)",
       "set_id": 5500099,
@@ -97201,30 +97273,6 @@
       "market_price_usd": 8.2,
       "market_price_as_of": "2026-12-02",
       "total_listings": 31
-    },
-    {
-      "card_id": 38817,
-      "name": "Chansey - 10/12",
-      "set_id": 5500193,
-      "set_name": "McDonald's Promos 2018",
-      "number": "010/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 8.19,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 52
-    },
-    {
-      "card_id": 22210,
-      "name": "Magikarp",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "29/181",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.18,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 305
     },
     {
       "card_id": 34870,
@@ -97431,6 +97479,18 @@
       "total_listings": 13
     },
     {
+      "card_id": 16813,
+      "name": "Alolan Raichu",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "57/236",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.12,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 83
+    },
+    {
       "card_id": 17215,
       "name": "Staryu",
       "set_id": 5500030,
@@ -97635,18 +97695,6 @@
       "total_listings": 167
     },
     {
-      "card_id": 17015,
-      "name": "Weakness Guard Energy (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "258/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.09,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 47
-    },
-    {
       "card_id": 29494,
       "name": "Resistance Gym",
       "set_id": 5500085,
@@ -97789,18 +97837,6 @@
       "market_price_usd": 8.06,
       "market_price_as_of": "2026-10-29",
       "total_listings": 131
-    },
-    {
-      "card_id": 16775,
-      "name": "Gible",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "112/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.05,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 161
     },
     {
       "card_id": 25186,
@@ -98065,6 +98101,18 @@
       "market_price_usd": 8.0,
       "market_price_as_of": "2026-11-30",
       "total_listings": 227
+    },
+    {
+      "card_id": 19334,
+      "name": "Oddish (6)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "6/214",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.0,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 224
     },
     {
       "card_id": 2296422,
@@ -98389,6 +98437,18 @@
       "market_price_usd": 7.99,
       "market_price_as_of": "2026-10-27",
       "total_listings": 10
+    },
+    {
+      "card_id": 22241,
+      "name": "Lapras",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "31/181",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.98,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 166
     },
     {
       "card_id": 36342,
@@ -98775,18 +98835,6 @@
       "total_listings": 190
     },
     {
-      "card_id": 16960,
-      "name": "Aerodactyl GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "224/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.91,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 14
-    },
-    {
       "card_id": 32900,
       "name": "Recycle Energy",
       "set_id": 5500205,
@@ -98977,6 +99025,18 @@
       "market_price_usd": 7.88,
       "market_price_as_of": "2026-12-08",
       "total_listings": 40
+    },
+    {
+      "card_id": 16767,
+      "name": "Pikachu (55)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "55/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.87,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 271
     },
     {
       "card_id": 17231,
@@ -99327,18 +99387,6 @@
       "total_listings": 100
     },
     {
-      "card_id": 22249,
-      "name": "Ninetales",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "16/181",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.81,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 90
-    },
-    {
       "card_id": 23939,
       "name": "Iono's Bellibolt ex - 188/159",
       "set_id": 5500077,
@@ -99373,18 +99421,6 @@
       "market_price_usd": 7.81,
       "market_price_as_of": "2026-11-17",
       "total_listings": 217
-    },
-    {
-      "card_id": 22364,
-      "name": "Cobalion GX (Full Art)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "168/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.8,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 41
     },
     {
       "card_id": 31496,
@@ -99529,18 +99565,6 @@
       "market_price_usd": 7.78,
       "market_price_as_of": "2026-11-28",
       "total_listings": 111
-    },
-    {
-      "card_id": 22245,
-      "name": "Alolan Marowak",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "64/181",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.78,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 71
     },
     {
       "card_id": 28961,
@@ -99723,18 +99747,6 @@
       "total_listings": 361
     },
     {
-      "card_id": 19391,
-      "name": "Stakataka",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "106/214",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.75,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 85
-    },
-    {
       "card_id": 19933,
       "name": "Hoopa (Collector Chest)",
       "set_id": 5500177,
@@ -99891,6 +99903,18 @@
       "total_listings": 101
     },
     {
+      "card_id": 22249,
+      "name": "Ninetales",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "16/181",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.71,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 118
+    },
+    {
       "card_id": 34540,
       "name": "Snubbull",
       "set_id": 5500135,
@@ -99973,6 +99997,18 @@
       "market_price_usd": 7.69,
       "market_price_as_of": "2026-11-24",
       "total_listings": 0
+    },
+    {
+      "card_id": 17001,
+      "name": "Tag Switch (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "254/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.69,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 67
     },
     {
       "card_id": 32840,
@@ -100467,18 +100503,6 @@
       "total_listings": 8
     },
     {
-      "card_id": 17001,
-      "name": "Tag Switch (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "254/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.56,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 66
-    },
-    {
       "card_id": 23854,
       "name": "Wailord - 162/159",
       "set_id": 5500077,
@@ -100573,6 +100597,18 @@
       "market_price_usd": 7.55,
       "market_price_as_of": "2026-11-30",
       "total_listings": 310
+    },
+    {
+      "card_id": 19518,
+      "name": "Venomoth GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "193/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.54,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 27
     },
     {
       "card_id": 2133455,
@@ -100779,6 +100815,18 @@
       "total_listings": 207
     },
     {
+      "card_id": 22187,
+      "name": "Pancham",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "81/181",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.51,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 264
+    },
+    {
       "card_id": 38327,
       "name": "Salamence",
       "set_id": 5500080,
@@ -100885,6 +100933,18 @@
       "market_price_usd": 7.49,
       "market_price_as_of": "2026-10-26",
       "total_listings": 14
+    },
+    {
+      "card_id": 16775,
+      "name": "Gible",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "112/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.49,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 222
     },
     {
       "card_id": 25151,
@@ -101115,18 +101175,6 @@
       "total_listings": 14
     },
     {
-      "card_id": 19337,
-      "name": "Happiny",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "161/214",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.45,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 161
-    },
-    {
       "card_id": 31839,
       "name": "Wingull (81)",
       "set_id": 5500096,
@@ -101211,6 +101259,18 @@
       "total_listings": 0
     },
     {
+      "card_id": 19336,
+      "name": "Pikachu",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "54/214",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.43,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 222
+    },
+    {
       "card_id": 35217,
       "name": "Clefable",
       "set_id": 5500053,
@@ -101269,6 +101329,18 @@
       "market_price_usd": 7.42,
       "market_price_as_of": "2026-12-06",
       "total_listings": 57
+    },
+    {
+      "card_id": 22210,
+      "name": "Magikarp",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "29/181",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.42,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 369
     },
     {
       "card_id": 25658,
@@ -101437,6 +101509,18 @@
       "market_price_usd": 7.4,
       "market_price_as_of": "2026-11-28",
       "total_listings": 93
+    },
+    {
+      "card_id": 19543,
+      "name": "Persian GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "207/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.4,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 29
     },
     {
       "card_id": 23250,
@@ -101835,6 +101919,18 @@
       "total_listings": 368
     },
     {
+      "card_id": 17015,
+      "name": "Weakness Guard Energy (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "258/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.33,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 60
+    },
+    {
       "card_id": 19608,
       "name": "Pachirisu",
       "set_id": 5500141,
@@ -101953,18 +102049,6 @@
       "market_price_usd": 7.31,
       "market_price_as_of": "2026-12-07",
       "total_listings": 188
-    },
-    {
-      "card_id": 19543,
-      "name": "Persian GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "207/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.31,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 42
     },
     {
       "card_id": 30741,
@@ -102303,6 +102387,18 @@
       "total_listings": 71
     },
     {
+      "card_id": 19561,
+      "name": "Fire Crystal (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "231/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.24,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 79
+    },
+    {
       "card_id": 27036,
       "name": "Gold Potion",
       "set_id": 5500140,
@@ -102349,18 +102445,6 @@
       "market_price_usd": 7.23,
       "market_price_as_of": "2026-11-30",
       "total_listings": 88
-    },
-    {
-      "card_id": 19518,
-      "name": "Venomoth GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "193/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.23,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 16
     },
     {
       "card_id": 22067,
@@ -102471,18 +102555,6 @@
       "total_listings": 123
     },
     {
-      "card_id": 16813,
-      "name": "Alolan Raichu",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "57/236",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.21,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 89
-    },
-    {
       "card_id": 17389,
       "name": "Lapras VMAX",
       "set_id": 5500025,
@@ -102555,6 +102627,18 @@
       "total_listings": 46
     },
     {
+      "card_id": 19337,
+      "name": "Happiny",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "161/214",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.2,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 219
+    },
+    {
       "card_id": 2153341,
       "name": "Mega Greninja ex - 100/086",
       "set_id": 5500213,
@@ -102577,18 +102661,6 @@
       "market_price_usd": 7.2,
       "market_price_as_of": "2026-11-23",
       "total_listings": 531
-    },
-    {
-      "card_id": 22187,
-      "name": "Pancham",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "81/181",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.2,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 173
     },
     {
       "card_id": 22758,
@@ -102997,18 +103069,6 @@
       "market_price_usd": 7.13,
       "market_price_as_of": "2026-11-02",
       "total_listings": 32
-    },
-    {
-      "card_id": 22376,
-      "name": "Judge Whistle (Secret)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "194/181",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.12,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 48
     },
     {
       "card_id": 36849,
@@ -103455,18 +103515,6 @@
       "total_listings": 145
     },
     {
-      "card_id": 19361,
-      "name": "Blacephalon",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "32/214",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.04,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 131
-    },
-    {
       "card_id": 32524,
       "name": "Meloetta (78)",
       "set_id": 5500207,
@@ -103549,6 +103597,18 @@
       "market_price_usd": 7.02,
       "market_price_as_of": "2026-11-30",
       "total_listings": 212
+    },
+    {
+      "card_id": 16776,
+      "name": "Wynaut",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "77/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.02,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 186
     },
     {
       "card_id": 32505,
@@ -103981,6 +104041,18 @@
       "market_price_usd": 6.98,
       "market_price_as_of": "2026-11-28",
       "total_listings": 82
+    },
+    {
+      "card_id": 16818,
+      "name": "Honchkrow",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "130/236",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.98,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 83
     },
     {
       "card_id": 1777,
@@ -104547,18 +104619,6 @@
       "total_listings": 108
     },
     {
-      "card_id": 16771,
-      "name": "U-Turn Board",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "211/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.89,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 146
-    },
-    {
       "card_id": 23464,
       "name": "Steelix - 150/132",
       "set_id": 5500179,
@@ -104617,18 +104677,6 @@
       "market_price_usd": 6.88,
       "market_price_as_of": "2026-12-05",
       "total_listings": 72
-    },
-    {
-      "card_id": 22280,
-      "name": "Tyranitar",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "85/181",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.88,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 75
     },
     {
       "card_id": 23315,
@@ -104799,6 +104847,18 @@
       "total_listings": 117
     },
     {
+      "card_id": 19522,
+      "name": "Triple Acceleration Energy (Secret)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "234/214",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.86,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 38
+    },
+    {
       "card_id": 21333,
       "name": "Roxanne (Secret)",
       "set_id": 5500099,
@@ -104857,6 +104917,18 @@
       "market_price_usd": 6.84,
       "market_price_as_of": "2026-10-23",
       "total_listings": 29
+    },
+    {
+      "card_id": 22376,
+      "name": "Judge Whistle (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "194/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.84,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 52
     },
     {
       "card_id": 31037,
@@ -105145,6 +105217,18 @@
       "market_price_usd": 6.8,
       "market_price_as_of": "2026-10-31",
       "total_listings": 35
+    },
+    {
+      "card_id": 22245,
+      "name": "Alolan Marowak",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "64/181",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.8,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 76
     },
     {
       "card_id": 30463,
@@ -105663,18 +105747,6 @@
       "total_listings": 28
     },
     {
-      "card_id": 19514,
-      "name": "Celesteela GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "208/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.73,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 22
-    },
-    {
       "card_id": 22828,
       "name": "Max Potion (Secret)",
       "set_id": 5500036,
@@ -105733,6 +105805,18 @@
       "market_price_usd": 6.72,
       "market_price_as_of": "2026-11-28",
       "total_listings": 180
+    },
+    {
+      "card_id": 16777,
+      "name": "Cottonee",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "143/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.72,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 163
     },
     {
       "card_id": 18983,
@@ -105987,6 +106071,18 @@
       "total_listings": 97
     },
     {
+      "card_id": 16806,
+      "name": "Drifblim",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "81/236",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.68,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 74
+    },
+    {
       "card_id": 20014,
       "name": "Zygarde EX (Shiny)",
       "set_id": 5500177,
@@ -105997,18 +106093,6 @@
       "market_price_usd": 6.68,
       "market_price_as_of": "2026-10-31",
       "total_listings": 89
-    },
-    {
-      "card_id": 22188,
-      "name": "Charmander (12)",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "12/181",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.68,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 202
     },
     {
       "card_id": 24345,
@@ -106477,6 +106561,18 @@
       "market_price_usd": 6.61,
       "market_price_as_of": "2026-11-26",
       "total_listings": 628
+    },
+    {
+      "card_id": 19361,
+      "name": "Blacephalon",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "32/214",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.61,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 148
     },
     {
       "card_id": 25173,
@@ -107041,6 +107137,18 @@
       "market_price_usd": 6.53,
       "market_price_as_of": "2026-11-30",
       "total_listings": 229
+    },
+    {
+      "card_id": 16771,
+      "name": "U-Turn Board",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "211/236",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.53,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 205
     },
     {
       "card_id": 23414,
@@ -107703,18 +107811,6 @@
       "total_listings": 187
     },
     {
-      "card_id": 19405,
-      "name": "Arcanine",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "22/214",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.43,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 83
-    },
-    {
       "card_id": 24790,
       "name": "Shaymin (15)",
       "set_id": 5500013,
@@ -107955,6 +108051,30 @@
       "total_listings": 205
     },
     {
+      "card_id": 19391,
+      "name": "Stakataka",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "106/214",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.39,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 116
+    },
+    {
+      "card_id": 19431,
+      "name": "Venomoth GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "12/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.39,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 58
+    },
+    {
       "card_id": 32677,
       "name": "Holon Farmer",
       "set_id": 5500234,
@@ -107977,54 +108097,6 @@
       "market_price_usd": 6.39,
       "market_price_as_of": "2026-11-18",
       "total_listings": 1079
-    },
-    {
-      "card_id": 16776,
-      "name": "Wynaut",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "77/236",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 126
-    },
-    {
-      "card_id": 19431,
-      "name": "Venomoth GX",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "12/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 57
-    },
-    {
-      "card_id": 19522,
-      "name": "Triple Acceleration Energy (Secret)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "234/214",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 36
-    },
-    {
-      "card_id": 19554,
-      "name": "Molayne (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "212/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 71
     },
     {
       "card_id": 28446,
@@ -108783,6 +108855,18 @@
       "total_listings": 19
     },
     {
+      "card_id": 19554,
+      "name": "Molayne (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "212/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.27,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 65
+    },
+    {
       "card_id": 827,
       "name": "Kingdra - 2011 (Gustavo Wada)",
       "set_id": 5500029,
@@ -109371,18 +109455,6 @@
       "total_listings": 45
     },
     {
-      "card_id": 16818,
-      "name": "Honchkrow",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "130/236",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.18,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 60
-    },
-    {
       "card_id": 32739,
       "name": "Chansey (80)",
       "set_id": 5500204,
@@ -109419,16 +109491,16 @@
       "total_listings": 163
     },
     {
-      "card_id": 16767,
-      "name": "Pikachu (55)",
+      "card_id": 17021,
+      "name": "Karate Belt (Secret)",
       "set_id": 5500211,
       "set_name": "SM - Unified Minds",
-      "number": "55/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
+      "number": "252/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
       "market_price_usd": 6.17,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 223
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 49
     },
     {
       "card_id": 27310,
@@ -109501,6 +109573,18 @@
       "market_price_usd": 6.17,
       "market_price_as_of": "2026-10-27",
       "total_listings": 18
+    },
+    {
+      "card_id": 19354,
+      "name": "Haunter",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "69/214",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.16,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 313
     },
     {
       "card_id": 28757,
@@ -109719,18 +109803,6 @@
       "total_listings": 30
     },
     {
-      "card_id": 16828,
-      "name": "Celebi",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "4/236",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.14,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 27
-    },
-    {
       "card_id": 2163441,
       "name": "Mega Darkrai ex - 101/084",
       "set_id": 5500216,
@@ -109945,18 +110017,6 @@
       "market_price_usd": 6.11,
       "market_price_as_of": "2026-10-28",
       "total_listings": 23
-    },
-    {
-      "card_id": 19372,
-      "name": "Sharpedo",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "111/214",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.11,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 82
     },
     {
       "card_id": 25822,
@@ -110955,18 +111015,6 @@
       "total_listings": 207
     },
     {
-      "card_id": 19354,
-      "name": "Haunter",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "69/214",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.0,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 279
-    },
-    {
       "card_id": 2109,
       "name": "Psychic Energy - 2006 (Miska Saari)",
       "set_id": 5500029,
@@ -110977,6 +111025,18 @@
       "market_price_usd": 6.0,
       "market_price_as_of": "2026-10-23",
       "total_listings": 3
+    },
+    {
+      "card_id": 22280,
+      "name": "Tyranitar",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "85/181",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.0,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 74
     },
     {
       "card_id": 27567,
@@ -111471,6 +111531,18 @@
       "total_listings": 427
     },
     {
+      "card_id": 22247,
+      "name": "Mr. Mime GX",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "67/181",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.95,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 70
+    },
+    {
       "card_id": 25651,
       "name": "Blaziken",
       "set_id": 5500118,
@@ -111529,6 +111601,18 @@
       "market_price_usd": 5.94,
       "market_price_as_of": "2026-12-08",
       "total_listings": 235
+    },
+    {
+      "card_id": 19372,
+      "name": "Sharpedo",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "111/214",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.94,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 108
     },
     {
       "card_id": 20410,
@@ -112239,6 +112323,18 @@
       "total_listings": 94
     },
     {
+      "card_id": 22301,
+      "name": "Absol",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "88/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.85,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 91
+    },
+    {
       "card_id": 22925,
       "name": "Arceus VSTAR",
       "set_id": 5500201,
@@ -112395,6 +112491,18 @@
       "total_listings": 69
     },
     {
+      "card_id": 16827,
+      "name": "Kangaskhan",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "163/236",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.82,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 111
+    },
+    {
       "card_id": 26304,
       "name": "Machamp",
       "set_id": 5500147,
@@ -112441,6 +112549,18 @@
       "market_price_usd": 5.81,
       "market_price_as_of": "2026-11-30",
       "total_listings": 78
+    },
+    {
+      "card_id": 19524,
+      "name": "Honchkrow GX (Full Art)",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "202/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.81,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 24
     },
     {
       "card_id": 22766,
@@ -113115,18 +113235,6 @@
       "total_listings": 14
     },
     {
-      "card_id": 16777,
-      "name": "Cottonee",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "143/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.74,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 124
-    },
-    {
       "card_id": 23291,
       "name": "Bruno (Secret)",
       "set_id": 5500041,
@@ -113257,18 +113365,6 @@
       "market_price_usd": 5.73,
       "market_price_as_of": "2026-10-23",
       "total_listings": 17
-    },
-    {
-      "card_id": 16806,
-      "name": "Drifblim",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "81/236",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.73,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 48
     },
     {
       "card_id": 38041,
@@ -113557,6 +113653,18 @@
       "market_price_usd": 5.7,
       "market_price_as_of": "2026-12-03",
       "total_listings": 111
+    },
+    {
+      "card_id": 19353,
+      "name": "Togetic",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "137/214",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.7,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 142
     },
     {
       "card_id": 23618,
@@ -113919,18 +114027,6 @@
       "total_listings": 290
     },
     {
-      "card_id": 19353,
-      "name": "Togetic",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "137/214",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.66,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 98
-    },
-    {
       "card_id": 19624,
       "name": "Mareep (75)",
       "set_id": 5500141,
@@ -113953,6 +114049,18 @@
       "market_price_usd": 5.66,
       "market_price_as_of": "2026-10-31",
       "total_listings": 166
+    },
+    {
+      "card_id": 22379,
+      "name": "Dangerous Drill (Secret)",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "192/181",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.66,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 48
     },
     {
       "card_id": 27079,
@@ -115023,18 +115131,6 @@
       "total_listings": 235
     },
     {
-      "card_id": 22301,
-      "name": "Absol",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "88/181",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.55,
-      "market_price_as_of": "2026-10-21",
-      "total_listings": 79
-    },
-    {
       "card_id": 35724,
       "name": "Octillery",
       "set_id": 5500167,
@@ -115455,6 +115551,18 @@
       "total_listings": 188
     },
     {
+      "card_id": 16973,
+      "name": "Heatran GX (Full Art)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "216/236",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.5,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 33
+    },
+    {
       "card_id": 1751,
       "name": "Pokemon Retriever - 2006 (Miska Saari)",
       "set_id": 5500029,
@@ -115561,6 +115669,18 @@
       "market_price_usd": 5.49,
       "market_price_as_of": "2026-10-24",
       "total_listings": 20
+    },
+    {
+      "card_id": 19368,
+      "name": "Purugly",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "160/214",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.49,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 69
     },
     {
       "card_id": 19755,
@@ -116113,18 +116233,6 @@
       "market_price_usd": 5.44,
       "market_price_as_of": "2026-10-28",
       "total_listings": 24
-    },
-    {
-      "card_id": 16997,
-      "name": "Giant Bomb (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "251/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.44,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 49
     },
     {
       "card_id": 17777,
@@ -116703,18 +116811,6 @@
       "total_listings": 177
     },
     {
-      "card_id": 17021,
-      "name": "Karate Belt (Secret)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "252/236",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.38,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 56
-    },
-    {
       "card_id": 17271,
       "name": "Drifloon",
       "set_id": 5500030,
@@ -117147,6 +117243,18 @@
       "total_listings": 133
     },
     {
+      "card_id": 22304,
+      "name": "Zapdos",
+      "set_id": 5500079,
+      "set_name": "SM - Team Up",
+      "number": "40/181",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.34,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 135
+    },
+    {
       "card_id": 29843,
       "name": "Lt. Surge's Raticate",
       "set_id": 5500157,
@@ -117399,6 +117507,18 @@
       "total_listings": 24
     },
     {
+      "card_id": 16782,
+      "name": "Fomantis",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "15/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.31,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 201
+    },
+    {
       "card_id": 17783,
       "name": "Dracozolt V (Full Art)",
       "set_id": 5500048,
@@ -117469,18 +117589,6 @@
       "market_price_usd": 5.31,
       "market_price_as_of": "2026-10-23",
       "total_listings": 90
-    },
-    {
-      "card_id": 16973,
-      "name": "Heatran GX (Full Art)",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "216/236",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.3,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 44
     },
     {
       "card_id": 19799,
@@ -118167,6 +118275,18 @@
       "total_listings": 108
     },
     {
+      "card_id": 16769,
+      "name": "Hoothoot",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "165/236",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.24,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 266
+    },
+    {
       "card_id": 17371,
       "name": "Snorlax",
       "set_id": 5500025,
@@ -118213,18 +118333,6 @@
       "market_price_usd": 5.23,
       "market_price_as_of": "2026-10-26",
       "total_listings": 24
-    },
-    {
-      "card_id": 16769,
-      "name": "Hoothoot",
-      "set_id": 5500211,
-      "set_name": "SM - Unified Minds",
-      "number": "165/236",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.23,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 161
     },
     {
       "card_id": 18028,
@@ -118393,18 +118501,6 @@
       "market_price_usd": 5.21,
       "market_price_as_of": "2026-12-05",
       "total_listings": 107
-    },
-    {
-      "card_id": 22247,
-      "name": "Mr. Mime GX",
-      "set_id": 5500079,
-      "set_name": "SM - Team Up",
-      "number": "67/181",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.21,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 79
     },
     {
       "card_id": 2302020,
@@ -119055,6 +119151,18 @@
       "total_listings": 155
     },
     {
+      "card_id": 16997,
+      "name": "Giant Bomb (Secret)",
+      "set_id": 5500211,
+      "set_name": "SM - Unified Minds",
+      "number": "251/236",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.14,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 38
+    },
+    {
       "card_id": 17235,
       "name": "Gloom",
       "set_id": 5500030,
@@ -119221,6 +119329,18 @@
       "market_price_usd": 5.13,
       "market_price_as_of": "2026-10-23",
       "total_listings": 7
+    },
+    {
+      "card_id": 19457,
+      "name": "Slowbro",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "43/214",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.13,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 62
     },
     {
       "card_id": 28698,
@@ -119679,18 +119799,6 @@
       "total_listings": 146
     },
     {
-      "card_id": 19368,
-      "name": "Purugly",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "160/214",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.09,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 43
-    },
-    {
       "card_id": 206,
       "name": "Moonlight Stadium - 2010 (Michael Pramawat)",
       "set_id": 5500029,
@@ -119833,6 +119941,18 @@
       "market_price_usd": 5.08,
       "market_price_as_of": "2026-12-07",
       "total_listings": 137
+    },
+    {
+      "card_id": 19423,
+      "name": "Celesteela GX",
+      "set_id": 5500191,
+      "set_name": "SM - Unbroken Bonds",
+      "number": "163/214",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.08,
+      "market_price_as_of": "2026-12-09",
+      "total_listings": 76
     },
     {
       "card_id": 2133411,
@@ -120289,18 +120409,6 @@
       "market_price_usd": 5.03,
       "market_price_as_of": "2026-12-08",
       "total_listings": 18
-    },
-    {
-      "card_id": 19524,
-      "name": "Honchkrow GX (Full Art)",
-      "set_id": 5500191,
-      "set_name": "SM - Unbroken Bonds",
-      "number": "202/214",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.03,
-      "market_price_as_of": "2026-10-22",
-      "total_listings": 20
     },
     {
       "card_id": 19837,
