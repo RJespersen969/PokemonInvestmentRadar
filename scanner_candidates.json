@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-12T00:42:59.441206+00:00",
+  "generated_at": "2026-12-12T23:17:08.854535+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 89,
+  "next_set_index": 94,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 16,
-  "total_candidates": 10142,
-  "cards_with_price_history": 28572,
+  "api_calls": 11,
+  "total_candidates": 10148,
+  "cards_with_price_history": 28585,
   "candidates": [
     {
       "card_id": 20118,
@@ -1227,18 +1227,6 @@
       "total_listings": 4
     },
     {
-      "card_id": 37476,
-      "name": "Rayquaza GX - 177a/168",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "177a/168",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 185.8,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 59
-    },
-    {
       "card_id": 26596,
       "name": "Mew (55)",
       "set_id": 5500166,
@@ -1285,6 +1273,30 @@
       "market_price_usd": 184.89,
       "market_price_as_of": "2026-11-18",
       "total_listings": 229
+    },
+    {
+      "card_id": 22834,
+      "name": "Sylveon GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "158/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 184.69,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 39
+    },
+    {
+      "card_id": 37476,
+      "name": "Rayquaza GX - 177a/168",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "177a/168",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 184.51,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 72
     },
     {
       "card_id": 26571,
@@ -1417,18 +1429,6 @@
       "market_price_usd": 182.31,
       "market_price_as_of": "2026-11-23",
       "total_listings": 2
-    },
-    {
-      "card_id": 22834,
-      "name": "Sylveon GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "158/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 182.19,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 36
     },
     {
       "card_id": 27559,
@@ -3435,18 +3435,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 35589,
-      "name": "Shining Rayquaza",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "56/73",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 156.58,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 64
-    },
-    {
       "card_id": 17013,
       "name": "Raichu & Alolan Raichu GX (Secret)",
       "set_id": 5500211,
@@ -3781,6 +3769,18 @@
       "market_price_usd": 151.51,
       "market_price_as_of": "2026-10-27",
       "total_listings": 72
+    },
+    {
+      "card_id": 35589,
+      "name": "Shining Rayquaza",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "56/73",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 151.41,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 74
     },
     {
       "card_id": 36865,
@@ -4990,9 +4990,9 @@
       "number": "105a/124",
       "rarity": "Promo",
       "printing": "Holofoil",
-      "market_price_usd": 143.58,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 36
+      "market_price_usd": 143.5,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 49
     },
     {
       "card_id": 25836,
@@ -6807,6 +6807,18 @@
       "total_listings": 186
     },
     {
+      "card_id": 37471,
+      "name": "Hex Maniac - 75a/98",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "075a/098",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 126.81,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 47
+    },
+    {
       "card_id": 38564,
       "name": "Pichu Bros.",
       "set_id": 5500128,
@@ -6925,18 +6937,6 @@
       "market_price_usd": 125.51,
       "market_price_as_of": "2026-10-31",
       "total_listings": 50
-    },
-    {
-      "card_id": 37471,
-      "name": "Hex Maniac - 75a/98",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "075a/098",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 125.38,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 33
     },
     {
       "card_id": 33646,
@@ -10599,18 +10599,6 @@
       "total_listings": 27
     },
     {
-      "card_id": 24663,
-      "name": "Fairy Energy (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "169/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 100.34,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 24
-    },
-    {
       "card_id": 32294,
       "name": "Light Dragonair",
       "set_id": 5500156,
@@ -10633,6 +10621,18 @@
       "market_price_usd": 100.25,
       "market_price_as_of": "2026-11-16",
       "total_listings": 21
+    },
+    {
+      "card_id": 24663,
+      "name": "Fairy Energy (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "169/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 100.2,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 11
     },
     {
       "card_id": 36375,
@@ -11379,6 +11379,18 @@
       "total_listings": 36
     },
     {
+      "card_id": 35615,
+      "name": "Mewtwo GX (Secret)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "76/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 99.13,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 37
+    },
+    {
       "card_id": 35410,
       "name": "Minun",
       "set_id": 5500224,
@@ -11931,18 +11943,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 37475,
-      "name": "Karen - XY177a",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "XY177a",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 96.38,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 58
-    },
-    {
       "card_id": 38061,
       "name": "Sylveon EX",
       "set_id": 5500133,
@@ -12073,18 +12073,6 @@
       "market_price_usd": 95.62,
       "market_price_as_of": "2026-10-27",
       "total_listings": 5
-    },
-    {
-      "card_id": 35615,
-      "name": "Mewtwo GX (Secret)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "76/73",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 95.56,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 22
     },
     {
       "card_id": 26063,
@@ -12613,6 +12601,18 @@
       "market_price_usd": 92.95,
       "market_price_as_of": "2026-11-15",
       "total_listings": 26
+    },
+    {
+      "card_id": 22822,
+      "name": "Alolan Ninetales GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "150/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 92.86,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 29
     },
     {
       "card_id": 14838,
@@ -13551,6 +13551,18 @@
       "total_listings": 106
     },
     {
+      "card_id": 37475,
+      "name": "Karen - XY177a",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "XY177a",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 88.9,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 48
+    },
+    {
       "card_id": 19924,
       "name": "Magikarp",
       "set_id": 5500177,
@@ -14017,6 +14029,18 @@
       "market_price_usd": 86.2,
       "market_price_as_of": "2026-11-12",
       "total_listings": 84
+    },
+    {
+      "card_id": 26914,
+      "name": "Gyarados GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "112/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 86.19,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 22
     },
     {
       "card_id": 30345,
@@ -14535,18 +14559,6 @@
       "total_listings": 25
     },
     {
-      "card_id": 22822,
-      "name": "Alolan Ninetales GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "150/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 83.99,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 36
-    },
-    {
       "card_id": 5020,
       "name": "Piplup - 32/156 (Build-A-Bear Workshop Exclusive)",
       "set_id": 5500123,
@@ -14809,18 +14821,6 @@
       "market_price_usd": 82.44,
       "market_price_as_of": "2026-10-28",
       "total_listings": 40
-    },
-    {
-      "card_id": 26914,
-      "name": "Gyarados GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "112/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.41,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 25
     },
     {
       "card_id": 14195,
@@ -18147,18 +18147,6 @@
       "total_listings": 57
     },
     {
-      "card_id": 22767,
-      "name": "Sylveon GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "140/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 71.4,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 31
-    },
-    {
       "card_id": 24445,
       "name": "Articuno GX (Secret)",
       "set_id": 5500088,
@@ -18325,6 +18313,18 @@
       "market_price_usd": 71.1,
       "market_price_as_of": "2026-12-09",
       "total_listings": 126
+    },
+    {
+      "card_id": 22767,
+      "name": "Sylveon GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "140/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 71.08,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 41
     },
     {
       "card_id": 34519,
@@ -19237,18 +19237,6 @@
       "market_price_usd": 68.15,
       "market_price_as_of": "2026-11-16",
       "total_listings": 70
-    },
-    {
-      "card_id": 37490,
-      "name": "Oshawott - 27/114 (Cosmos Holo)",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "027/114",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 68.15,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 12
     },
     {
       "card_id": 34387,
@@ -20907,18 +20895,6 @@
       "total_listings": 110
     },
     {
-      "card_id": 24581,
-      "name": "Wicke (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "147/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 63.81,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 65
-    },
-    {
       "card_id": 34243,
       "name": "Raichu",
       "set_id": 5500005,
@@ -21445,6 +21421,18 @@
       "market_price_usd": 62.47,
       "market_price_as_of": "2026-10-26",
       "total_listings": 44
+    },
+    {
+      "card_id": 213952,
+      "name": "Darkrai GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "158/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 62.45,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 29
     },
     {
       "card_id": 100008302,
@@ -22719,6 +22707,18 @@
       "total_listings": 126
     },
     {
+      "card_id": 24581,
+      "name": "Wicke (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "147/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 59.49,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 81
+    },
+    {
       "card_id": 15523,
       "name": "______'s Oshawott",
       "set_id": 5500069,
@@ -22729,6 +22729,18 @@
       "market_price_usd": 59.45,
       "market_price_as_of": "2026-10-28",
       "total_listings": 5
+    },
+    {
+      "card_id": 24667,
+      "name": "Darkness Energy (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "168/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 59.45,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 23
     },
     {
       "card_id": 36572,
@@ -22885,6 +22897,18 @@
       "market_price_usd": 59.0,
       "market_price_as_of": "2026-11-16",
       "total_listings": 40
+    },
+    {
+      "card_id": 37490,
+      "name": "Oshawott - 27/114 (Cosmos Holo)",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "027/114",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 59.0,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 20
     },
     {
       "card_id": 26484,
@@ -23403,6 +23427,18 @@
       "total_listings": 6
     },
     {
+      "card_id": 37462,
+      "name": "M Lucario EX - 55a/111",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "055a/111",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 57.93,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 195
+    },
+    {
       "card_id": 34262,
       "name": "Zapdos",
       "set_id": 5500005,
@@ -23787,18 +23823,6 @@
       "total_listings": 53
     },
     {
-      "card_id": 213952,
-      "name": "Darkrai GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "158/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 57.15,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 24
-    },
-    {
       "card_id": 21361,
       "name": "Origin Forme Dialga V (Alternate Full Art)",
       "set_id": 5500099,
@@ -24049,18 +24073,6 @@
       "market_price_usd": 56.19,
       "market_price_as_of": "2026-11-10",
       "total_listings": 30
-    },
-    {
-      "card_id": 24667,
-      "name": "Darkness Energy (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "168/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 56.17,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 16
     },
     {
       "card_id": 33512,
@@ -24555,6 +24567,18 @@
       "total_listings": 21
     },
     {
+      "card_id": 37484,
+      "name": "Delinquent - 98b/122 (Full Art)",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "098b/122",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 55.02,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 36
+    },
+    {
       "card_id": 15412,
       "name": "Zoroark and Legendary Pokemon (World of Illusions Promo)",
       "set_id": 5500069,
@@ -24975,6 +24999,18 @@
       "total_listings": 38
     },
     {
+      "card_id": 24665,
+      "name": "Gardevoir GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "159/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 54.48,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 26
+    },
+    {
       "card_id": 28274,
       "name": "Ampharos - BW67",
       "set_id": 5500091,
@@ -25141,18 +25177,6 @@
       "market_price_usd": 54.0,
       "market_price_as_of": "2026-11-12",
       "total_listings": 62
-    },
-    {
-      "card_id": 24665,
-      "name": "Gardevoir GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "159/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 53.97,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 38
     },
     {
       "card_id": 31202,
@@ -25333,18 +25357,6 @@
       "market_price_usd": 53.49,
       "market_price_as_of": "2026-11-12",
       "total_listings": 15
-    },
-    {
-      "card_id": 37462,
-      "name": "M Lucario EX - 55a/111",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "055a/111",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 53.49,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 209
     },
     {
       "card_id": 36006,
@@ -25767,18 +25779,6 @@
       "total_listings": 154
     },
     {
-      "card_id": 37484,
-      "name": "Delinquent - 98b/122 (Full Art)",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "098b/122",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 52.58,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 32
-    },
-    {
       "card_id": 18456,
       "name": "Miraidon - 013 (Pokemon Center Exclusive)",
       "set_id": 5500070,
@@ -25873,6 +25873,18 @@
       "market_price_usd": 52.48,
       "market_price_as_of": "2026-11-18",
       "total_listings": 111
+    },
+    {
+      "card_id": 24607,
+      "name": "Acerola (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "142/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 52.46,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 79
     },
     {
       "card_id": 33973,
@@ -26173,18 +26185,6 @@
       "market_price_usd": 51.78,
       "market_price_as_of": "2026-10-26",
       "total_listings": 5
-    },
-    {
-      "card_id": 24607,
-      "name": "Acerola (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "142/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.76,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 69
     },
     {
       "card_id": 38812,
@@ -28335,6 +28335,18 @@
       "total_listings": 22
     },
     {
+      "card_id": 37503,
+      "name": "M Sharpedo EX - XY200a",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "XY200a",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 48.54,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 68
+    },
+    {
       "card_id": 33169,
       "name": "Pichu (Delta Species)",
       "set_id": 5500220,
@@ -28549,18 +28561,6 @@
       "market_price_usd": 48.06,
       "market_price_as_of": "2026-10-26",
       "total_listings": 29
-    },
-    {
-      "card_id": 37503,
-      "name": "M Sharpedo EX - XY200a",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "XY200a",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 48.06,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 64
     },
     {
       "card_id": 26058,
@@ -28861,18 +28861,6 @@
       "market_price_usd": 47.55,
       "market_price_as_of": "2026-12-02",
       "total_listings": 19
-    },
-    {
-      "card_id": 37483,
-      "name": "Shauna - 111a/124",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "111a/124",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 47.54,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 63
     },
     {
       "card_id": 100246182,
@@ -29211,6 +29199,18 @@
       "total_listings": 109
     },
     {
+      "card_id": 37483,
+      "name": "Shauna - 111a/124",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "111a/124",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 47.05,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 79
+    },
+    {
       "card_id": 31019,
       "name": "Gyarados",
       "set_id": 5500046,
@@ -29389,18 +29389,6 @@
       "market_price_usd": 46.81,
       "market_price_as_of": "2026-12-10",
       "total_listings": 25
-    },
-    {
-      "card_id": 22819,
-      "name": "Primarina GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "149/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 46.8,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 28
     },
     {
       "card_id": 25850,
@@ -29883,18 +29871,6 @@
       "total_listings": 13
     },
     {
-      "card_id": 26897,
-      "name": "Lusamine (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "110/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.97,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 99
-    },
-    {
       "card_id": 36218,
       "name": "Charizard",
       "set_id": 5500049,
@@ -30159,6 +30135,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 22819,
+      "name": "Primarina GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "149/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 45.47,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 32
+    },
+    {
       "card_id": 34623,
       "name": "Starmie",
       "set_id": 5500231,
@@ -30181,6 +30169,18 @@
       "market_price_usd": 45.47,
       "market_price_as_of": "2026-11-04",
       "total_listings": 23
+    },
+    {
+      "card_id": 35603,
+      "name": "Raichu GX (Secret)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "75/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 45.47,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 32
     },
     {
       "card_id": 28378,
@@ -30819,6 +30819,18 @@
       "total_listings": 286
     },
     {
+      "card_id": 22824,
+      "name": "Metagross GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "157/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 44.68,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 30
+    },
+    {
       "card_id": 1509,
       "name": "Shaymin - 2012 (Igor Costa)",
       "set_id": 5500029,
@@ -31105,18 +31117,6 @@
       "market_price_usd": 44.24,
       "market_price_as_of": "2026-11-10",
       "total_listings": 130
-    },
-    {
-      "card_id": 35603,
-      "name": "Raichu GX (Secret)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "75/73",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 44.21,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 35
     },
     {
       "card_id": 28877,
@@ -32235,6 +32235,18 @@
       "total_listings": 25
     },
     {
+      "card_id": 26897,
+      "name": "Lusamine (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "110/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 42.55,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 100
+    },
+    {
       "card_id": 18495,
       "name": "Revavroom - 008 (Prerelease) [Staff]",
       "set_id": 5500070,
@@ -33195,18 +33207,6 @@
       "total_listings": 17
     },
     {
-      "card_id": 22824,
-      "name": "Metagross GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "157/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 41.17,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 26
-    },
-    {
       "card_id": 33176,
       "name": "Mankey (Delta Species)",
       "set_id": 5500220,
@@ -33711,6 +33711,18 @@
       "total_listings": 46
     },
     {
+      "card_id": 24668,
+      "name": "Machamp GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "154/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.58,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 42
+    },
+    {
       "card_id": 32512,
       "name": "Emboar",
       "set_id": 5500207,
@@ -34009,6 +34021,18 @@
       "market_price_usd": 40.24,
       "market_price_as_of": "2026-12-10",
       "total_listings": 35
+    },
+    {
+      "card_id": 35581,
+      "name": "Shining Jirachi",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "42/73",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.24,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 62
     },
     {
       "card_id": 27328,
@@ -35715,18 +35739,6 @@
       "total_listings": 57
     },
     {
-      "card_id": 24668,
-      "name": "Machamp GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "154/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.73,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 44
-    },
-    {
       "card_id": 35057,
       "name": "Wailmer",
       "set_id": 5500235,
@@ -36135,18 +36147,6 @@
       "total_listings": 165
     },
     {
-      "card_id": 35581,
-      "name": "Shining Jirachi",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "42/73",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.22,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 37
-    },
-    {
       "card_id": 29814,
       "name": "Misty's Psyduck",
       "set_id": 5500157,
@@ -36541,6 +36541,18 @@
       "market_price_usd": 37.75,
       "market_price_as_of": "2026-11-22",
       "total_listings": 8
+    },
+    {
+      "card_id": 22841,
+      "name": "Tapu Lele GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "155/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 37.74,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 29
     },
     {
       "card_id": 14426,
@@ -37275,6 +37287,18 @@
       "total_listings": 18
     },
     {
+      "card_id": 22845,
+      "name": "Decidueye GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "146/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 36.98,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 25
+    },
+    {
       "card_id": 28383,
       "name": "Unown (!)",
       "set_id": 5500113,
@@ -37731,18 +37755,6 @@
       "total_listings": 385
     },
     {
-      "card_id": 22845,
-      "name": "Decidueye GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "146/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 36.61,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 18
-    },
-    {
       "card_id": 26493,
       "name": "Gloom",
       "set_id": 5500166,
@@ -37789,6 +37801,18 @@
       "market_price_usd": 36.54,
       "market_price_as_of": "2026-11-12",
       "total_listings": 124
+    },
+    {
+      "card_id": 26810,
+      "name": "Gengar",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "38/111",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 36.5,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 136
     },
     {
       "card_id": 28118,
@@ -37885,18 +37909,6 @@
       "market_price_usd": 36.43,
       "market_price_as_of": "2026-11-11",
       "total_listings": 78
-    },
-    {
-      "card_id": 24596,
-      "name": "Darkrai GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "139/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 36.4,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 64
     },
     {
       "card_id": 35932,
@@ -38221,6 +38233,18 @@
       "market_price_usd": 36.05,
       "market_price_as_of": "2026-11-06",
       "total_listings": 27
+    },
+    {
+      "card_id": 35600,
+      "name": "Shining Arceus",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "57/73",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 36.03,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 70
     },
     {
       "card_id": 16023,
@@ -38763,18 +38787,6 @@
       "total_listings": 278
     },
     {
-      "card_id": 22757,
-      "name": "Mallow (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "145/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 35.51,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 79
-    },
-    {
       "card_id": 6039,
       "name": "Galarian Rapidash V - SWSH111",
       "set_id": 5500194,
@@ -39132,6 +39144,18 @@
       "printing": "Reverse Holofoil",
       "market_price_usd": 35.21,
       "market_price_as_of": "2026-12-10",
+      "total_listings": 67
+    },
+    {
+      "card_id": 24596,
+      "name": "Darkrai GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "139/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 35.2,
+      "market_price_as_of": "2026-12-12",
       "total_listings": 67
     },
     {
@@ -39867,18 +39891,6 @@
       "total_listings": 56
     },
     {
-      "card_id": 35600,
-      "name": "Shining Arceus",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "57/73",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 34.59,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 59
-    },
-    {
       "card_id": 13726,
       "name": "Serperior ex - 164/086",
       "set_id": 5500093,
@@ -40177,6 +40189,18 @@
       "market_price_usd": 34.29,
       "market_price_as_of": "2026-11-19",
       "total_listings": 81
+    },
+    {
+      "card_id": 24648,
+      "name": "Noivern GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "160/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 34.27,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 21
     },
     {
       "card_id": 19552,
@@ -40791,18 +40815,6 @@
       "total_listings": 48
     },
     {
-      "card_id": 22830,
-      "name": "Incineroar GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "147/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 33.63,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 34
-    },
-    {
       "card_id": 2163468,
       "name": "Mega Zeraora ex - 114/084",
       "set_id": 5500216,
@@ -40923,6 +40935,18 @@
       "total_listings": 40
     },
     {
+      "card_id": 35619,
+      "name": "Entei GX (Secret)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "74/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 33.51,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 25
+    },
+    {
       "card_id": 33705,
       "name": "Mightyena - 10/109",
       "set_id": 5500228,
@@ -40995,6 +41019,18 @@
       "total_listings": 7
     },
     {
+      "card_id": 22830,
+      "name": "Incineroar GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "147/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 33.44,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 44
+    },
+    {
       "card_id": 17005,
       "name": "Rowlet & Alolan Exeggutor GX (Full Art)",
       "set_id": 5500211,
@@ -41065,6 +41101,18 @@
       "market_price_usd": 33.33,
       "market_price_as_of": "2026-11-16",
       "total_listings": 26
+    },
+    {
+      "card_id": 35572,
+      "name": "Mewtwo GX (Full Art)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "72/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 33.32,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 66
     },
     {
       "card_id": 29433,
@@ -41451,18 +41499,6 @@
       "total_listings": 21
     },
     {
-      "card_id": 35619,
-      "name": "Entei GX (Secret)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "74/73",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.97,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 30
-    },
-    {
       "card_id": 36567,
       "name": "Pikachu (27)",
       "set_id": 5500162,
@@ -41677,6 +41713,18 @@
       "market_price_usd": 32.73,
       "market_price_as_of": "2026-10-26",
       "total_listings": 148
+    },
+    {
+      "card_id": 22757,
+      "name": "Mallow (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "145/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.72,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 80
     },
     {
       "card_id": 33542,
@@ -42229,6 +42277,18 @@
       "market_price_usd": 32.16,
       "market_price_as_of": "2026-11-15",
       "total_listings": 64
+    },
+    {
+      "card_id": 24660,
+      "name": "Marshadow GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "156/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.15,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 16
     },
     {
       "card_id": 23001,
@@ -43095,6 +43155,18 @@
       "total_listings": 287
     },
     {
+      "card_id": 22809,
+      "name": "Alolan Ninetales GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "132/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.41,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 39
+    },
+    {
       "card_id": 36871,
       "name": "Zapdos (30)",
       "set_id": 5500054,
@@ -43359,18 +43431,6 @@
       "total_listings": 29
     },
     {
-      "card_id": 37469,
-      "name": "Metagross GX - 157a/145",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "157a/145",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 31.16,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 70
-    },
-    {
       "card_id": 14449,
       "name": "Leavanny - 089/086",
       "set_id": 5500153,
@@ -43563,6 +43623,18 @@
       "total_listings": 258
     },
     {
+      "card_id": 37472,
+      "name": "Eevee - 101a/149",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "101a/149",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 30.79,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 43
+    },
+    {
       "card_id": 38624,
       "name": "Combusken",
       "set_id": 5500086,
@@ -43683,18 +43755,6 @@
       "total_listings": 26
     },
     {
-      "card_id": 35572,
-      "name": "Mewtwo GX (Full Art)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "72/73",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.65,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 71
-    },
-    {
       "card_id": 38583,
       "name": "Croagunk",
       "set_id": 5500202,
@@ -43729,18 +43789,6 @@
       "market_price_usd": 30.6,
       "market_price_as_of": "2026-11-19",
       "total_listings": 149
-    },
-    {
-      "card_id": 24648,
-      "name": "Noivern GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "160/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.59,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 26
     },
     {
       "card_id": 25043,
@@ -43899,18 +43947,6 @@
       "total_listings": 164
     },
     {
-      "card_id": 24660,
-      "name": "Marshadow GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "156/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.49,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 16
-    },
-    {
       "card_id": 35127,
       "name": "Fearow",
       "set_id": 5500235,
@@ -44007,16 +44043,16 @@
       "total_listings": 268
     },
     {
-      "card_id": 37463,
-      "name": "Zygarde EX - 54a/124",
+      "card_id": 37469,
+      "name": "Metagross GX - 157a/145",
       "set_id": 5500060,
       "set_name": "Alternate Art Promos",
-      "number": "054a/124",
+      "number": "157a/145",
       "rarity": "Promo",
       "printing": "Holofoil",
       "market_price_usd": 30.41,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 196
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 78
     },
     {
       "card_id": 20069,
@@ -45303,6 +45339,18 @@
       "total_listings": 115
     },
     {
+      "card_id": 26909,
+      "name": "Gyarados GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "101/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 29.62,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 51
+    },
+    {
       "card_id": 34022,
       "name": "Whismur",
       "set_id": 5500222,
@@ -45471,18 +45519,6 @@
       "total_listings": 50
     },
     {
-      "card_id": 24563,
-      "name": "Fire Energy (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "167/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 29.45,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 61
-    },
-    {
       "card_id": 15488,
       "name": "Mimikyu (Delta Species) - SWSH136",
       "set_id": 5500069,
@@ -45637,6 +45673,18 @@
       "market_price_usd": 29.29,
       "market_price_as_of": "2026-11-11",
       "total_listings": 122
+    },
+    {
+      "card_id": 37463,
+      "name": "Zygarde EX - 54a/124",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "054a/124",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 29.29,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 222
     },
     {
       "card_id": 35530,
@@ -45817,18 +45865,6 @@
       "market_price_usd": 29.12,
       "market_price_as_of": "2026-11-16",
       "total_listings": 68
-    },
-    {
-      "card_id": 35620,
-      "name": "Zoroark GX (Secret)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "77/73",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 29.12,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 21
     },
     {
       "card_id": 34319,
@@ -46323,18 +46359,6 @@
       "total_listings": 23
     },
     {
-      "card_id": 22841,
-      "name": "Tapu Lele GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "155/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 28.65,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 25
-    },
-    {
       "card_id": 35119,
       "name": "Wynaut",
       "set_id": 5500235,
@@ -46659,6 +46683,18 @@
       "total_listings": 81
     },
     {
+      "card_id": 35620,
+      "name": "Zoroark GX (Secret)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "77/73",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 28.33,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 23
+    },
+    {
       "card_id": 33224,
       "name": "Manectric",
       "set_id": 5500220,
@@ -46935,6 +46971,18 @@
       "total_listings": 67
     },
     {
+      "card_id": 24563,
+      "name": "Fire Energy (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "167/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 28.1,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 59
+    },
+    {
       "card_id": 13996,
       "name": "Gengar - SWSH241 (Prerelease)",
       "set_id": 5500149,
@@ -47115,16 +47163,16 @@
       "total_listings": 21
     },
     {
-      "card_id": 26810,
-      "name": "Gengar",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "38/111",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
+      "card_id": 22823,
+      "name": "Lycanroc GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "156/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
       "market_price_usd": 27.92,
-      "market_price_as_of": "2026-10-24",
-      "total_listings": 91
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 24
     },
     {
       "card_id": 29149,
@@ -47583,18 +47631,6 @@
       "total_listings": 39
     },
     {
-      "card_id": 26909,
-      "name": "Gyarados GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "101/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 27.49,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 52
-    },
-    {
       "card_id": 28136,
       "name": "Darkness Energy (Special)",
       "set_id": 5500232,
@@ -47917,18 +47953,6 @@
       "market_price_usd": 27.28,
       "market_price_as_of": "2026-11-24",
       "total_listings": 286
-    },
-    {
-      "card_id": 37472,
-      "name": "Eevee - 101a/149",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "101a/149",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 27.28,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 40
     },
     {
       "card_id": 33731,
@@ -48579,18 +48603,6 @@
       "total_listings": 159
     },
     {
-      "card_id": 22809,
-      "name": "Alolan Ninetales GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "132/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.83,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 45
-    },
-    {
       "card_id": 36254,
       "name": "Dragonite GX",
       "set_id": 5500049,
@@ -48675,16 +48687,16 @@
       "total_listings": 57
     },
     {
-      "card_id": 24534,
-      "name": "Charizard GX",
+      "card_id": 24577,
+      "name": "Guzma (Full Art)",
       "set_id": 5500119,
       "set_name": "SM - Burning Shadows",
-      "number": "20/147",
+      "number": "143/147",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 26.72,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 160
+      "market_price_usd": 26.7,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 34
     },
     {
       "card_id": 100018035,
@@ -48781,18 +48793,6 @@
       "market_price_usd": 26.67,
       "market_price_as_of": "2026-11-14",
       "total_listings": 148
-    },
-    {
-      "card_id": 37495,
-      "name": "M Camerupt EX - XY198a",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "XY198a",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 26.66,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 82
     },
     {
       "card_id": 13447,
@@ -49335,18 +49335,6 @@
       "total_listings": 88
     },
     {
-      "card_id": 24577,
-      "name": "Guzma (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "143/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.23,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 34
-    },
-    {
       "card_id": 32308,
       "name": "Unown [G]",
       "set_id": 5500156,
@@ -49767,6 +49755,30 @@
       "total_listings": 36
     },
     {
+      "card_id": 24617,
+      "name": "Necrozma GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "153/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.97,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 45
+    },
+    {
+      "card_id": 24534,
+      "name": "Charizard GX",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "20/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.96,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 114
+    },
+    {
       "card_id": 20820,
       "name": "Bianca's Devotion - 209/162",
       "set_id": 5500066,
@@ -50017,18 +50029,6 @@
       "market_price_usd": 25.75,
       "market_price_as_of": "2026-11-11",
       "total_listings": 249
-    },
-    {
-      "card_id": 22823,
-      "name": "Lycanroc GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "156/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.72,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 24
     },
     {
       "card_id": 33872,
@@ -50463,6 +50463,18 @@
       "total_listings": 83
     },
     {
+      "card_id": 37495,
+      "name": "M Camerupt EX - XY198a",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "XY198a",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 25.48,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 76
+    },
+    {
       "card_id": 36111,
       "name": "Nihilego GX",
       "set_id": 5500083,
@@ -50557,18 +50569,6 @@
       "market_price_usd": 25.39,
       "market_price_as_of": "2026-12-05",
       "total_listings": 207
-    },
-    {
-      "card_id": 22810,
-      "name": "Rare Candy (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "165/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.38,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 58
     },
     {
       "card_id": 19370,
@@ -50725,6 +50725,18 @@
       "market_price_usd": 25.26,
       "market_price_as_of": "2026-10-31",
       "total_listings": 127
+    },
+    {
+      "card_id": 37468,
+      "name": "Jolteon EX - 28a/83",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "028a/083",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 25.26,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 76
     },
     {
       "card_id": 31885,
@@ -50967,6 +50979,18 @@
       "total_listings": 51
     },
     {
+      "card_id": 22810,
+      "name": "Rare Candy (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "165/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.09,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 62
+    },
+    {
       "card_id": 25696,
       "name": "Archie's Ace in the Hole (157 Full Art)",
       "set_id": 5500118,
@@ -51013,6 +51037,18 @@
       "market_price_usd": 25.06,
       "market_price_as_of": "2026-12-09",
       "total_listings": 10
+    },
+    {
+      "card_id": 22722,
+      "name": "Sylveon GX",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "92/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.06,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 114
     },
     {
       "card_id": 35449,
@@ -52083,18 +52119,6 @@
       "total_listings": 43
     },
     {
-      "card_id": 24658,
-      "name": "Lycanroc GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "155/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.43,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 41
-    },
-    {
       "card_id": 34529,
       "name": "Cresselia",
       "set_id": 5500135,
@@ -52491,18 +52515,6 @@
       "total_listings": 100
     },
     {
-      "card_id": 24617,
-      "name": "Necrozma GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "153/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.16,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 37
-    },
-    {
       "card_id": 38290,
       "name": "M Rayquaza EX",
       "set_id": 5500122,
@@ -52657,18 +52669,6 @@
       "market_price_usd": 24.06,
       "market_price_as_of": "2026-11-07",
       "total_listings": 59
-    },
-    {
-      "card_id": 37468,
-      "name": "Jolteon EX - 28a/83",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "028a/083",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 24.06,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 95
     },
     {
       "card_id": 29369,
@@ -52959,18 +52959,6 @@
       "total_listings": 310
     },
     {
-      "card_id": 22722,
-      "name": "Sylveon GX",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "92/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.85,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 89
-    },
-    {
       "card_id": 31773,
       "name": "Pichu",
       "set_id": 5500096,
@@ -53067,16 +53055,16 @@
       "total_listings": 352
     },
     {
-      "card_id": 37455,
-      "name": "Dedenne GX - 195a/214",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "195a/214",
-      "rarity": "Promo",
+      "card_id": 22843,
+      "name": "Wishiwashi GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "151/145",
+      "rarity": "Secret Rare",
       "printing": "Holofoil",
       "market_price_usd": 23.75,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 116
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 41
     },
     {
       "card_id": 37854,
@@ -53221,6 +53209,18 @@
       "market_price_usd": 23.63,
       "market_price_as_of": "2026-12-08",
       "total_listings": 61
+    },
+    {
+      "card_id": 24627,
+      "name": "Ho-Oh GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "131/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.62,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 50
     },
     {
       "card_id": 2139532,
@@ -53473,6 +53473,18 @@
       "market_price_usd": 23.47,
       "market_price_as_of": "2026-11-23",
       "total_listings": 252
+    },
+    {
+      "card_id": 24658,
+      "name": "Lycanroc GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "155/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.47,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 27
     },
     {
       "card_id": 100008285,
@@ -53941,6 +53953,18 @@
       "market_price_usd": 23.2,
       "market_price_as_of": "2026-11-06",
       "total_listings": 113
+    },
+    {
+      "card_id": 26917,
+      "name": "Alolan Exeggutor GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "118/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.19,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 30
     },
     {
       "card_id": 30757,
@@ -54507,6 +54531,18 @@
       "total_listings": 15
     },
     {
+      "card_id": 22831,
+      "name": "Lightning Energy (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "168/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.79,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 38
+    },
+    {
       "card_id": 23559,
       "name": "Acerola's Mischief - 183/132",
       "set_id": 5500179,
@@ -54529,18 +54565,6 @@
       "market_price_usd": 22.79,
       "market_price_as_of": "2026-12-10",
       "total_listings": 2
-    },
-    {
-      "card_id": 22796,
-      "name": "Hau (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "144/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.78,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 44
     },
     {
       "card_id": 13075,
@@ -54649,18 +54673,6 @@
       "market_price_usd": 22.72,
       "market_price_as_of": "2026-11-14",
       "total_listings": 139
-    },
-    {
-      "card_id": 37461,
-      "name": "Sylveon GX - 92a/145",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "092a/145",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 22.71,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 63
     },
     {
       "card_id": 13068,
@@ -54819,18 +54831,6 @@
       "total_listings": 54
     },
     {
-      "card_id": 22790,
-      "name": "Grass Energy (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "167/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.6,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 26
-    },
-    {
       "card_id": 35321,
       "name": "Lotad - 055/100 (EX Crystal Guardians Reverse Holofoil)",
       "set_id": 5500227,
@@ -54939,6 +54939,18 @@
       "total_listings": 307
     },
     {
+      "card_id": 24628,
+      "name": "Golisopod GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "148/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.52,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 31
+    },
+    {
       "card_id": 33997,
       "name": "Meditite",
       "set_id": 5500222,
@@ -55023,6 +55035,18 @@
       "total_listings": 14
     },
     {
+      "card_id": 22790,
+      "name": "Grass Energy (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "167/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.43,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 32
+    },
+    {
       "card_id": 21617,
       "name": "Alolan Vulpix VSTAR (Secret)",
       "set_id": 5500161,
@@ -55045,6 +55069,18 @@
       "market_price_usd": 22.41,
       "market_price_as_of": "2026-10-28",
       "total_listings": 143
+    },
+    {
+      "card_id": 37461,
+      "name": "Sylveon GX - 92a/145",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "092a/145",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 22.41,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 62
     },
     {
       "card_id": 37667,
@@ -55129,6 +55165,18 @@
       "market_price_usd": 22.33,
       "market_price_as_of": "2026-11-10",
       "total_listings": 87
+    },
+    {
+      "card_id": 37470,
+      "name": "Regirock EX - 43a/124",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "043a/124",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 22.31,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 42
     },
     {
       "card_id": 38604,
@@ -55407,18 +55455,6 @@
       "total_listings": 31
     },
     {
-      "card_id": 22831,
-      "name": "Lightning Energy (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "168/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.17,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 30
-    },
-    {
       "card_id": 34408,
       "name": "Poke Healer +",
       "set_id": 5500035,
@@ -55549,18 +55585,6 @@
       "market_price_usd": 22.09,
       "market_price_as_of": "2026-11-10",
       "total_listings": 99
-    },
-    {
-      "card_id": 37491,
-      "name": "Blacksmith - 88a/106",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "088a/106",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 22.08,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 61
     },
     {
       "card_id": 6035,
@@ -55789,18 +55813,6 @@
       "market_price_usd": 21.95,
       "market_price_as_of": "2026-11-25",
       "total_listings": 344
-    },
-    {
-      "card_id": 24628,
-      "name": "Golisopod GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "148/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.95,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 29
     },
     {
       "card_id": 25892,
@@ -56089,6 +56101,18 @@
       "market_price_usd": 21.79,
       "market_price_as_of": "2026-11-15",
       "total_listings": 36
+    },
+    {
+      "card_id": 37467,
+      "name": "Zoroark GX - 77a/73",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "077a/073",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 21.79,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 40
     },
     {
       "card_id": 6163,
@@ -56691,18 +56715,6 @@
       "total_listings": 38
     },
     {
-      "card_id": 37467,
-      "name": "Zoroark GX - 77a/73",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "077a/073",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 21.37,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 36
-    },
-    {
       "card_id": 14407,
       "name": "Stoutland - 156/086",
       "set_id": 5500153,
@@ -56748,6 +56760,18 @@
       "printing": "Holofoil",
       "market_price_usd": 21.35,
       "market_price_as_of": "2026-12-06",
+      "total_listings": 66
+    },
+    {
+      "card_id": 37482,
+      "name": "Team Flare Grunt - 73a/83",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "073a/083",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 21.35,
+      "market_price_as_of": "2026-12-12",
       "total_listings": 66
     },
     {
@@ -57147,6 +57171,18 @@
       "total_listings": 35
     },
     {
+      "card_id": 37491,
+      "name": "Blacksmith - 88a/106",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "088a/106",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 21.16,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 57
+    },
+    {
       "card_id": 16686,
       "name": "Volcarona GX (Secret)",
       "set_id": 5500206,
@@ -57181,18 +57217,6 @@
       "market_price_usd": 21.14,
       "market_price_as_of": "2026-11-10",
       "total_listings": 154
-    },
-    {
-      "card_id": 37470,
-      "name": "Regirock EX - 43a/124",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "043a/124",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 21.14,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 41
     },
     {
       "card_id": 38392,
@@ -57253,18 +57277,6 @@
       "market_price_usd": 21.1,
       "market_price_as_of": "2026-11-08",
       "total_listings": 43
-    },
-    {
-      "card_id": 37482,
-      "name": "Team Flare Grunt - 73a/83",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "073a/083",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 21.1,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 67
     },
     {
       "card_id": 19969,
@@ -57469,6 +57481,18 @@
       "market_price_usd": 20.97,
       "market_price_as_of": "2026-11-12",
       "total_listings": 195
+    },
+    {
+      "card_id": 22796,
+      "name": "Hau (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "144/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.96,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 58
     },
     {
       "card_id": 29160,
@@ -57747,6 +57771,18 @@
       "total_listings": 372
     },
     {
+      "card_id": 22683,
+      "name": "Rayquaza",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "106/145",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.77,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 244
+    },
+    {
       "card_id": 32762,
       "name": "Aerodactyl",
       "set_id": 5500204,
@@ -57819,6 +57855,18 @@
       "total_listings": 20
     },
     {
+      "card_id": 37455,
+      "name": "Dedenne GX - 195a/214",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "195a/214",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 20.7,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 140
+    },
+    {
       "card_id": 16531,
       "name": "Steelix (Secret)",
       "set_id": 5500206,
@@ -57889,18 +57937,6 @@
       "market_price_usd": 20.66,
       "market_price_as_of": "2026-11-21",
       "total_listings": 82
-    },
-    {
-      "card_id": 26917,
-      "name": "Alolan Exeggutor GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "118/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.65,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 27
     },
     {
       "card_id": 26353,
@@ -58695,6 +58731,18 @@
       "total_listings": 191
     },
     {
+      "card_id": 24606,
+      "name": "Gardevoir GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "140/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.29,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 40
+    },
+    {
       "card_id": 29104,
       "name": "Lucario",
       "set_id": 5500008,
@@ -58935,18 +58983,6 @@
       "total_listings": 112
     },
     {
-      "card_id": 24627,
-      "name": "Ho-Oh GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "131/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.19,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 50
-    },
-    {
       "card_id": 31747,
       "name": "Cherubi",
       "set_id": 5500096,
@@ -59053,18 +59089,6 @@
       "market_price_usd": 20.15,
       "market_price_as_of": "2026-11-14",
       "total_listings": 118
-    },
-    {
-      "card_id": 37507,
-      "name": "Professor's Letter - 146a/162",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "146a/162",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 20.15,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 38
     },
     {
       "card_id": 4330,
@@ -59583,18 +59607,6 @@
       "total_listings": 36
     },
     {
-      "card_id": 26845,
-      "name": "Gyarados GX",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "18/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.99,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 102
-    },
-    {
       "card_id": 27496,
       "name": "Nincada",
       "set_id": 5500063,
@@ -60013,6 +60025,30 @@
       "market_price_usd": 19.87,
       "market_price_as_of": "2026-11-08",
       "total_listings": 91
+    },
+    {
+      "card_id": 37458,
+      "name": "Darkrai GX - 88a/147",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "088a/147",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 19.86,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 102
+    },
+    {
+      "card_id": 26915,
+      "name": "Nihilego GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "114/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.85,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 27
     },
     {
       "card_id": 32523,
@@ -60615,18 +60651,6 @@
       "total_listings": 16
     },
     {
-      "card_id": 22843,
-      "name": "Wishiwashi GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "151/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.57,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 39
-    },
-    {
       "card_id": 25552,
       "name": "Torchic (Omega)",
       "set_id": 5500118,
@@ -60649,6 +60673,18 @@
       "market_price_usd": 19.57,
       "market_price_as_of": "2026-11-18",
       "total_listings": 316
+    },
+    {
+      "card_id": 37507,
+      "name": "Professor's Letter - 146a/162",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "146a/162",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 19.56,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 41
     },
     {
       "card_id": 1505,
@@ -60685,18 +60721,6 @@
       "market_price_usd": 19.53,
       "market_price_as_of": "2026-11-07",
       "total_listings": 77
-    },
-    {
-      "card_id": 37492,
-      "name": "Guzzlord GX - 63a/111",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "063a/111",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 19.53,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 67
     },
     {
       "card_id": 6353,
@@ -61047,18 +61071,6 @@
       "total_listings": 88
     },
     {
-      "card_id": 26883,
-      "name": "Olivia (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "111/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.37,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 79
-    },
-    {
       "card_id": 33715,
       "name": "Donphan",
       "set_id": 5500228,
@@ -61095,16 +61107,16 @@
       "total_listings": 156
     },
     {
-      "card_id": 37458,
-      "name": "Darkrai GX - 88a/147",
+      "card_id": 37492,
+      "name": "Guzzlord GX - 63a/111",
       "set_id": 5500060,
       "set_name": "Alternate Art Promos",
-      "number": "088a/147",
+      "number": "063a/111",
       "rarity": "Promo",
       "printing": "Holofoil",
-      "market_price_usd": 19.37,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 88
+      "market_price_usd": 19.35,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 70
     },
     {
       "card_id": 19889,
@@ -61489,18 +61501,6 @@
       "market_price_usd": 19.22,
       "market_price_as_of": "2026-11-25",
       "total_listings": 174
-    },
-    {
-      "card_id": 24606,
-      "name": "Gardevoir GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "140/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.2,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 51
     },
     {
       "card_id": 26710,
@@ -63387,6 +63387,18 @@
       "total_listings": 64
     },
     {
+      "card_id": 26883,
+      "name": "Olivia (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "111/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.37,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 99
+    },
+    {
       "card_id": 36671,
       "name": "Kangaskhan (21)",
       "set_id": 5500126,
@@ -63591,6 +63603,18 @@
       "total_listings": 186
     },
     {
+      "card_id": 22792,
+      "name": "Field Blower (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "163/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.25,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 72
+    },
+    {
       "card_id": 28381,
       "name": "Unown (R)",
       "set_id": 5500113,
@@ -63757,18 +63781,6 @@
       "market_price_usd": 18.16,
       "market_price_as_of": "2026-11-04",
       "total_listings": 246
-    },
-    {
-      "card_id": 22792,
-      "name": "Field Blower (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "163/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.15,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 60
     },
     {
       "card_id": 36667,
@@ -64179,18 +64191,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 26915,
-      "name": "Nihilego GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "114/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.95,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 23
-    },
-    {
       "card_id": 36104,
       "name": "Tapu Bulu GX",
       "set_id": 5500083,
@@ -64335,6 +64335,18 @@
       "total_listings": 142
     },
     {
+      "card_id": 26845,
+      "name": "Gyarados GX",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "18/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.9,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 119
+    },
+    {
       "card_id": 33919,
       "name": "Meditite",
       "set_id": 5500229,
@@ -64405,18 +64417,6 @@
       "market_price_usd": 17.87,
       "market_price_as_of": "2026-11-23",
       "total_listings": 73
-    },
-    {
-      "card_id": 26901,
-      "name": "Water Energy (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "124/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.86,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 58
     },
     {
       "card_id": 30752,
@@ -64563,6 +64563,18 @@
       "total_listings": 443
     },
     {
+      "card_id": 22850,
+      "name": "Kommo-o GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "159/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.79,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 39
+    },
+    {
       "card_id": 6680,
       "name": "Pumpkaboo - 56/146 (Pokemon League) [2nd Place]",
       "set_id": 5500087,
@@ -64681,6 +64693,18 @@
       "market_price_usd": 17.75,
       "market_price_as_of": "2026-11-04",
       "total_listings": 219
+    },
+    {
+      "card_id": 24646,
+      "name": "Alolan Muk GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "157/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.73,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 17
     },
     {
       "card_id": 35256,
@@ -64959,18 +64983,6 @@
       "total_listings": 142
     },
     {
-      "card_id": 22850,
-      "name": "Kommo-o GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "159/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.59,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 39
-    },
-    {
       "card_id": 27440,
       "name": "Whismur",
       "set_id": 5500063,
@@ -65223,18 +65235,6 @@
       "total_listings": 7
     },
     {
-      "card_id": 24646,
-      "name": "Alolan Muk GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "157/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.48,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 25
-    },
-    {
       "card_id": 28285,
       "name": "Electrode (Team Plasma) - BW76",
       "set_id": 5500091,
@@ -65245,6 +65245,18 @@
       "market_price_usd": 17.48,
       "market_price_as_of": "2026-11-04",
       "total_listings": 7
+    },
+    {
+      "card_id": 22840,
+      "name": "Drampa GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "160/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.47,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 24
     },
     {
       "card_id": 30918,
@@ -65439,6 +65451,18 @@
       "total_listings": 77
     },
     {
+      "card_id": 26901,
+      "name": "Water Energy (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "124/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.37,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 54
+    },
+    {
       "card_id": 15332,
       "name": "M Mawile EX - XY104",
       "set_id": 5500069,
@@ -65449,18 +65473,6 @@
       "market_price_usd": 17.36,
       "market_price_as_of": "2026-10-28",
       "total_listings": 9
-    },
-    {
-      "card_id": 24630,
-      "name": "Escape Rope (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "163/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.36,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 89
     },
     {
       "card_id": 29893,
@@ -66195,6 +66207,18 @@
       "total_listings": 145
     },
     {
+      "card_id": 26800,
+      "name": "Pikachu",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "30/111",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.03,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 493
+    },
+    {
       "card_id": 13830,
       "name": "Lilligant (Master Ball Pattern)",
       "set_id": 5500093,
@@ -66313,18 +66337,6 @@
       "market_price_usd": 17.0,
       "market_price_as_of": "2026-11-01",
       "total_listings": 68
-    },
-    {
-      "card_id": 22820,
-      "name": "Double Colorless Energy (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "166/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.99,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 81
     },
     {
       "card_id": 33896,
@@ -66853,18 +66865,6 @@
       "market_price_usd": 16.78,
       "market_price_as_of": "2026-10-27",
       "total_listings": 7
-    },
-    {
-      "card_id": 26869,
-      "name": "Gladion (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "109/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.77,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 68
     },
     {
       "card_id": 38057,
@@ -67539,18 +67539,6 @@
       "total_listings": 113
     },
     {
-      "card_id": 22840,
-      "name": "Drampa GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "160/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.51,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 25
-    },
-    {
       "card_id": 25279,
       "name": "Galvantula ex - 168/142",
       "set_id": 5500045,
@@ -67743,6 +67731,18 @@
       "total_listings": 95
     },
     {
+      "card_id": 22851,
+      "name": "Tapu Koko GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "153/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.44,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 40
+    },
+    {
       "card_id": 33889,
       "name": "Medicham",
       "set_id": 5500229,
@@ -67801,6 +67801,18 @@
       "market_price_usd": 16.42,
       "market_price_as_of": "2026-12-08",
       "total_listings": 74
+    },
+    {
+      "card_id": 37479,
+      "name": "Slowking - 21/122 (Cosmos Holo)",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "021/122",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 16.41,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 29
     },
     {
       "card_id": 4709,
@@ -68077,6 +68089,18 @@
       "market_price_usd": 16.31,
       "market_price_as_of": "2026-12-08",
       "total_listings": 112
+    },
+    {
+      "card_id": 26925,
+      "name": "Buzzwole GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "115/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.31,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 48
     },
     {
       "card_id": 33813,
@@ -68559,6 +68583,18 @@
       "total_listings": 60
     },
     {
+      "card_id": 35558,
+      "name": "Mewtwo GX",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "39/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.1,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 108
+    },
+    {
       "card_id": 36044,
       "name": "Zorua",
       "set_id": 5500083,
@@ -68715,18 +68751,6 @@
       "total_listings": 28
     },
     {
-      "card_id": 26925,
-      "name": "Buzzwole GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "115/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.05,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 56
-    },
-    {
       "card_id": 33805,
       "name": "PlusPower",
       "set_id": 5500007,
@@ -68773,30 +68797,6 @@
       "market_price_usd": 16.02,
       "market_price_as_of": "2026-11-25",
       "total_listings": 37
-    },
-    {
-      "card_id": 24602,
-      "name": "Plumeria (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "145/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.02,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 68
-    },
-    {
-      "card_id": 26800,
-      "name": "Pikachu",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "30/111",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.01,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 409
     },
     {
       "card_id": 13829,
@@ -68929,6 +68929,18 @@
       "market_price_usd": 15.94,
       "market_price_as_of": "2026-12-10",
       "total_listings": 172
+    },
+    {
+      "card_id": 24630,
+      "name": "Escape Rope (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "163/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.94,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 86
     },
     {
       "card_id": 27300,
@@ -69097,6 +69109,18 @@
       "market_price_usd": 15.88,
       "market_price_as_of": "2026-11-25",
       "total_listings": 43
+    },
+    {
+      "card_id": 26869,
+      "name": "Gladion (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "109/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.88,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 75
     },
     {
       "card_id": 36704,
@@ -69915,6 +69939,18 @@
       "total_listings": 155
     },
     {
+      "card_id": 24670,
+      "name": "Salazzle GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "151/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.57,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 25
+    },
+    {
       "card_id": 33880,
       "name": "Armaldo",
       "set_id": 5500229,
@@ -70093,18 +70129,6 @@
       "market_price_usd": 15.49,
       "market_price_as_of": "2026-12-10",
       "total_listings": 11
-    },
-    {
-      "card_id": 22683,
-      "name": "Rayquaza",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "106/145",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.49,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 168
     },
     {
       "card_id": 31291,
@@ -70407,6 +70431,18 @@
       "total_listings": 209
     },
     {
+      "card_id": 24602,
+      "name": "Plumeria (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "145/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.35,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 82
+    },
+    {
       "card_id": 36660,
       "name": "Clefable (17)",
       "set_id": 5500126,
@@ -70453,18 +70489,6 @@
       "market_price_usd": 15.33,
       "market_price_as_of": "2026-11-23",
       "total_listings": 307
-    },
-    {
-      "card_id": 22851,
-      "name": "Tapu Koko GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "153/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.33,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 35
     },
     {
       "card_id": 24719,
@@ -70525,18 +70549,6 @@
       "market_price_usd": 15.31,
       "market_price_as_of": "2026-11-30",
       "total_listings": 213
-    },
-    {
-      "card_id": 26924,
-      "name": "Guzzlord GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "116/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.31,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 50
     },
     {
       "card_id": 14790,
@@ -71055,6 +71067,18 @@
       "total_listings": 95
     },
     {
+      "card_id": 37493,
+      "name": "Alolan Vulpix - 21a/145",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "021a/145",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 15.11,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 28
+    },
+    {
       "card_id": 14434,
       "name": "Ferrothorn - 149/086",
       "set_id": 5500153,
@@ -71161,18 +71185,6 @@
       "market_price_usd": 15.07,
       "market_price_as_of": "2026-12-09",
       "total_listings": 40
-    },
-    {
-      "card_id": 37479,
-      "name": "Slowking - 21/122 (Cosmos Holo)",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "021/122",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 15.07,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 26
     },
     {
       "card_id": 31565,
@@ -71317,6 +71329,18 @@
       "market_price_usd": 15.03,
       "market_price_as_of": "2026-12-04",
       "total_listings": 76
+    },
+    {
+      "card_id": 24664,
+      "name": "Tapu Fini GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "152/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.03,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 48
     },
     {
       "card_id": 28360,
@@ -72051,6 +72075,18 @@
       "total_listings": 71
     },
     {
+      "card_id": 37456,
+      "name": "Jirachi GX - 79a/236",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "079a/236",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 14.91,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 90
+    },
+    {
       "card_id": 38262,
       "name": "Meloetta EX",
       "set_id": 5500098,
@@ -72135,6 +72171,18 @@
       "total_listings": 120
     },
     {
+      "card_id": 35584,
+      "name": "Entei GX (Full Art)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "71/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.88,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 70
+    },
+    {
       "card_id": 37856,
       "name": "Lunatone - 004",
       "set_id": 5500111,
@@ -72156,6 +72204,18 @@
       "printing": "Holofoil",
       "market_price_usd": 14.85,
       "market_price_as_of": "2026-10-31",
+      "total_listings": 49
+    },
+    {
+      "card_id": 26921,
+      "name": "Silvally GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "119/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.85,
+      "market_price_as_of": "2026-12-12",
       "total_listings": 49
     },
     {
@@ -72483,6 +72543,18 @@
       "total_listings": 360
     },
     {
+      "card_id": 35578,
+      "name": "Shining Genesect",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "9/73",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.72,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 64
+    },
+    {
       "card_id": 26291,
       "name": "Mewtwo",
       "set_id": 5500147,
@@ -72493,18 +72565,6 @@
       "market_price_usd": 14.71,
       "market_price_as_of": "2026-10-26",
       "total_listings": 458
-    },
-    {
-      "card_id": 37506,
-      "name": "Delinquent - 98a/122",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "098a/122",
-      "rarity": "Promo",
-      "printing": "Normal",
-      "market_price_usd": 14.71,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 23
     },
     {
       "card_id": 13835,
@@ -72757,18 +72817,6 @@
       "market_price_usd": 14.64,
       "market_price_as_of": "2026-11-10",
       "total_listings": 266
-    },
-    {
-      "card_id": 22729,
-      "name": "Metagross GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "139/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.63,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 61
     },
     {
       "card_id": 26610,
@@ -73107,18 +73155,6 @@
       "total_listings": 150
     },
     {
-      "card_id": 37456,
-      "name": "Jirachi GX - 79a/236",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "079a/236",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 14.52,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 91
-    },
-    {
       "card_id": 37272,
       "name": "Raichu (#30 Holo)",
       "set_id": 5500022,
@@ -73323,18 +73359,6 @@
       "total_listings": 327
     },
     {
-      "card_id": 24670,
-      "name": "Salazzle GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "151/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.44,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 29
-    },
-    {
       "card_id": 12652,
       "name": "Eevee - 155/214 (Let's Play, Eevee!) (Cracked Ice Holo)",
       "set_id": 5500101,
@@ -73357,6 +73381,18 @@
       "market_price_usd": 14.42,
       "market_price_as_of": "2026-11-14",
       "total_listings": 44
+    },
+    {
+      "card_id": 37506,
+      "name": "Delinquent - 98a/122",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "098a/122",
+      "rarity": "Promo",
+      "printing": "Normal",
+      "market_price_usd": 14.42,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 31
     },
     {
       "card_id": 38777,
@@ -73393,6 +73429,18 @@
       "market_price_usd": 14.4,
       "market_price_as_of": "2026-12-04",
       "total_listings": 155
+    },
+    {
+      "card_id": 26924,
+      "name": "Guzzlord GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "116/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.4,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 47
     },
     {
       "card_id": 36463,
@@ -73633,18 +73681,6 @@
       "market_price_usd": 14.33,
       "market_price_as_of": "2026-10-26",
       "total_listings": 73
-    },
-    {
-      "card_id": 26921,
-      "name": "Silvally GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "119/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.33,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 43
     },
     {
       "card_id": 33626,
@@ -73933,18 +73969,6 @@
       "market_price_usd": 14.22,
       "market_price_as_of": "2026-11-17",
       "total_listings": 81
-    },
-    {
-      "card_id": 24664,
-      "name": "Tapu Fini GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "152/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.21,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 38
     },
     {
       "card_id": 25347,
@@ -75123,18 +75147,6 @@
       "total_listings": 120
     },
     {
-      "card_id": 35558,
-      "name": "Mewtwo GX",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "39/73",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.84,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 151
-    },
-    {
       "card_id": 24056,
       "name": "Radiant Charizard",
       "set_id": 5500217,
@@ -75409,18 +75421,6 @@
       "market_price_usd": 13.75,
       "market_price_as_of": "2026-11-22",
       "total_listings": 7
-    },
-    {
-      "card_id": 37487,
-      "name": "Aegislash EX - 65a/119",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "065a/119",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 13.75,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 29
     },
     {
       "card_id": 4879,
@@ -76057,6 +76057,18 @@
       "market_price_usd": 13.52,
       "market_price_as_of": "2026-11-27",
       "total_listings": 173
+    },
+    {
+      "card_id": 37487,
+      "name": "Aegislash EX - 65a/119",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "065a/119",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.52,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 41
     },
     {
       "card_id": 37676,
@@ -76755,18 +76767,6 @@
       "total_listings": 116
     },
     {
-      "card_id": 37493,
-      "name": "Alolan Vulpix - 21a/145",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "021a/145",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 13.31,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 35
-    },
-    {
       "card_id": 36396,
       "name": "Omanyte",
       "set_id": 5500105,
@@ -77079,6 +77079,18 @@
       "total_listings": 9
     },
     {
+      "card_id": 22729,
+      "name": "Metagross GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "139/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.19,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 67
+    },
+    {
       "card_id": 36128,
       "name": "Mawile",
       "set_id": 5500137,
@@ -77101,6 +77113,18 @@
       "market_price_usd": 13.18,
       "market_price_as_of": "2026-11-19",
       "total_listings": 44
+    },
+    {
+      "card_id": 37508,
+      "name": "Tate & Liza - 148a/168",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "148a/168",
+      "rarity": "Promo",
+      "printing": "Normal",
+      "market_price_usd": 13.18,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 23
     },
     {
       "card_id": 16794,
@@ -77953,18 +77977,6 @@
       "market_price_usd": 12.93,
       "market_price_as_of": "2026-11-16",
       "total_listings": 40
-    },
-    {
-      "card_id": 35578,
-      "name": "Shining Genesect",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "9/73",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.93,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 88
     },
     {
       "card_id": 19611,
@@ -79467,18 +79479,6 @@
       "total_listings": 509
     },
     {
-      "card_id": 37465,
-      "name": "M Manectric EX - 24a/119",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "024a/119",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.44,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 201
-    },
-    {
       "card_id": 28501,
       "name": "Yanmega",
       "set_id": 5500113,
@@ -79585,18 +79585,6 @@
       "market_price_usd": 12.4,
       "market_price_as_of": "2026-12-05",
       "total_listings": 44
-    },
-    {
-      "card_id": 26919,
-      "name": "Alolan Golem GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "113/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.4,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 57
     },
     {
       "card_id": 1845,
@@ -79887,6 +79875,18 @@
       "total_listings": 192
     },
     {
+      "card_id": 37465,
+      "name": "M Manectric EX - 24a/119",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "024a/119",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.33,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 221
+    },
+    {
       "card_id": 1120,
       "name": "Pidgeotto - 2005 (Takashi Yoneda)",
       "set_id": 5500029,
@@ -79897,18 +79897,6 @@
       "market_price_usd": 12.32,
       "market_price_as_of": "2026-12-11",
       "total_listings": 6
-    },
-    {
-      "card_id": 24643,
-      "name": "Rescue Stretcher (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "165/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.32,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 58
     },
     {
       "card_id": 35373,
@@ -80017,6 +80005,18 @@
       "market_price_usd": 12.29,
       "market_price_as_of": "2026-11-06",
       "total_listings": 225
+    },
+    {
+      "card_id": 24643,
+      "name": "Rescue Stretcher (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "165/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.28,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 57
     },
     {
       "card_id": 4401,
@@ -80187,6 +80187,18 @@
       "total_listings": 152
     },
     {
+      "card_id": 22829,
+      "name": "Vikavolt GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "152/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.24,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 38
+    },
+    {
       "card_id": 26126,
       "name": "Tyrunt",
       "set_id": 5500192,
@@ -80317,6 +80329,18 @@
       "market_price_usd": 12.2,
       "market_price_as_of": "2026-11-15",
       "total_listings": 35
+    },
+    {
+      "card_id": 22820,
+      "name": "Double Colorless Energy (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "166/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 12.19,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 85
     },
     {
       "card_id": 23951,
@@ -80725,18 +80749,6 @@
       "market_price_usd": 12.05,
       "market_price_as_of": "2026-11-07",
       "total_listings": 27
-    },
-    {
-      "card_id": 37508,
-      "name": "Tate & Liza - 148a/168",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "148a/168",
-      "rarity": "Promo",
-      "printing": "Normal",
-      "market_price_usd": 12.05,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 23
     },
     {
       "card_id": 16308,
@@ -81603,6 +81615,18 @@
       "total_listings": 88
     },
     {
+      "card_id": 26919,
+      "name": "Alolan Golem GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "113/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.84,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 72
+    },
+    {
       "card_id": 32003,
       "name": "Nidoran M",
       "set_id": 5500230,
@@ -81795,30 +81819,6 @@
       "total_listings": 168
     },
     {
-      "card_id": 22829,
-      "name": "Vikavolt GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "152/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.81,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 32
-    },
-    {
-      "card_id": 35542,
-      "name": "Pikachu",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "28/73",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.81,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 256
-    },
-    {
       "card_id": 5598,
       "name": "Snorlax - 143/196",
       "set_id": 5500194,
@@ -81987,6 +81987,18 @@
       "total_listings": 41
     },
     {
+      "card_id": 22690,
+      "name": "Mimikyu",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "58/145",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.77,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 155
+    },
+    {
       "card_id": 27297,
       "name": "Glaceon",
       "set_id": 5500027,
@@ -82119,6 +82131,30 @@
       "total_listings": 108
     },
     {
+      "card_id": 24572,
+      "name": "Marshadow GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "137/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.73,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 60
+    },
+    {
+      "card_id": 26922,
+      "name": "Kartana GX (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "117/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.73,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 44
+    },
+    {
       "card_id": 16941,
       "name": "Recycle Energy (Secret)",
       "set_id": 5500211,
@@ -82129,18 +82165,6 @@
       "market_price_usd": 11.72,
       "market_price_as_of": "2026-12-09",
       "total_listings": 29
-    },
-    {
-      "card_id": 26846,
-      "name": "Nihilego GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "103/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.72,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 48
     },
     {
       "card_id": 34659,
@@ -82407,6 +82431,18 @@
       "total_listings": 2
     },
     {
+      "card_id": 35542,
+      "name": "Pikachu",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "28/73",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.65,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 348
+    },
+    {
       "card_id": 14534,
       "name": "Mienshao (Master Ball Pattern)",
       "set_id": 5500153,
@@ -82417,18 +82453,6 @@
       "market_price_usd": 11.64,
       "market_price_as_of": "2026-11-25",
       "total_listings": 63
-    },
-    {
-      "card_id": 26922,
-      "name": "Kartana GX (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "117/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.64,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 32
     },
     {
       "card_id": 100018020,
@@ -82609,6 +82633,18 @@
       "market_price_usd": 11.59,
       "market_price_as_of": "2026-12-08",
       "total_listings": 37
+    },
+    {
+      "card_id": 26846,
+      "name": "Nihilego GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "103/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.59,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 59
     },
     {
       "card_id": 14176,
@@ -82863,6 +82899,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 24676,
+      "name": "Tapu Bulu GX (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "149/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.52,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 32
+    },
+    {
       "card_id": 32298,
       "name": "Dark Forretress",
       "set_id": 5500156,
@@ -82909,18 +82957,6 @@
       "market_price_usd": 11.51,
       "market_price_as_of": "2026-11-17",
       "total_listings": 261
-    },
-    {
-      "card_id": 35571,
-      "name": "Pokemon Breeder (Full Art)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "73/73",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.51,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 87
     },
     {
       "card_id": 795,
@@ -83499,30 +83535,6 @@
       "total_listings": 18
     },
     {
-      "card_id": 24676,
-      "name": "Tapu Bulu GX (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "149/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.35,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 33
-    },
-    {
-      "card_id": 37489,
-      "name": "Charmander - 18a/147",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "018a/147",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 11.35,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 56
-    },
-    {
       "card_id": 37767,
       "name": "Ditto",
       "set_id": 5500068,
@@ -83545,6 +83557,18 @@
       "market_price_usd": 11.34,
       "market_price_as_of": "2026-12-10",
       "total_listings": 49
+    },
+    {
+      "card_id": 22826,
+      "name": "Turtonator GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "148/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.34,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 37
     },
     {
       "card_id": 23962,
@@ -83701,18 +83725,6 @@
       "market_price_usd": 11.28,
       "market_price_as_of": "2026-11-30",
       "total_listings": 149
-    },
-    {
-      "card_id": 22826,
-      "name": "Turtonator GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "148/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.28,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 28
     },
     {
       "card_id": 38156,
@@ -83955,6 +83967,18 @@
       "total_listings": 101
     },
     {
+      "card_id": 24580,
+      "name": "Machamp GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "135/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.21,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 35
+    },
+    {
       "card_id": 31467,
       "name": "Cinccino",
       "set_id": 5500042,
@@ -83965,6 +83989,18 @@
       "market_price_usd": 11.21,
       "market_price_as_of": "2026-12-06",
       "total_listings": 78
+    },
+    {
+      "card_id": 35571,
+      "name": "Pokemon Breeder (Full Art)",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "73/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.21,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 112
     },
     {
       "card_id": 5857,
@@ -84301,18 +84337,6 @@
       "market_price_usd": 11.13,
       "market_price_as_of": "2026-11-14",
       "total_listings": 150
-    },
-    {
-      "card_id": 35543,
-      "name": "Plusle",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "33/73",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.13,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 174
     },
     {
       "card_id": 6320,
@@ -85659,18 +85683,6 @@
       "total_listings": 208
     },
     {
-      "card_id": 22690,
-      "name": "Mimikyu",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "58/145",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.75,
-      "market_price_as_of": "2026-10-24",
-      "total_listings": 137
-    },
-    {
       "card_id": 35212,
       "name": "Magikarp",
       "set_id": 5500053,
@@ -86007,6 +86019,18 @@
       "total_listings": 42
     },
     {
+      "card_id": 26818,
+      "name": "Nihilego GX",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "49/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.67,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 116
+    },
+    {
       "card_id": 13444,
       "name": "Flutter Mane (Master Ball Pattern)",
       "set_id": 5500017,
@@ -86283,6 +86307,18 @@
       "total_listings": 70
     },
     {
+      "card_id": 37489,
+      "name": "Charmander - 18a/147",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "018a/147",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 10.6,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 73
+    },
+    {
       "card_id": 784,
       "name": "Pidgeot - 2005 (Takashi Yoneda)",
       "set_id": 5500029,
@@ -86353,6 +86389,18 @@
       "market_price_usd": 10.58,
       "market_price_as_of": "2026-12-11",
       "total_listings": 9
+    },
+    {
+      "card_id": 22833,
+      "name": "Toxapex GX (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "154/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.58,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 27
     },
     {
       "card_id": 25760,
@@ -87399,6 +87447,18 @@
       "total_listings": 99
     },
     {
+      "card_id": 24608,
+      "name": "Kiawe (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "144/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.31,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 58
+    },
+    {
       "card_id": 30630,
       "name": "Zorua",
       "set_id": 5500115,
@@ -87469,18 +87529,6 @@
       "market_price_usd": 10.29,
       "market_price_as_of": "2026-12-10",
       "total_listings": 260
-    },
-    {
-      "card_id": 22833,
-      "name": "Toxapex GX (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "154/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.29,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 27
     },
     {
       "card_id": 16774,
@@ -88227,18 +88275,6 @@
       "total_listings": 49
     },
     {
-      "card_id": 24572,
-      "name": "Marshadow GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "137/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.1,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 81
-    },
-    {
       "card_id": 30486,
       "name": "Metagross (50)",
       "set_id": 5500196,
@@ -88285,18 +88321,6 @@
       "market_price_usd": 10.09,
       "market_price_as_of": "2026-11-04",
       "total_listings": 127
-    },
-    {
-      "card_id": 24608,
-      "name": "Kiawe (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "144/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.08,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 86
     },
     {
       "card_id": 5888,
@@ -88405,6 +88429,18 @@
       "market_price_usd": 10.04,
       "market_price_as_of": "2026-10-28",
       "total_listings": 176
+    },
+    {
+      "card_id": 37497,
+      "name": "Garbodor - 51a/145 (Cosmos Holo)",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "051a/145",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 10.04,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 10
     },
     {
       "card_id": 38072,
@@ -88729,6 +88765,18 @@
       "market_price_usd": 10.0,
       "market_price_as_of": "2026-11-14",
       "total_listings": 268
+    },
+    {
+      "card_id": 35543,
+      "name": "Plusle",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "33/73",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.0,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 316
     },
     {
       "card_id": 36225,
@@ -89655,18 +89703,6 @@
       "total_listings": 71
     },
     {
-      "card_id": 37494,
-      "name": "Kirlia - 92a/147",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "092a/147",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 9.82,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 49
-    },
-    {
       "card_id": 14786,
       "name": "Nidoqueen - SM160 (Prerelease)",
       "set_id": 5500076,
@@ -90543,6 +90579,18 @@
       "total_listings": 19
     },
     {
+      "card_id": 22783,
+      "name": "Tapu Lele GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "137/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.61,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 38
+    },
+    {
       "card_id": 19945,
       "name": "Chespin (Collector Chest)",
       "set_id": 5500177,
@@ -91033,18 +91081,6 @@
       "market_price_usd": 9.5,
       "market_price_as_of": "2026-11-04",
       "total_listings": 78
-    },
-    {
-      "card_id": 35584,
-      "name": "Entei GX (Full Art)",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "71/73",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.5,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 94
     },
     {
       "card_id": 6280,
@@ -91635,6 +91671,18 @@
       "total_listings": 75
     },
     {
+      "card_id": 37480,
+      "name": "Sightseer - 189a/214",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "189a/214",
+      "rarity": "Promo",
+      "printing": "Normal",
+      "market_price_usd": 9.39,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 42
+    },
+    {
       "card_id": 13418,
       "name": "Munkidori (Master Ball Pattern)",
       "set_id": 5500017,
@@ -92211,18 +92259,6 @@
       "total_listings": 122
     },
     {
-      "card_id": 22783,
-      "name": "Tapu Lele GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "137/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.27,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 60
-    },
-    {
       "card_id": 32688,
       "name": "Holon Energy WP",
       "set_id": 5500234,
@@ -92679,18 +92715,6 @@
       "total_listings": 158
     },
     {
-      "card_id": 37480,
-      "name": "Sightseer - 189a/214",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "189a/214",
-      "rarity": "Promo",
-      "printing": "Normal",
-      "market_price_usd": 9.16,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 35
-    },
-    {
       "card_id": 4217,
       "name": "Genesect (Cosmos Holo) (Best Buy Exclusive)",
       "set_id": 5500123,
@@ -93051,18 +93075,6 @@
       "total_listings": 89
     },
     {
-      "card_id": 37497,
-      "name": "Garbodor - 51a/145 (Cosmos Holo)",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "051a/145",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 9.09,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 8
-    },
-    {
       "card_id": 602,
       "name": "Radiant Greninja - 2024 (Jesse Parker)",
       "set_id": 5500029,
@@ -93265,18 +93277,6 @@
       "market_price_usd": 9.03,
       "market_price_as_of": "2026-11-28",
       "total_listings": 173
-    },
-    {
-      "card_id": 24519,
-      "name": "Darkrai GX",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "88/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.03,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 128
     },
     {
       "card_id": 30325,
@@ -94611,6 +94611,18 @@
       "total_listings": 108
     },
     {
+      "card_id": 24659,
+      "name": "Bodybuilding Dumbbells (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "161/147",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.79,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 74
+    },
+    {
       "card_id": 31086,
       "name": "Lumineon",
       "set_id": 5500046,
@@ -94885,18 +94897,6 @@
       "market_price_usd": 8.73,
       "market_price_as_of": "2026-11-26",
       "total_listings": 244
-    },
-    {
-      "card_id": 22677,
-      "name": "Goomy",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "94/145",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.73,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 308
     },
     {
       "card_id": 32351,
@@ -95355,6 +95355,18 @@
       "total_listings": 311
     },
     {
+      "card_id": 26910,
+      "name": "Buzzwole GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "104/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.64,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 65
+    },
+    {
       "card_id": 28668,
       "name": "Joltik",
       "set_id": 5500155,
@@ -95415,6 +95427,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 24519,
+      "name": "Darkrai GX",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "88/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.63,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 136
+    },
+    {
       "card_id": 28126,
       "name": "Solid Rage",
       "set_id": 5500232,
@@ -95461,6 +95485,18 @@
       "market_price_usd": 8.62,
       "market_price_as_of": "2026-12-04",
       "total_listings": 90
+    },
+    {
+      "card_id": 26879,
+      "name": "Counter Energy (Secret)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "122/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.62,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 67
     },
     {
       "card_id": 29375,
@@ -95617,6 +95653,18 @@
       "market_price_usd": 8.58,
       "market_price_as_of": "2026-10-31",
       "total_listings": 36
+    },
+    {
+      "card_id": 24616,
+      "name": "Sophocles (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "146/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.58,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 73
     },
     {
       "card_id": 29798,
@@ -95895,18 +95943,6 @@
       "total_listings": 800
     },
     {
-      "card_id": 26818,
-      "name": "Nihilego GX",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "49/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.52,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 113
-    },
-    {
       "card_id": 34531,
       "name": "Unown [F]",
       "set_id": 5500135,
@@ -96159,6 +96195,18 @@
       "total_listings": 391
     },
     {
+      "card_id": 24619,
+      "name": "Noivern GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "141/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.48,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 31
+    },
+    {
       "card_id": 15655,
       "name": "Quaxwell - 207/193",
       "set_id": 5500150,
@@ -96255,18 +96303,6 @@
       "total_listings": 370
     },
     {
-      "card_id": 24616,
-      "name": "Sophocles (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "146/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.46,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 65
-    },
-    {
       "card_id": 28487,
       "name": "Heatran (6)",
       "set_id": 5500113,
@@ -96277,6 +96313,18 @@
       "market_price_usd": 8.46,
       "market_price_as_of": "2026-11-06",
       "total_listings": 60
+    },
+    {
+      "card_id": 37509,
+      "name": "Tapu Koko - SM30a",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "SM30a",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 8.46,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 48
     },
     {
       "card_id": 1377,
@@ -96325,18 +96373,6 @@
       "market_price_usd": 8.45,
       "market_price_as_of": "2026-11-30",
       "total_listings": 679
-    },
-    {
-      "card_id": 26910,
-      "name": "Buzzwole GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "104/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.45,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 71
     },
     {
       "card_id": 28226,
@@ -96783,6 +96819,18 @@
       "total_listings": 92
     },
     {
+      "card_id": 37510,
+      "name": "Regigigas - 84a/111",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "084a/111",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 8.37,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 13
+    },
+    {
       "card_id": 16474,
       "name": "Wailmer",
       "set_id": 5500206,
@@ -97155,6 +97203,18 @@
       "total_listings": 209
     },
     {
+      "card_id": 35579,
+      "name": "Shining Volcanion",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "27/73",
+      "rarity": "Shiny Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.29,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 69
+    },
+    {
       "card_id": 38622,
       "name": "Scramble Energy",
       "set_id": 5500086,
@@ -97225,18 +97285,6 @@
       "market_price_usd": 8.27,
       "market_price_as_of": "2026-11-26",
       "total_listings": 109
-    },
-    {
-      "card_id": 24580,
-      "name": "Machamp GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "135/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.27,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 46
     },
     {
       "card_id": 29831,
@@ -97527,18 +97575,6 @@
       "total_listings": 38
     },
     {
-      "card_id": 37509,
-      "name": "Tapu Koko - SM30a",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "SM30a",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 8.22,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 40
-    },
-    {
       "card_id": 18952,
       "name": "Doctor (Full Art)",
       "set_id": 5500170,
@@ -97599,18 +97635,6 @@
       "total_listings": 21
     },
     {
-      "card_id": 24619,
-      "name": "Noivern GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "141/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.2,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 39
-    },
-    {
       "card_id": 27944,
       "name": "Golduck BREAK",
       "set_id": 5500188,
@@ -97657,6 +97681,18 @@
       "market_price_usd": 8.2,
       "market_price_as_of": "2026-12-02",
       "total_listings": 31
+    },
+    {
+      "card_id": 26888,
+      "name": "Guzzlord GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "105/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.19,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 49
     },
     {
       "card_id": 34870,
@@ -97885,18 +97921,6 @@
       "market_price_usd": 8.12,
       "market_price_as_of": "2026-12-05",
       "total_listings": 123
-    },
-    {
-      "card_id": 22779,
-      "name": "Enhanced Hammer (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "162/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.12,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 57
     },
     {
       "card_id": 28887,
@@ -98175,6 +98199,18 @@
       "total_listings": 238
     },
     {
+      "card_id": 37494,
+      "name": "Kirlia - 92a/147",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "092a/147",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 8.08,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 44
+    },
+    {
       "card_id": 21630,
       "name": "Regidrago VSTAR (Secret)",
       "set_id": 5500161,
@@ -98377,18 +98413,6 @@
       "market_price_usd": 8.02,
       "market_price_as_of": "2026-12-05",
       "total_listings": 65
-    },
-    {
-      "card_id": 26888,
-      "name": "Guzzlord GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "105/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 8.02,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 43
     },
     {
       "card_id": 29144,
@@ -98713,6 +98737,18 @@
       "market_price_usd": 7.99,
       "market_price_as_of": "2026-10-31",
       "total_listings": 12
+    },
+    {
+      "card_id": 24585,
+      "name": "Necrozma GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "134/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.99,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 54
     },
     {
       "card_id": 26197,
@@ -99121,18 +99157,6 @@
       "market_price_usd": 7.94,
       "market_price_as_of": "2026-10-31",
       "total_listings": 17
-    },
-    {
-      "card_id": 22691,
-      "name": "Alolan Ninetales GX",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "22/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.94,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 138
     },
     {
       "card_id": 6046,
@@ -99879,6 +99903,18 @@
       "total_listings": 23
     },
     {
+      "card_id": 22779,
+      "name": "Enhanced Hammer (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "162/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.8,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 62
+    },
+    {
       "card_id": 31496,
       "name": "Alcremie",
       "set_id": 5500042,
@@ -100239,6 +100275,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 22677,
+      "name": "Goomy",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "94/145",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.75,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 400
+    },
+    {
       "card_id": 28380,
       "name": "Unown (Y)",
       "set_id": 5500113,
@@ -100407,6 +100455,18 @@
       "total_listings": 2
     },
     {
+      "card_id": 22818,
+      "name": "Tapu Koko GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "135/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.71,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 54
+    },
+    {
       "card_id": 34540,
       "name": "Snubbull",
       "set_id": 5500135,
@@ -100525,18 +100585,6 @@
       "market_price_usd": 7.68,
       "market_price_as_of": "2026-10-28",
       "total_listings": 146
-    },
-    {
-      "card_id": 24585,
-      "name": "Necrozma GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "134/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.68,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 63
     },
     {
       "card_id": 100101490,
@@ -101667,18 +101715,6 @@
       "total_listings": 286
     },
     {
-      "card_id": 24500,
-      "name": "Pikachu",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "40/147",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.44,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 365
-    },
-    {
       "card_id": 19336,
       "name": "Pikachu",
       "set_id": 5500191,
@@ -102015,6 +102051,18 @@
       "total_listings": 115
     },
     {
+      "card_id": 22691,
+      "name": "Alolan Ninetales GX",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "22/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.39,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 127
+    },
+    {
       "card_id": 25232,
       "name": "Area Zero Underdepths - 174/142",
       "set_id": 5500045,
@@ -102061,18 +102109,6 @@
       "market_price_usd": 7.38,
       "market_price_as_of": "2026-12-10",
       "total_listings": 0
-    },
-    {
-      "card_id": 26879,
-      "name": "Counter Energy (Secret)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "122/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.38,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 83
     },
     {
       "card_id": 30312,
@@ -102133,6 +102169,18 @@
       "market_price_usd": 7.37,
       "market_price_as_of": "2026-11-16",
       "total_listings": 121
+    },
+    {
+      "card_id": 37486,
+      "name": "Tapu Lele GX - 60a/145",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "060a/145",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 7.37,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 40
     },
     {
       "card_id": 5851,
@@ -103047,18 +103095,6 @@
       "total_listings": 531
     },
     {
-      "card_id": 22758,
-      "name": "Aqua Patch (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "161/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.2,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 78
-    },
-    {
       "card_id": 32875,
       "name": "Mary",
       "set_id": 5500205,
@@ -103923,6 +103959,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 37478,
+      "name": "Entei GX - 10a/73",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "010a/073",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 7.04,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 48
+    },
+    {
       "card_id": 22924,
       "name": "Charizard V",
       "set_id": 5500201,
@@ -104451,18 +104499,6 @@
       "total_listings": 408
     },
     {
-      "card_id": 24659,
-      "name": "Bodybuilding Dumbbells (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "161/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.98,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 73
-    },
-    {
       "card_id": 31602,
       "name": "Drapion E4",
       "set_id": 5500173,
@@ -104509,18 +104545,6 @@
       "market_price_usd": 6.97,
       "market_price_as_of": "2026-12-10",
       "total_listings": 35
-    },
-    {
-      "card_id": 24528,
-      "name": "Gardevoir GX",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "93/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.97,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 139
     },
     {
       "card_id": 28485,
@@ -104653,18 +104677,6 @@
       "market_price_usd": 6.95,
       "market_price_as_of": "2026-12-08",
       "total_listings": 238
-    },
-    {
-      "card_id": 37486,
-      "name": "Tapu Lele GX - 60a/145",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "060a/145",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 6.95,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 40
     },
     {
       "card_id": 100018081,
@@ -105327,18 +105339,6 @@
       "total_listings": 88
     },
     {
-      "card_id": 26831,
-      "name": "Guzzlord GX",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "63/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.83,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 129
-    },
-    {
       "card_id": 29048,
       "name": "Hydreigon EX",
       "set_id": 5500095,
@@ -105759,18 +105759,6 @@
       "total_listings": 276
     },
     {
-      "card_id": 22693,
-      "name": "Tapu Lele GX",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "60/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.78,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 105
-    },
-    {
       "card_id": 35456,
       "name": "Team Magma Schemer",
       "set_id": 5500225,
@@ -105867,18 +105855,6 @@
       "total_listings": 47
     },
     {
-      "card_id": 37473,
-      "name": "Alolan Sandshrew - 19a/145",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "019a/145",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 6.77,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 46
-    },
-    {
       "card_id": 4075,
       "name": "Leafeon ex - 006/131 (Prismatic Evolutions Stamp)",
       "set_id": 5500123,
@@ -105903,18 +105879,6 @@
       "total_listings": 171
     },
     {
-      "card_id": 24555,
-      "name": "Ho-Oh GX",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "21/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.76,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 197
-    },
-    {
       "card_id": 28138,
       "name": "Protective Orb",
       "set_id": 5500232,
@@ -105937,18 +105901,6 @@
       "market_price_usd": 6.76,
       "market_price_as_of": "2026-11-04",
       "total_listings": 111
-    },
-    {
-      "card_id": 37478,
-      "name": "Entei GX - 10a/73",
-      "set_id": 5500060,
-      "set_name": "Alternate Art Promos",
-      "number": "010a/073",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 6.76,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 58
     },
     {
       "card_id": 4485,
@@ -106105,18 +106057,6 @@
       "market_price_usd": 6.73,
       "market_price_as_of": "2026-10-23",
       "total_listings": 28
-    },
-    {
-      "card_id": 22828,
-      "name": "Max Potion (Secret)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "164/145",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.73,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 53
     },
     {
       "card_id": 24162,
@@ -106635,6 +106575,18 @@
       "total_listings": 5
     },
     {
+      "card_id": 22758,
+      "name": "Aqua Patch (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "161/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.66,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 85
+    },
+    {
       "card_id": 23225,
       "name": "Cheryl (Full Art)",
       "set_id": 5500041,
@@ -107043,18 +106995,6 @@
       "total_listings": 98
     },
     {
-      "card_id": 35548,
-      "name": "Totodile",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "18/73",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.6,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 363
-    },
-    {
       "card_id": 100018070,
       "name": "Zacian V",
       "set_id": 5500238,
@@ -107235,18 +107175,6 @@
       "total_listings": 84
     },
     {
-      "card_id": 24505,
-      "name": "Marill",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "34/147",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.58,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 396
-    },
-    {
       "card_id": 31235,
       "name": "Kingdra",
       "set_id": 5500106,
@@ -107307,6 +107235,18 @@
       "total_listings": 200
     },
     {
+      "card_id": 22828,
+      "name": "Max Potion (Secret)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "164/145",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.57,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 48
+    },
+    {
       "card_id": 23020,
       "name": "Shaymin VSTAR (Secret)",
       "set_id": 5500201,
@@ -107341,6 +107281,18 @@
       "market_price_usd": 6.57,
       "market_price_as_of": "2026-11-20",
       "total_listings": 50
+    },
+    {
+      "card_id": 35548,
+      "name": "Totodile",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "18/73",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.57,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 425
     },
     {
       "card_id": 37011,
@@ -107595,6 +107547,18 @@
       "total_listings": 352
     },
     {
+      "card_id": 22689,
+      "name": "Wailord",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "30/145",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.52,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 251
+    },
+    {
       "card_id": 2299493,
       "name": "Gengar - 050/088 (Cosmos Holo)",
       "set_id": 5500103,
@@ -107725,18 +107689,6 @@
       "market_price_usd": 6.51,
       "market_price_as_of": "2026-12-02",
       "total_listings": 35
-    },
-    {
-      "card_id": 26906,
-      "name": "Alolan Exeggutor GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "107/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.5,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 67
     },
     {
       "card_id": 30428,
@@ -107919,6 +107871,18 @@
       "total_listings": 108
     },
     {
+      "card_id": 24555,
+      "name": "Ho-Oh GX",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "21/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.48,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 187
+    },
+    {
       "card_id": 38524,
       "name": "Tauros",
       "set_id": 5500044,
@@ -107965,18 +107929,6 @@
       "market_price_usd": 6.47,
       "market_price_as_of": "2026-12-06",
       "total_listings": 99
-    },
-    {
-      "card_id": 22689,
-      "name": "Wailord",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "30/145",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.47,
-      "market_price_as_of": "2026-10-24",
-      "total_listings": 192
     },
     {
       "card_id": 26971,
@@ -108783,6 +108735,18 @@
       "total_listings": 217
     },
     {
+      "card_id": 26831,
+      "name": "Guzzlord GX",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "63/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.35,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 114
+    },
+    {
       "card_id": 27283,
       "name": "Plusle",
       "set_id": 5500027,
@@ -108805,6 +108769,18 @@
       "market_price_usd": 6.34,
       "market_price_as_of": "2026-10-28",
       "total_listings": 186
+    },
+    {
+      "card_id": 26906,
+      "name": "Alolan Exeggutor GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "107/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.34,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 76
     },
     {
       "card_id": 29862,
@@ -108937,18 +108913,6 @@
       "market_price_usd": 6.32,
       "market_price_as_of": "2026-12-08",
       "total_listings": 49
-    },
-    {
-      "card_id": 24578,
-      "name": "Lycanroc GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "136/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.32,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 69
     },
     {
       "card_id": 26321,
@@ -109513,18 +109477,6 @@
       "market_price_usd": 6.23,
       "market_price_as_of": "2026-11-27",
       "total_listings": 286
-    },
-    {
-      "card_id": 22676,
-      "name": "Trubbish",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "50/145",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.23,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 262
     },
     {
       "card_id": 24932,
@@ -110331,6 +110283,18 @@
       "total_listings": 92
     },
     {
+      "card_id": 24500,
+      "name": "Pikachu",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "40/147",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.13,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 535
+    },
+    {
       "card_id": 27452,
       "name": "Breloom",
       "set_id": 5500063,
@@ -110439,18 +110403,6 @@
       "total_listings": 76
     },
     {
-      "card_id": 35579,
-      "name": "Shining Volcanion",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "27/73",
-      "rarity": "Shiny Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.12,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 98
-    },
-    {
       "card_id": 37889,
       "name": "Team Magma's Camerupt",
       "set_id": 5500187,
@@ -110485,6 +110437,18 @@
       "market_price_usd": 6.11,
       "market_price_as_of": "2026-10-28",
       "total_listings": 23
+    },
+    {
+      "card_id": 22676,
+      "name": "Trubbish",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "50/145",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.11,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 388
     },
     {
       "card_id": 25822,
@@ -110617,6 +110581,18 @@
       "market_price_usd": 6.1,
       "market_price_as_of": "2026-12-02",
       "total_listings": 111
+    },
+    {
+      "card_id": 24528,
+      "name": "Gardevoir GX",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "93/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.1,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 139
     },
     {
       "card_id": 27553,
@@ -111087,18 +111063,6 @@
       "total_listings": 458
     },
     {
-      "card_id": 26817,
-      "name": "Wigglytuff",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "72/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.05,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 132
-    },
-    {
       "card_id": 26904,
       "name": "Counter Catcher (Secret)",
       "set_id": 5500043,
@@ -111205,18 +111169,6 @@
       "market_price_usd": 6.04,
       "market_price_as_of": "2026-12-10",
       "total_listings": 53
-    },
-    {
-      "card_id": 22818,
-      "name": "Tapu Koko GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "135/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.04,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 68
     },
     {
       "card_id": 23416,
@@ -111337,6 +111289,18 @@
       "market_price_usd": 6.02,
       "market_price_as_of": "2026-12-05",
       "total_listings": 92
+    },
+    {
+      "card_id": 26817,
+      "name": "Wigglytuff",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "72/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.02,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 184
     },
     {
       "card_id": 38162,
@@ -112011,6 +111975,18 @@
       "total_listings": 70
     },
     {
+      "card_id": 22766,
+      "name": "Kommo-o GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "141/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.95,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 73
+    },
+    {
       "card_id": 25651,
       "name": "Blaziken",
       "set_id": 5500118,
@@ -112179,18 +112155,6 @@
       "total_listings": 198
     },
     {
-      "card_id": 26875,
-      "name": "Silvally GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "108/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.93,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 57
-    },
-    {
       "card_id": 14942,
       "name": "Grass Energy (Secret)",
       "set_id": 5500208,
@@ -112237,6 +112201,18 @@
       "market_price_usd": 5.92,
       "market_price_as_of": "2026-12-10",
       "total_listings": 134
+    },
+    {
+      "card_id": 24505,
+      "name": "Marill",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "34/147",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.92,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 561
     },
     {
       "card_id": 31411,
@@ -112419,16 +112395,16 @@
       "total_listings": 2
     },
     {
-      "card_id": 24652,
-      "name": "Alolan Muk GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "138/147",
-      "rarity": "Ultra Rare",
+      "card_id": 37473,
+      "name": "Alolan Sandshrew - 19a/145",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "019a/145",
+      "rarity": "Promo",
       "printing": "Holofoil",
       "market_price_usd": 5.9,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 64
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 23
     },
     {
       "card_id": 100018049,
@@ -112659,6 +112635,18 @@
       "total_listings": 288
     },
     {
+      "card_id": 26867,
+      "name": "Kartana GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "106/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.87,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 71
+    },
+    {
       "card_id": 28426,
       "name": "Hitmonlee",
       "set_id": 5500113,
@@ -112717,6 +112705,18 @@
       "market_price_usd": 5.87,
       "market_price_as_of": "2026-12-08",
       "total_listings": 575
+    },
+    {
+      "card_id": 37504,
+      "name": "Altaria - 40a/70",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "040a/070",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.87,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 30
     },
     {
       "card_id": 16011,
@@ -112827,6 +112827,18 @@
       "total_listings": 91
     },
     {
+      "card_id": 22693,
+      "name": "Tapu Lele GX",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "60/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.85,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 118
+    },
+    {
       "card_id": 22925,
       "name": "Arceus VSTAR",
       "set_id": 5500201,
@@ -112873,6 +112885,18 @@
       "market_price_usd": 5.84,
       "market_price_as_of": "2026-12-08",
       "total_listings": 247
+    },
+    {
+      "card_id": 26875,
+      "name": "Silvally GX (Full Art)",
+      "set_id": 5500043,
+      "set_name": "SM - Crimson Invasion",
+      "number": "108/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.84,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 62
     },
     {
       "card_id": 36430,
@@ -113065,18 +113089,6 @@
       "market_price_usd": 5.81,
       "market_price_as_of": "2026-12-09",
       "total_listings": 24
-    },
-    {
-      "card_id": 22766,
-      "name": "Kommo-o GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "141/145",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.81,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 81
     },
     {
       "card_id": 28490,
@@ -113353,6 +113365,18 @@
       "market_price_usd": 5.79,
       "market_price_as_of": "2026-12-04",
       "total_listings": 123
+    },
+    {
+      "card_id": 24612,
+      "name": "Salazzle GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "132/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.79,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 58
     },
     {
       "card_id": 27492,
@@ -113703,6 +113727,18 @@
       "total_listings": 109
     },
     {
+      "card_id": 24578,
+      "name": "Lycanroc GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "136/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.75,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 50
+    },
+    {
       "card_id": 29473,
       "name": "Blaine's Quiz #2",
       "set_id": 5500085,
@@ -113979,18 +114015,6 @@
       "total_listings": 89
     },
     {
-      "card_id": 24637,
-      "name": "Tapu Fini GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "133/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.72,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 56
-    },
-    {
       "card_id": 30774,
       "name": "Emolga",
       "set_id": 5500184,
@@ -114219,18 +114243,6 @@
       "total_listings": 198
     },
     {
-      "card_id": 26867,
-      "name": "Kartana GX (Full Art)",
-      "set_id": 5500043,
-      "set_name": "SM - Crimson Invasion",
-      "number": "106/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.7,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 58
-    },
-    {
       "card_id": 6650,
       "name": "Volkner's Philosophy - 98/111 (Player Reward)",
       "set_id": 5500087,
@@ -114421,6 +114433,18 @@
       "market_price_usd": 5.68,
       "market_price_as_of": "2026-12-10",
       "total_listings": 105
+    },
+    {
+      "card_id": 24637,
+      "name": "Tapu Fini GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "133/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.68,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 53
     },
     {
       "card_id": 25787,
@@ -114745,6 +114769,18 @@
       "market_price_usd": 5.65,
       "market_price_as_of": "2026-12-02",
       "total_listings": 33
+    },
+    {
+      "card_id": 35552,
+      "name": "Raichu GX",
+      "set_id": 5500058,
+      "set_name": "Shining Legends",
+      "number": "29/73",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.65,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 148
     },
     {
       "card_id": 19672,
@@ -115897,6 +115933,18 @@
       "market_price_usd": 5.53,
       "market_price_as_of": "2026-12-04",
       "total_listings": 110
+    },
+    {
+      "card_id": 24652,
+      "name": "Alolan Muk GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "138/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.53,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 76
     },
     {
       "card_id": 32846,
@@ -118095,6 +118143,18 @@
       "total_listings": 79
     },
     {
+      "card_id": 22754,
+      "name": "Lycanroc GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "138/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.31,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 56
+    },
+    {
       "card_id": 35461,
       "name": "Team Aqua's Chinchou",
       "set_id": 5500225,
@@ -118743,6 +118803,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 22821,
+      "name": "Wishiwashi GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "133/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.25,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 68
+    },
+    {
       "card_id": 22988,
       "name": "Cynthia's Ambition (Secret)",
       "set_id": 5500201,
@@ -118945,18 +119017,6 @@
       "market_price_usd": 5.23,
       "market_price_as_of": "2026-11-08",
       "total_listings": 233
-    },
-    {
-      "card_id": 35552,
-      "name": "Raichu GX",
-      "set_id": 5500058,
-      "set_name": "Shining Legends",
-      "number": "29/73",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.23,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 140
     },
     {
       "card_id": 36195,
@@ -119199,18 +119259,6 @@
       "total_listings": 130
     },
     {
-      "card_id": 24639,
-      "name": "Choice Band (Secret)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "162/147",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.2,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 101
-    },
-    {
       "card_id": 31531,
       "name": "Rapidash E4",
       "set_id": 5500173,
@@ -119451,6 +119499,18 @@
       "total_listings": 453
     },
     {
+      "card_id": 22793,
+      "name": "Toxapex GX (Full Art)",
+      "set_id": 5500036,
+      "set_name": "SM - Guardians Rising",
+      "number": "136/145",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.17,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 67
+    },
+    {
       "card_id": 23440,
       "name": "Mega Gardevoir ex - 159/132",
       "set_id": 5500179,
@@ -119667,16 +119727,16 @@
       "total_listings": 84
     },
     {
-      "card_id": 22754,
-      "name": "Lycanroc GX (Full Art)",
-      "set_id": 5500036,
-      "set_name": "SM - Guardians Rising",
-      "number": "138/145",
-      "rarity": "Ultra Rare",
+      "card_id": 24639,
+      "name": "Choice Band (Secret)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "162/147",
+      "rarity": "Secret Rare",
       "printing": "Holofoil",
       "market_price_usd": 5.15,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 53
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 104
     },
     {
       "card_id": 29180,
@@ -120231,6 +120291,18 @@
       "total_listings": 435
     },
     {
+      "card_id": 24600,
+      "name": "Golisopod GX (Full Art)",
+      "set_id": 5500119,
+      "set_name": "SM - Burning Shadows",
+      "number": "129/147",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.11,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 74
+    },
+    {
       "card_id": 27959,
       "name": "Togekiss EX",
       "set_id": 5500188,
@@ -120289,6 +120361,18 @@
       "market_price_usd": 5.11,
       "market_price_as_of": "2026-11-10",
       "total_listings": 132
+    },
+    {
+      "card_id": 37502,
+      "name": "Tapu Fini GX - 39a/147",
+      "set_id": 5500060,
+      "set_name": "Alternate Art Promos",
+      "number": "039a/147",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.11,
+      "market_price_as_of": "2026-12-12",
+      "total_listings": 34
     },
     {
       "card_id": 5716,
@@ -120577,18 +120661,6 @@
       "market_price_usd": 5.08,
       "market_price_as_of": "2026-12-10",
       "total_listings": 196
-    },
-    {
-      "card_id": 24612,
-      "name": "Salazzle GX (Full Art)",
-      "set_id": 5500119,
-      "set_name": "SM - Burning Shadows",
-      "number": "132/147",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.08,
-      "market_price_as_of": "2026-10-25",
-      "total_listings": 71
     },
     {
       "card_id": 28808,
