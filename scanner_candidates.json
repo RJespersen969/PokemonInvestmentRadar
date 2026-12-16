@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-15T03:57:25.754004+00:00",
+  "generated_at": "2026-12-16T03:03:25.693554+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 104,
+  "next_set_index": 109,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 13,
-  "total_candidates": 10196,
-  "cards_with_price_history": 28635,
+  "api_calls": 9,
+  "total_candidates": 10201,
+  "cards_with_price_history": 28640,
   "candidates": [
     {
       "card_id": 20118,
@@ -759,18 +759,6 @@
       "total_listings": 80
     },
     {
-      "card_id": 38065,
-      "name": "Sylveon EX (Full Art)",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC32/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 193.85,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 110
-    },
-    {
       "card_id": 36016,
       "name": "Banette ex",
       "set_id": 5500223,
@@ -951,6 +939,18 @@
       "total_listings": 7
     },
     {
+      "card_id": 38065,
+      "name": "Sylveon EX (Full Art)",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC32/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 190.34,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 112
+    },
+    {
       "card_id": 28175,
       "name": "Scizor ex",
       "set_id": 5500232,
@@ -1081,18 +1081,6 @@
       "market_price_usd": 188.88,
       "market_price_as_of": "2026-11-14",
       "total_listings": 10
-    },
-    {
-      "card_id": 38067,
-      "name": "Flareon EX (Full Art)",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC28/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 188.64,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 124
     },
     {
       "card_id": 16717,
@@ -1513,6 +1501,18 @@
       "market_price_usd": 180.97,
       "market_price_as_of": "2026-11-10",
       "total_listings": 13
+    },
+    {
+      "card_id": 38067,
+      "name": "Flareon EX (Full Art)",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC28/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 180.5,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 149
     },
     {
       "card_id": 27884,
@@ -3411,18 +3411,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 32141,
-      "name": "M Charizard EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "12/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 158.8,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 119
-    },
-    {
       "card_id": 26511,
       "name": "Magikarp",
       "set_id": 5500166,
@@ -3985,18 +3973,6 @@
       "market_price_usd": 150.72,
       "market_price_as_of": "2026-11-22",
       "total_listings": 9
-    },
-    {
-      "card_id": 38055,
-      "name": "Pikachu (Full Art)",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC29/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 150.5,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 115
     },
     {
       "card_id": 33435,
@@ -4671,16 +4647,16 @@
       "total_listings": 148
     },
     {
-      "card_id": 23697,
-      "name": "M Mewtwo EX (160 Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "160/162",
+      "card_id": 32141,
+      "name": "M Charizard EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "12/83",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 147.04,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 104
+      "market_price_usd": 147.03,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 141
     },
     {
       "card_id": 25914,
@@ -5655,6 +5631,18 @@
       "total_listings": 32
     },
     {
+      "card_id": 23697,
+      "name": "M Mewtwo EX (160 Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "160/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 139.04,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 111
+    },
+    {
       "card_id": 22359,
       "name": "Magikarp & Wailord GX (Full Art)",
       "set_id": 5500079,
@@ -5917,6 +5905,18 @@
       "market_price_usd": 135.6,
       "market_price_as_of": "2026-11-18",
       "total_listings": 141
+    },
+    {
+      "card_id": 23699,
+      "name": "M Mewtwo EX (159 Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "159/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 135.53,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 104
     },
     {
       "card_id": 17252,
@@ -6219,18 +6219,6 @@
       "total_listings": 92
     },
     {
-      "card_id": 23699,
-      "name": "M Mewtwo EX (159 Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "159/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 132.78,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 106
-    },
-    {
       "card_id": 33952,
       "name": "Mudkip",
       "set_id": 5500222,
@@ -6289,6 +6277,18 @@
       "market_price_usd": 132.24,
       "market_price_as_of": "2026-11-16",
       "total_listings": 20
+    },
+    {
+      "card_id": 38055,
+      "name": "Pikachu (Full Art)",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC29/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 131.73,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 154
     },
     {
       "card_id": 4994,
@@ -6514,9 +6514,9 @@
       "number": "115/122",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 129.77,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 92
+      "market_price_usd": 129.75,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 106
     },
     {
       "card_id": 33621,
@@ -7465,6 +7465,18 @@
       "market_price_usd": 122.74,
       "market_price_as_of": "2026-11-18",
       "total_listings": 92
+    },
+    {
+      "card_id": 38802,
+      "name": "Torchic - 3/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "003/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 122.68,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 30
     },
     {
       "card_id": 16692,
@@ -9687,18 +9699,6 @@
       "total_listings": 189
     },
     {
-      "card_id": 38042,
-      "name": "M Gardevoir EX (Full Art)",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC31/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 106.99,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 124
-    },
-    {
       "card_id": 36751,
       "name": "Origin Forme Dialga VSTAR (Secret)",
       "set_id": 5500218,
@@ -9781,18 +9781,6 @@
       "market_price_usd": 106.27,
       "market_price_as_of": "2026-11-19",
       "total_listings": 34
-    },
-    {
-      "card_id": 38049,
-      "name": "Gardevoir EX (Full Art)",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC30/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 106.18,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 123
     },
     {
       "card_id": 30610,
@@ -10359,6 +10347,18 @@
       "total_listings": 88
     },
     {
+      "card_id": 38042,
+      "name": "M Gardevoir EX (Full Art)",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC31/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 102.73,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 146
+    },
+    {
       "card_id": 28679,
       "name": "Snorlax (Team Plasma)",
       "set_id": 5500155,
@@ -10573,6 +10573,18 @@
       "market_price_usd": 101.29,
       "market_price_as_of": "2026-12-15",
       "total_listings": 7
+    },
+    {
+      "card_id": 38061,
+      "name": "Sylveon EX",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC21/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 101.19,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 91
     },
     {
       "card_id": 28489,
@@ -12063,6 +12075,18 @@
       "total_listings": 149
     },
     {
+      "card_id": 38049,
+      "name": "Gardevoir EX (Full Art)",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC30/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 96.42,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 148
+    },
+    {
       "card_id": 29907,
       "name": "Erika's Clefable",
       "set_id": 5500157,
@@ -12085,18 +12109,6 @@
       "market_price_usd": 96.39,
       "market_price_as_of": "2026-11-16",
       "total_listings": 12
-    },
-    {
-      "card_id": 38061,
-      "name": "Sylveon EX",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC21/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 96.37,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 81
     },
     {
       "card_id": 31751,
@@ -13107,18 +13119,6 @@
       "total_listings": 60
     },
     {
-      "card_id": 23704,
-      "name": "Mewtwo EX (158 Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "158/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 90.85,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 44
-    },
-    {
       "card_id": 33439,
       "name": "Nidoran M",
       "set_id": 5500062,
@@ -13899,18 +13899,6 @@
       "total_listings": 75
     },
     {
-      "card_id": 38043,
-      "name": "Flareon EX",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC6/RC32",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 87.84,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 126
-    },
-    {
       "card_id": 5984,
       "name": "Mimikyu ex - 004",
       "set_id": 5500194,
@@ -14043,6 +14031,18 @@
       "total_listings": 137
     },
     {
+      "card_id": 38043,
+      "name": "Flareon EX",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC6/RC32",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 86.68,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 114
+    },
+    {
       "card_id": 33236,
       "name": "Latias (Delta Species)",
       "set_id": 5500220,
@@ -14161,6 +14161,18 @@
       "market_price_usd": 86.3,
       "market_price_as_of": "2026-11-20",
       "total_listings": 229
+    },
+    {
+      "card_id": 23716,
+      "name": "Mewtwo EX (157 Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "157/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 86.25,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 49
     },
     {
       "card_id": 33437,
@@ -14319,6 +14331,18 @@
       "total_listings": 53
     },
     {
+      "card_id": 23704,
+      "name": "Mewtwo EX (158 Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "158/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 85.61,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 57
+    },
+    {
       "card_id": 38324,
       "name": "Rayquaza",
       "set_id": 5500080,
@@ -14365,6 +14389,18 @@
       "market_price_usd": 85.39,
       "market_price_as_of": "2026-12-11",
       "total_listings": 33
+    },
+    {
+      "card_id": 27997,
+      "name": "Espeon EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "117/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 85.39,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 65
     },
     {
       "card_id": 34724,
@@ -14859,6 +14895,18 @@
       "total_listings": 9
     },
     {
+      "card_id": 27991,
+      "name": "Ho-Oh EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "121/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 83.06,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 69
+    },
+    {
       "card_id": 33944,
       "name": "Claydol ex",
       "set_id": 5500229,
@@ -14943,6 +14991,18 @@
       "total_listings": 23
     },
     {
+      "card_id": 27989,
+      "name": "Gyarados EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "114/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 82.79,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 61
+    },
+    {
       "card_id": 903,
       "name": "Rayquaza & Deoxys Legend (90) - 2011 (David Cohen)",
       "set_id": 5500029,
@@ -14977,18 +15037,6 @@
       "market_price_usd": 82.5,
       "market_price_as_of": "2026-11-12",
       "total_listings": 49
-    },
-    {
-      "card_id": 23716,
-      "name": "Mewtwo EX (157 Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "157/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.44,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 40
     },
     {
       "card_id": 14195,
@@ -15433,18 +15481,6 @@
       "market_price_usd": 80.83,
       "market_price_as_of": "2026-11-13",
       "total_listings": 58
-    },
-    {
-      "card_id": 38802,
-      "name": "Torchic - 3/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "003/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 80.69,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 39
     },
     {
       "card_id": 26570,
@@ -16167,18 +16203,6 @@
       "total_listings": 23
     },
     {
-      "card_id": 27989,
-      "name": "Gyarados EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "114/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 79.3,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 68
-    },
-    {
       "card_id": 33821,
       "name": "Electrode",
       "set_id": 5500007,
@@ -16453,18 +16477,6 @@
       "market_price_usd": 78.12,
       "market_price_as_of": "2026-10-31",
       "total_listings": 146
-    },
-    {
-      "card_id": 27997,
-      "name": "Espeon EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "117/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 78.09,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 64
     },
     {
       "card_id": 28146,
@@ -18411,6 +18423,18 @@
       "total_listings": 59
     },
     {
+      "card_id": 27970,
+      "name": "Darkrai EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "118/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 71.19,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 51
+    },
+    {
       "card_id": 35393,
       "name": "Shedinja",
       "set_id": 5500224,
@@ -20187,18 +20211,6 @@
       "total_listings": 135
     },
     {
-      "card_id": 27970,
-      "name": "Darkrai EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "118/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 65.73,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 55
-    },
-    {
       "card_id": 29016,
       "name": "Latios EX (101 Full Art)",
       "set_id": 5500095,
@@ -20209,6 +20221,18 @@
       "market_price_usd": 65.71,
       "market_price_as_of": "2026-10-29",
       "total_listings": 65
+    },
+    {
+      "card_id": 23613,
+      "name": "Gengar",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "60/162",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 65.7,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 103
     },
     {
       "card_id": 30553,
@@ -21183,18 +21207,6 @@
       "total_listings": 18
     },
     {
-      "card_id": 27911,
-      "name": "All-Night Party",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "96/122",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 63.47,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 284
-    },
-    {
       "card_id": 2162722,
       "name": "30th Celebration Classic Collection Pack",
       "set_id": 5500219,
@@ -21349,18 +21361,6 @@
       "market_price_usd": 63.05,
       "market_price_as_of": "2026-11-27",
       "total_listings": 113
-    },
-    {
-      "card_id": 23613,
-      "name": "Gengar",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "60/162",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 62.99,
-      "market_price_as_of": "2026-10-27",
-      "total_listings": 105
     },
     {
       "card_id": 33237,
@@ -22167,18 +22167,6 @@
       "total_listings": 13
     },
     {
-      "card_id": 27991,
-      "name": "Ho-Oh EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "121/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 60.73,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 45
-    },
-    {
       "card_id": 30021,
       "name": "Raichu",
       "set_id": 5500006,
@@ -22417,6 +22405,18 @@
       "market_price_usd": 60.35,
       "market_price_as_of": "2026-12-10",
       "total_listings": 25
+    },
+    {
+      "card_id": 23713,
+      "name": "M Houndoom EX (Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "154/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 60.26,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 112
     },
     {
       "card_id": 14602,
@@ -23187,6 +23187,18 @@
       "total_listings": 32
     },
     {
+      "card_id": 32115,
+      "name": "Gengar",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "35/83",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 58.82,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 74
+    },
+    {
       "card_id": 31542,
       "name": "Jirachi",
       "set_id": 5500173,
@@ -23257,6 +23269,18 @@
       "market_price_usd": 58.65,
       "market_price_as_of": "2026-12-08",
       "total_listings": 64
+    },
+    {
+      "card_id": 32152,
+      "name": "Zapdos",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "29/83",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 58.63,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 91
     },
     {
       "card_id": 28102,
@@ -24051,30 +24075,6 @@
       "total_listings": 72
     },
     {
-      "card_id": 23713,
-      "name": "M Houndoom EX (Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "154/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 56.92,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 105
-    },
-    {
-      "card_id": 32115,
-      "name": "Gengar",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "35/83",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 56.78,
-      "market_price_as_of": "2026-10-27",
-      "total_listings": 57
-    },
-    {
       "card_id": 14196,
       "name": "Donphan - SWSH067 (Prerelease) [Staff]",
       "set_id": 5500149,
@@ -24265,6 +24265,18 @@
       "market_price_usd": 56.19,
       "market_price_as_of": "2026-11-10",
       "total_listings": 30
+    },
+    {
+      "card_id": 27911,
+      "name": "All-Night Party",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "96/122",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 56.14,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 363
     },
     {
       "card_id": 33512,
@@ -25503,18 +25515,6 @@
       "total_listings": 17
     },
     {
-      "card_id": 32152,
-      "name": "Zapdos",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "29/83",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 53.56,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 83
-    },
-    {
       "card_id": 14461,
       "name": "Keldeo ex - 167/086",
       "set_id": 5500153,
@@ -26283,18 +26283,6 @@
       "total_listings": 29
     },
     {
-      "card_id": 27966,
-      "name": "M Gyarados EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "27/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.98,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 95
-    },
-    {
       "card_id": 36301,
       "name": "White Kyurem GX (Secret)",
       "set_id": 5500049,
@@ -26415,6 +26403,18 @@
       "total_listings": 26
     },
     {
+      "card_id": 27966,
+      "name": "M Gyarados EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "27/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 51.67,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 86
+    },
+    {
       "card_id": 19832,
       "name": "Genesect GX (Secret)",
       "set_id": 5500141,
@@ -26533,18 +26533,6 @@
       "market_price_usd": 51.57,
       "market_price_as_of": "2026-12-10",
       "total_listings": 11
-    },
-    {
-      "card_id": 27976,
-      "name": "Skyla",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "122/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 51.52,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 94
     },
     {
       "card_id": 14736,
@@ -27663,6 +27651,18 @@
       "total_listings": 27
     },
     {
+      "card_id": 27976,
+      "name": "Skyla",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "122/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 49.61,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 103
+    },
+    {
       "card_id": 14031,
       "name": "Flareon VMAX - SWSH180",
       "set_id": 5500149,
@@ -28503,6 +28503,18 @@
       "total_listings": 22
     },
     {
+      "card_id": 27986,
+      "name": "M Scizor EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "120/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 48.58,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 76
+    },
+    {
       "card_id": 37503,
       "name": "M Sharpedo EX - XY200a",
       "set_id": 5500060,
@@ -28609,6 +28621,18 @@
       "market_price_usd": 48.33,
       "market_price_as_of": "2026-11-16",
       "total_listings": 66
+    },
+    {
+      "card_id": 32174,
+      "name": "Articuno",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "25/83",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 48.33,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 96
     },
     {
       "card_id": 100008289,
@@ -28765,18 +28789,6 @@
       "market_price_usd": 47.99,
       "market_price_as_of": "2026-11-16",
       "total_listings": 23
-    },
-    {
-      "card_id": 27986,
-      "name": "M Scizor EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "120/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 47.99,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 74
     },
     {
       "card_id": 28195,
@@ -29067,6 +29079,18 @@
       "total_listings": 105
     },
     {
+      "card_id": 38040,
+      "name": "Charizard",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC5/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 47.55,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 171
+    },
+    {
       "card_id": 5846,
       "name": "Charizard - 025/185",
       "set_id": 5500194,
@@ -29137,6 +29161,18 @@
       "market_price_usd": 47.5,
       "market_price_as_of": "2026-12-15",
       "total_listings": 2
+    },
+    {
+      "card_id": 38798,
+      "name": "Pikachu - 6/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "006/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 47.49,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 75
     },
     {
       "card_id": 32028,
@@ -29941,18 +29977,6 @@
       "market_price_usd": 46.11,
       "market_price_as_of": "2026-11-25",
       "total_listings": 118
-    },
-    {
-      "card_id": 38040,
-      "name": "Charizard",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC5/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 46.11,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 187
     },
     {
       "card_id": 14743,
@@ -31515,6 +31539,18 @@
       "total_listings": 82
     },
     {
+      "card_id": 23661,
+      "name": "M Mewtwo EX (63)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "63/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.8,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 124
+    },
+    {
       "card_id": 26961,
       "name": "Squirtle",
       "set_id": 5500140,
@@ -31767,6 +31803,30 @@
       "total_listings": 58
     },
     {
+      "card_id": 38805,
+      "name": "Mudkip - 5/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "005/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 43.49,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 36
+    },
+    {
+      "card_id": 32134,
+      "name": "Leafeon EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "10/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.47,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 61
+    },
+    {
       "card_id": 38735,
       "name": "Hitmonchan - 2",
       "set_id": 5500186,
@@ -31947,18 +32007,6 @@
       "total_listings": 168
     },
     {
-      "card_id": 38805,
-      "name": "Mudkip - 5/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "005/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 43.23,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 32
-    },
-    {
       "card_id": 18461,
       "name": "Koraidon - 014 (Pokemon Center Exclusive)",
       "set_id": 5500070,
@@ -32053,18 +32101,6 @@
       "market_price_usd": 43.11,
       "market_price_as_of": "2026-11-30",
       "total_listings": 185
-    },
-    {
-      "card_id": 32134,
-      "name": "Leafeon EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "10/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 43.09,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 64
     },
     {
       "card_id": 15949,
@@ -32425,18 +32461,6 @@
       "market_price_usd": 42.67,
       "market_price_as_of": "2026-12-09",
       "total_listings": 64
-    },
-    {
-      "card_id": 23661,
-      "name": "M Mewtwo EX (63)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "63/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 42.65,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 118
     },
     {
       "card_id": 24298,
@@ -33255,18 +33279,6 @@
       "total_listings": 48
     },
     {
-      "card_id": 38798,
-      "name": "Pikachu - 6/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "006/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 41.52,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 65
-    },
-    {
       "card_id": 35120,
       "name": "Dusclops",
       "set_id": 5500235,
@@ -33913,18 +33925,6 @@
       "market_price_usd": 40.65,
       "market_price_as_of": "2026-11-12",
       "total_listings": 14
-    },
-    {
-      "card_id": 32174,
-      "name": "Articuno",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "25/83",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 40.65,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 89
     },
     {
       "card_id": 14414,
@@ -35643,6 +35643,18 @@
       "total_listings": 59
     },
     {
+      "card_id": 23684,
+      "name": "Houndoom EX (Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "153/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 39.03,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 59
+    },
+    {
       "card_id": 33301,
       "name": "Onix",
       "set_id": 5500226,
@@ -35989,18 +36001,6 @@
       "market_price_usd": 38.66,
       "market_price_as_of": "2026-11-12",
       "total_listings": 140
-    },
-    {
-      "card_id": 23660,
-      "name": "M Mewtwo EX (64)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "64/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.64,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 133
     },
     {
       "card_id": 28171,
@@ -36531,6 +36531,18 @@
       "total_listings": 154
     },
     {
+      "card_id": 23660,
+      "name": "M Mewtwo EX (64)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "64/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 38.09,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 128
+    },
+    {
       "card_id": 32717,
       "name": "Venusaur",
       "set_id": 5500204,
@@ -36699,6 +36711,18 @@
       "total_listings": 44
     },
     {
+      "card_id": 23646,
+      "name": "Raichu BREAK",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "50/162",
+      "rarity": "Rare BREAK",
+      "printing": "Holofoil",
+      "market_price_usd": 37.9,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 94
+    },
+    {
       "card_id": 31590,
       "name": "Fan Rotom",
       "set_id": 5500173,
@@ -36721,18 +36745,6 @@
       "market_price_usd": 37.89,
       "market_price_as_of": "2026-12-10",
       "total_listings": 10
-    },
-    {
-      "card_id": 23684,
-      "name": "Houndoom EX (Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "153/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 37.88,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 62
     },
     {
       "card_id": 26319,
@@ -37767,18 +37779,6 @@
       "total_listings": 98
     },
     {
-      "card_id": 23686,
-      "name": "Brigette (Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "161/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 36.78,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 130
-    },
-    {
       "card_id": 30019,
       "name": "Ninetales",
       "set_id": 5500006,
@@ -38235,18 +38235,6 @@
       "total_listings": 286
     },
     {
-      "card_id": 23646,
-      "name": "Raichu BREAK",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "50/162",
-      "rarity": "Rare BREAK",
-      "printing": "Holofoil",
-      "market_price_usd": 36.37,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 91
-    },
-    {
       "card_id": 19878,
       "name": "Charizard EX - XY17",
       "set_id": 5500177,
@@ -38425,6 +38413,18 @@
       "market_price_usd": 36.18,
       "market_price_as_of": "2026-12-13",
       "total_listings": 16
+    },
+    {
+      "card_id": 23686,
+      "name": "Brigette (Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "161/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 36.17,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 160
     },
     {
       "card_id": 35981,
@@ -38929,18 +38929,6 @@
       "market_price_usd": 35.64,
       "market_price_as_of": "2026-11-06",
       "total_listings": 21
-    },
-    {
-      "card_id": 27927,
-      "name": "Greninja BREAK",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "41/122",
-      "rarity": "Rare BREAK",
-      "printing": "Holofoil",
-      "market_price_usd": 35.62,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 137
     },
     {
       "card_id": 25962,
@@ -40119,6 +40107,18 @@
       "total_listings": 150
     },
     {
+      "card_id": 32165,
+      "name": "Jolteon EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "28/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 34.64,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 75
+    },
+    {
       "card_id": 18254,
       "name": "Mewtwo - 052",
       "set_id": 5500070,
@@ -40921,18 +40921,6 @@
       "market_price_usd": 33.83,
       "market_price_as_of": "2026-11-19",
       "total_listings": 38
-    },
-    {
-      "card_id": 32165,
-      "name": "Jolteon EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "28/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 33.81,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 93
     },
     {
       "card_id": 15927,
@@ -43035,6 +43023,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 27919,
+      "name": "Hypno",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "51/122",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 31.69,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 224
+    },
+    {
       "card_id": 32622,
       "name": "Kakuna",
       "set_id": 5500234,
@@ -43215,6 +43215,18 @@
       "total_listings": 103
     },
     {
+      "card_id": 27952,
+      "name": "Espeon EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "52/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.58,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 55
+    },
+    {
       "card_id": 28674,
       "name": "Zapdos EX (Team Plasma)",
       "set_id": 5500155,
@@ -43249,6 +43261,18 @@
       "market_price_usd": 31.54,
       "market_price_as_of": "2026-12-08",
       "total_listings": 75
+    },
+    {
+      "card_id": 32150,
+      "name": "M Blastoise EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "18/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.54,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 93
     },
     {
       "card_id": 35111,
@@ -43959,6 +43983,18 @@
       "total_listings": 31
     },
     {
+      "card_id": 32138,
+      "name": "Vaporeon EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "24/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.77,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 77
+    },
+    {
       "card_id": 38624,
       "name": "Combusken",
       "set_id": 5500086,
@@ -44139,18 +44175,6 @@
       "total_listings": 68
     },
     {
-      "card_id": 32150,
-      "name": "M Blastoise EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "18/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.57,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 124
-    },
-    {
       "card_id": 37859,
       "name": "Zacian - 015 [Staff]",
       "set_id": 5500111,
@@ -44197,6 +44221,18 @@
       "market_price_usd": 30.53,
       "market_price_as_of": "2026-11-25",
       "total_listings": 58
+    },
+    {
+      "card_id": 32153,
+      "name": "Charizard EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "11/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.53,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 67
     },
     {
       "card_id": 20070,
@@ -45867,18 +45903,6 @@
       "total_listings": 11
     },
     {
-      "card_id": 27952,
-      "name": "Espeon EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "52/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 29.42,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 52
-    },
-    {
       "card_id": 4276,
       "name": "Charmander - 004/165 (GameStop Exclusive)",
       "set_id": 5500123,
@@ -46057,18 +46081,6 @@
       "market_price_usd": 29.24,
       "market_price_as_of": "2026-11-04",
       "total_listings": 103
-    },
-    {
-      "card_id": 27919,
-      "name": "Hypno",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "51/122",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 29.23,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 183
     },
     {
       "card_id": 4696,
@@ -46467,18 +46479,6 @@
       "total_listings": 61
     },
     {
-      "card_id": 32153,
-      "name": "Charizard EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "11/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 28.9,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 97
-    },
-    {
       "card_id": 34290,
       "name": "Eevee",
       "set_id": 5500102,
@@ -46623,6 +46623,18 @@
       "total_listings": 32
     },
     {
+      "card_id": 32114,
+      "name": "Fairy Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "83/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 28.76,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 121
+    },
+    {
       "card_id": 35678,
       "name": "Turtwig",
       "set_id": 5500167,
@@ -46765,6 +46777,18 @@
       "market_price_usd": 28.64,
       "market_price_as_of": "2026-12-13",
       "total_listings": 18
+    },
+    {
+      "card_id": 28016,
+      "name": "Scizor EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "119/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 28.64,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 86
     },
     {
       "card_id": 35119,
@@ -47427,18 +47451,6 @@
       "total_listings": 93
     },
     {
-      "card_id": 32138,
-      "name": "Vaporeon EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "24/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 28.07,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 91
-    },
-    {
       "card_id": 33343,
       "name": "Dark Metal Energy",
       "set_id": 5500226,
@@ -48087,18 +48099,6 @@
       "total_listings": 77
     },
     {
-      "card_id": 28016,
-      "name": "Scizor EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "119/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 27.41,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 72
-    },
-    {
       "card_id": 2163514,
       "name": "Mega Chandelure ex - 115/084",
       "set_id": 5500216,
@@ -48663,6 +48663,18 @@
       "total_listings": 28
     },
     {
+      "card_id": 23607,
+      "name": "Cubone",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "77/162",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 27.04,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 289
+    },
+    {
       "card_id": 33174,
       "name": "Carvanha (Delta Species)",
       "set_id": 5500220,
@@ -49167,6 +49179,18 @@
       "total_listings": 59
     },
     {
+      "card_id": 27988,
+      "name": "Gyarados EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "26/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 26.62,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 61
+    },
+    {
       "card_id": 31801,
       "name": "Raichu",
       "set_id": 5500096,
@@ -49261,18 +49285,6 @@
       "market_price_usd": 26.53,
       "market_price_as_of": "2026-11-28",
       "total_listings": 137
-    },
-    {
-      "card_id": 27988,
-      "name": "Gyarados EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "26/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.53,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 58
     },
     {
       "card_id": 30973,
@@ -50127,6 +50139,18 @@
       "total_listings": 64
     },
     {
+      "card_id": 38047,
+      "name": "Altaria",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC24/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 25.94,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 148
+    },
+    {
       "card_id": 34015,
       "name": "Mr. Stone's Project",
       "set_id": 5500222,
@@ -50557,6 +50581,18 @@
       "market_price_usd": 25.58,
       "market_price_as_of": "2026-11-04",
       "total_listings": 11
+    },
+    {
+      "card_id": 38044,
+      "name": "Espurr",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC14/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 25.57,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 170
     },
     {
       "card_id": 33859,
@@ -52095,18 +52131,6 @@
       "total_listings": 69
     },
     {
-      "card_id": 32114,
-      "name": "Fairy Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "83/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 24.67,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 104
-    },
-    {
       "card_id": 33773,
       "name": "Seel",
       "set_id": 5500007,
@@ -52333,6 +52357,18 @@
       "market_price_usd": 24.56,
       "market_price_as_of": "2026-10-31",
       "total_listings": 11
+    },
+    {
+      "card_id": 32143,
+      "name": "M Venusaur EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "2/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.56,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 133
     },
     {
       "card_id": 31927,
@@ -53079,16 +53115,16 @@
       "total_listings": 181
     },
     {
-      "card_id": 38047,
-      "name": "Altaria",
+      "card_id": 38039,
+      "name": "Jirachi",
       "set_id": 5500133,
       "set_name": "Generations: Radiant Collection",
-      "number": "RC24/RC32",
+      "number": "RC13/RC32",
       "rarity": "Uncommon",
       "printing": "Holofoil",
-      "market_price_usd": 24.03,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 132
+      "market_price_usd": 24.05,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 84
     },
     {
       "card_id": 34688,
@@ -53305,6 +53341,18 @@
       "market_price_usd": 23.9,
       "market_price_as_of": "2026-11-17",
       "total_listings": 92
+    },
+    {
+      "card_id": 38052,
+      "name": "Dedenne",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC10/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 23.89,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 145
     },
     {
       "card_id": 29463,
@@ -54183,18 +54231,6 @@
       "total_listings": 156
     },
     {
-      "card_id": 32143,
-      "name": "M Venusaur EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "2/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.33,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 143
-    },
-    {
       "card_id": 33268,
       "name": "Seviper",
       "set_id": 5500220,
@@ -54579,18 +54615,6 @@
       "total_listings": 165
     },
     {
-      "card_id": 38052,
-      "name": "Dedenne",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC10/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 23.06,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 133
-    },
-    {
       "card_id": 28499,
       "name": "Metagross",
       "set_id": 5500113,
@@ -54661,18 +54685,6 @@
       "market_price_usd": 22.98,
       "market_price_as_of": "2026-12-04",
       "total_listings": 127
-    },
-    {
-      "card_id": 23607,
-      "name": "Cubone",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "77/162",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 22.98,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 190
     },
     {
       "card_id": 24410,
@@ -55263,6 +55275,18 @@
       "total_listings": 194
     },
     {
+      "card_id": 23657,
+      "name": "M Houndoom EX",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "22/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.53,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 148
+    },
+    {
       "card_id": 34824,
       "name": "Trapinch - 068/101 (Delta Species)",
       "set_id": 5500221,
@@ -55419,18 +55443,6 @@
       "total_listings": 77
     },
     {
-      "card_id": 23657,
-      "name": "M Houndoom EX",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "22/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 22.41,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 143
-    },
-    {
       "card_id": 37461,
       "name": "Sylveon GX - 92a/145",
       "set_id": 5500060,
@@ -55465,6 +55477,18 @@
       "market_price_usd": 22.4,
       "market_price_as_of": "2026-12-09",
       "total_listings": 92
+    },
+    {
+      "card_id": 32106,
+      "name": "Pikachu",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "26/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 22.4,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 281
     },
     {
       "card_id": 13646,
@@ -56127,6 +56151,18 @@
       "total_listings": 22
     },
     {
+      "card_id": 27927,
+      "name": "Greninja BREAK",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "41/122",
+      "rarity": "Rare BREAK",
+      "printing": "Holofoil",
+      "market_price_usd": 21.97,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 160
+    },
+    {
       "card_id": 31987,
       "name": "Paras",
       "set_id": 5500230,
@@ -56439,30 +56475,6 @@
       "total_listings": 154
     },
     {
-      "card_id": 27907,
-      "name": "Clefairy",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "81/122",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 21.8,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 245
-    },
-    {
-      "card_id": 38044,
-      "name": "Espurr",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC14/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 21.8,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 145
-    },
-    {
       "card_id": 33661,
       "name": "Dustox",
       "set_id": 5500228,
@@ -56509,18 +56521,6 @@
       "market_price_usd": 21.78,
       "market_price_as_of": "2026-11-25",
       "total_listings": 65
-    },
-    {
-      "card_id": 23675,
-      "name": "Giovanni's Scheme (Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "162/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.78,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 167
     },
     {
       "card_id": 30939,
@@ -57267,18 +57267,6 @@
       "total_listings": 205
     },
     {
-      "card_id": 38039,
-      "name": "Jirachi",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC13/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 21.3,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 102
-    },
-    {
       "card_id": 24845,
       "name": "Pheromosa GX (Secret Rare)",
       "set_id": 5500013,
@@ -57421,6 +57409,18 @@
       "market_price_usd": 21.21,
       "market_price_as_of": "2026-11-16",
       "total_listings": 52
+    },
+    {
+      "card_id": 27985,
+      "name": "Manaphy EX (Full Art)",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "116/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.21,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 69
     },
     {
       "card_id": 35516,
@@ -57951,6 +57951,18 @@
       "total_listings": 88
     },
     {
+      "card_id": 38794,
+      "name": "Skitty - 12/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "012/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 20.93,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 25
+    },
+    {
       "card_id": 12962,
       "name": "Meganium - 26/123 (Cosmos Holo)",
       "set_id": 5500101,
@@ -58081,6 +58093,18 @@
       "market_price_usd": 20.85,
       "market_price_as_of": "2026-10-31",
       "total_listings": 11
+    },
+    {
+      "card_id": 23675,
+      "name": "Giovanni's Scheme (Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "162/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.85,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 183
     },
     {
       "card_id": 34395,
@@ -58647,18 +58671,6 @@
       "total_listings": 140
     },
     {
-      "card_id": 32106,
-      "name": "Pikachu",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "26/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.54,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 215
-    },
-    {
       "card_id": 142,
       "name": "Jirachi ex - 2007 (Tom Roos)",
       "set_id": 5500029,
@@ -59197,6 +59209,18 @@
       "market_price_usd": 20.32,
       "market_price_as_of": "2026-12-15",
       "total_listings": 17
+    },
+    {
+      "card_id": 23721,
+      "name": "M Glalie EX (Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "156/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.3,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 146
     },
     {
       "card_id": 18740,
@@ -59799,6 +59823,18 @@
       "total_listings": 137
     },
     {
+      "card_id": 27964,
+      "name": "M Scizor EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "77/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 20.02,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 124
+    },
+    {
       "card_id": 30258,
       "name": "Staraptor",
       "set_id": 5500034,
@@ -60243,18 +60279,6 @@
       "total_listings": 122
     },
     {
-      "card_id": 23721,
-      "name": "M Glalie EX (Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "156/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.98,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 153
-    },
-    {
       "card_id": 703,
       "name": "Gardevoir ex - 2004 (Kevin Nguyen)",
       "set_id": 5500029,
@@ -60301,18 +60325,6 @@
       "market_price_usd": 19.97,
       "market_price_as_of": "2026-11-04",
       "total_listings": 6
-    },
-    {
-      "card_id": 38794,
-      "name": "Skitty - 12/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "012/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 19.97,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 34
     },
     {
       "card_id": 15379,
@@ -61479,6 +61491,18 @@
       "total_listings": 43
     },
     {
+      "card_id": 23604,
+      "name": "Cyndaquil",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "18/162",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 19.42,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 488
+    },
+    {
       "card_id": 29886,
       "name": "Lt. Surge's Electabuzz (27)",
       "set_id": 5500157,
@@ -61959,6 +61983,18 @@
       "total_listings": 174
     },
     {
+      "card_id": 27907,
+      "name": "Clefairy",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "81/122",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 19.21,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 287
+    },
+    {
       "card_id": 86,
       "name": "Eevee (Delta Species) - 2007 (Jun Hasebe)",
       "set_id": 5500029,
@@ -62185,18 +62221,6 @@
       "market_price_usd": 19.08,
       "market_price_as_of": "2026-12-13",
       "total_listings": 26
-    },
-    {
-      "card_id": 27964,
-      "name": "M Scizor EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "77/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.08,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 138
     },
     {
       "card_id": 31752,
@@ -63447,6 +63471,18 @@
       "total_listings": 89
     },
     {
+      "card_id": 27945,
+      "name": "Lapras",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "28/122",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 18.54,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 271
+    },
+    {
       "card_id": 32040,
       "name": "Pokemon Reversal",
       "set_id": 5500230,
@@ -64107,18 +64143,6 @@
       "total_listings": 254
     },
     {
-      "card_id": 38051,
-      "name": "Charmander",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC3/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 18.26,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 186
-    },
-    {
       "card_id": 22792,
       "name": "Field Blower (Secret)",
       "set_id": 5500036,
@@ -64371,6 +64395,18 @@
       "total_listings": 92
     },
     {
+      "card_id": 38797,
+      "name": "Staryu - 4/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "004/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 18.1,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 41
+    },
+    {
       "card_id": 38837,
       "name": "Gastly - 7/12",
       "set_id": 5500203,
@@ -64405,6 +64441,18 @@
       "market_price_usd": 18.08,
       "market_price_as_of": "2026-11-25",
       "total_listings": 379
+    },
+    {
+      "card_id": 38056,
+      "name": "Swirlix",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC19/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 18.07,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 108
     },
     {
       "card_id": 6281,
@@ -64501,18 +64549,6 @@
       "market_price_usd": 18.03,
       "market_price_as_of": "2026-11-07",
       "total_listings": 38
-    },
-    {
-      "card_id": 27985,
-      "name": "Manaphy EX (Full Art)",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "116/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.02,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 77
     },
     {
       "card_id": 31015,
@@ -64837,6 +64873,18 @@
       "market_price_usd": 17.92,
       "market_price_as_of": "2026-11-07",
       "total_listings": 49
+    },
+    {
+      "card_id": 32119,
+      "name": "Slowpoke",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "32/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.91,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 333
     },
     {
       "card_id": 33987,
@@ -65727,6 +65775,18 @@
       "total_listings": 58
     },
     {
+      "card_id": 38051,
+      "name": "Charmander",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC3/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 17.46,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 237
+    },
+    {
       "card_id": 143,
       "name": "Typhlosion - 2011 (Christopher Kan)",
       "set_id": 5500029,
@@ -65833,6 +65893,30 @@
       "market_price_usd": 17.4,
       "market_price_as_of": "2026-11-28",
       "total_listings": 154
+    },
+    {
+      "card_id": 23620,
+      "name": "Snorlax",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "118/162",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.4,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 232
+    },
+    {
+      "card_id": 32118,
+      "name": "Imakuni?",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "63/83",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.4,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 274
     },
     {
       "card_id": 33907,
@@ -66495,18 +66579,6 @@
       "total_listings": 20
     },
     {
-      "card_id": 27945,
-      "name": "Lapras",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "28/122",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.08,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 190
-    },
-    {
       "card_id": 29470,
       "name": "Koga's Arbok",
       "set_id": 5500085,
@@ -67047,18 +67119,6 @@
       "total_listings": 199
     },
     {
-      "card_id": 23620,
-      "name": "Snorlax",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "118/162",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.89,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 193
-    },
-    {
       "card_id": 14704,
       "name": "Articuno - SM144",
       "set_id": 5500076,
@@ -67321,18 +67381,6 @@
       "market_price_usd": 16.78,
       "market_price_as_of": "2026-11-16",
       "total_listings": 51
-    },
-    {
-      "card_id": 38057,
-      "name": "Charmeleon",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC4/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 16.77,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 161
     },
     {
       "card_id": 29408,
@@ -67791,18 +67839,6 @@
       "total_listings": 82
     },
     {
-      "card_id": 38056,
-      "name": "Swirlix",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC19/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 16.6,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 98
-    },
-    {
       "card_id": 25237,
       "name": "Lacey - 172/142",
       "set_id": 5500045,
@@ -67933,6 +67969,18 @@
       "market_price_usd": 16.53,
       "market_price_as_of": "2026-11-04",
       "total_listings": 7
+    },
+    {
+      "card_id": 38057,
+      "name": "Charmeleon",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC4/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 16.53,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 206
     },
     {
       "card_id": 38652,
@@ -68643,18 +68691,6 @@
       "total_listings": 261
     },
     {
-      "card_id": 32135,
-      "name": "Blastoise EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "17/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.27,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 123
-    },
-    {
       "card_id": 36877,
       "name": "Muk (28)",
       "set_id": 5500054,
@@ -69121,18 +69157,6 @@
       "market_price_usd": 16.07,
       "market_price_as_of": "2026-10-28",
       "total_listings": 9
-    },
-    {
-      "card_id": 38797,
-      "name": "Staryu - 4/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "004/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 16.07,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 44
     },
     {
       "card_id": 26306,
@@ -69613,6 +69637,18 @@
       "market_price_usd": 15.88,
       "market_price_as_of": "2026-11-30",
       "total_listings": 212
+    },
+    {
+      "card_id": 38053,
+      "name": "Raichu",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC9/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 15.88,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 156
     },
     {
       "card_id": 2119569,
@@ -70455,18 +70491,6 @@
       "total_listings": 22
     },
     {
-      "card_id": 38053,
-      "name": "Raichu",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC9/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 15.56,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 151
-    },
-    {
       "card_id": 5595,
       "name": "Jolteon ex - 030/131",
       "set_id": 5500194,
@@ -70753,18 +70777,6 @@
       "market_price_usd": 15.44,
       "market_price_as_of": "2026-11-01",
       "total_listings": 192
-    },
-    {
-      "card_id": 32118,
-      "name": "Imakuni?",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "63/83",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.43,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 222
     },
     {
       "card_id": 205,
@@ -71511,6 +71523,18 @@
       "total_listings": 144
     },
     {
+      "card_id": 32135,
+      "name": "Blastoise EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "17/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.11,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 92
+    },
+    {
       "card_id": 35302,
       "name": "Castaway",
       "set_id": 5500227,
@@ -71811,6 +71835,18 @@
       "total_listings": 76
     },
     {
+      "card_id": 23667,
+      "name": "Typhlosion",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "20/162",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.03,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 115
+    },
+    {
       "card_id": 24664,
       "name": "Tapu Fini GX (Secret)",
       "set_id": 5500119,
@@ -71869,6 +71905,18 @@
       "market_price_usd": 15.02,
       "market_price_as_of": "2026-12-13",
       "total_listings": 14
+    },
+    {
+      "card_id": 32121,
+      "name": "Snorlax",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "58/83",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.02,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 169
     },
     {
       "card_id": 2140449,
@@ -72071,8 +72119,8 @@
       "rarity": "Promo",
       "printing": "Holofoil",
       "market_price_usd": 15.0,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 0
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 2
     },
     {
       "card_id": 34304,
@@ -72421,6 +72469,18 @@
       "market_price_usd": 14.95,
       "market_price_as_of": "2026-11-07",
       "total_listings": 50
+    },
+    {
+      "card_id": 23602,
+      "name": "Pikachu",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "48/162",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.94,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 462
     },
     {
       "card_id": 35073,
@@ -72949,18 +73009,6 @@
       "market_price_usd": 14.73,
       "market_price_as_of": "2026-12-13",
       "total_listings": 75
-    },
-    {
-      "card_id": 23604,
-      "name": "Cyndaquil",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "18/162",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 14.73,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 360
     },
     {
       "card_id": 27123,
@@ -73959,6 +74007,18 @@
       "total_listings": 188
     },
     {
+      "card_id": 23628,
+      "name": "Mewtwo EX (62)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "62/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.38,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 124
+    },
+    {
       "card_id": 34327,
       "name": "Smeargle",
       "set_id": 5500102,
@@ -74019,6 +74079,18 @@
       "total_listings": 52
     },
     {
+      "card_id": 38795,
+      "name": "Marill - 10/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "010/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 14.37,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 53
+    },
+    {
       "card_id": 34626,
       "name": "Surskit",
       "set_id": 5500231,
@@ -74077,6 +74149,30 @@
       "market_price_usd": 14.35,
       "market_price_as_of": "2026-12-04",
       "total_listings": 49
+    },
+    {
+      "card_id": 27905,
+      "name": "Psyduck",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "16/122",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.35,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 440
+    },
+    {
+      "card_id": 27948,
+      "name": "Darkrai EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "74/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 14.35,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 89
     },
     {
       "card_id": 38391,
@@ -74739,18 +74835,6 @@
       "total_listings": 112
     },
     {
-      "card_id": 32121,
-      "name": "Snorlax",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "58/83",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 14.12,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 161
-    },
-    {
       "card_id": 15754,
       "name": "Saguaro - 270/193",
       "set_id": 5500150,
@@ -75003,16 +75087,16 @@
       "total_listings": 99
     },
     {
-      "card_id": 27948,
-      "name": "Darkrai EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "74/122",
+      "card_id": 23710,
+      "name": "Glalie EX (Full Art)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "155/162",
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
-      "market_price_usd": 14.03,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 77
+      "market_price_usd": 14.02,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 112
     },
     {
       "card_id": 32570,
@@ -75277,18 +75361,6 @@
       "market_price_usd": 13.94,
       "market_price_as_of": "2026-11-21",
       "total_listings": 25
-    },
-    {
-      "card_id": 23602,
-      "name": "Pikachu",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "48/162",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 13.93,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 367
     },
     {
       "card_id": 33768,
@@ -75649,18 +75721,6 @@
       "market_price_usd": 13.81,
       "market_price_as_of": "2026-11-30",
       "total_listings": 105
-    },
-    {
-      "card_id": 23628,
-      "name": "Mewtwo EX (62)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "62/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.81,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 146
     },
     {
       "card_id": 31345,
@@ -77043,18 +77103,6 @@
       "total_listings": 53
     },
     {
-      "card_id": 27905,
-      "name": "Psyduck",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "16/122",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 13.36,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 347
-    },
-    {
       "card_id": 595,
       "name": "Dialga G LV.X - 2010 (Yuta Komatsuda)",
       "set_id": 5500029,
@@ -77247,6 +77295,18 @@
       "total_listings": 55
     },
     {
+      "card_id": 23643,
+      "name": "Mewtwo EX (61)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "61/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.28,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 95
+    },
+    {
       "card_id": 28115,
       "name": "Sitrus Berry",
       "set_id": 5500232,
@@ -77377,6 +77437,18 @@
       "market_price_usd": 13.25,
       "market_price_as_of": "2026-11-10",
       "total_listings": 87
+    },
+    {
+      "card_id": 38801,
+      "name": "Lotad - 2/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "002/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.24,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 84
     },
     {
       "card_id": 5571,
@@ -77823,18 +77895,6 @@
       "total_listings": 168
     },
     {
-      "card_id": 23710,
-      "name": "Glalie EX (Full Art)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "155/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.08,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 118
-    },
-    {
       "card_id": 28108,
       "name": "Energy Search",
       "set_id": 5500232,
@@ -77869,6 +77929,18 @@
       "market_price_usd": 13.07,
       "market_price_as_of": "2026-11-05",
       "total_listings": 20
+    },
+    {
+      "card_id": 38058,
+      "name": "Chikorita",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC1/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 13.07,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 185
     },
     {
       "card_id": 11719,
@@ -78061,18 +78133,6 @@
       "market_price_usd": 13.01,
       "market_price_as_of": "2026-12-07",
       "total_listings": 109
-    },
-    {
-      "card_id": 38058,
-      "name": "Chikorita",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC1/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 13.01,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 125
     },
     {
       "card_id": 15396,
@@ -79587,6 +79647,18 @@
       "total_listings": 44
     },
     {
+      "card_id": 23650,
+      "name": "Chespin (9)",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "9/162",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.52,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 257
+    },
+    {
       "card_id": 31484,
       "name": "Applin",
       "set_id": 5500042,
@@ -79959,6 +80031,18 @@
       "total_listings": 238
     },
     {
+      "card_id": 38796,
+      "name": "Zigzagoon - 11/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "011/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.42,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 57
+    },
+    {
       "card_id": 4588,
       "name": "Jolteon - 26/98 (Cosmos Holo)",
       "set_id": 5500123,
@@ -80161,18 +80245,6 @@
       "market_price_usd": 12.36,
       "market_price_as_of": "2026-12-10",
       "total_listings": 3
-    },
-    {
-      "card_id": 38801,
-      "name": "Lotad - 2/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "002/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.36,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 62
     },
     {
       "card_id": 16518,
@@ -81315,18 +81387,6 @@
       "total_listings": 73
     },
     {
-      "card_id": 38796,
-      "name": "Zigzagoon - 11/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "011/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.02,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 68
-    },
-    {
       "card_id": 14516,
       "name": "Vanilluxe (Master Ball Pattern)",
       "set_id": 5500153,
@@ -81517,6 +81577,18 @@
       "market_price_usd": 11.99,
       "market_price_as_of": "2026-11-08",
       "total_listings": 70
+    },
+    {
+      "card_id": 32167,
+      "name": "Venusaur EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "1/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.99,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 130
     },
     {
       "card_id": 32483,
@@ -81975,6 +82047,18 @@
       "total_listings": 344
     },
     {
+      "card_id": 27917,
+      "name": "Slowpoke",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "19/122",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.86,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 455
+    },
+    {
       "card_id": 32704,
       "name": "Ultra Ball",
       "set_id": 5500204,
@@ -82129,18 +82213,6 @@
       "market_price_usd": 11.83,
       "market_price_as_of": "2026-11-06",
       "total_listings": 70
-    },
-    {
-      "card_id": 27917,
-      "name": "Slowpoke",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "19/122",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.83,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 359
     },
     {
       "card_id": 35389,
@@ -82765,6 +82837,18 @@
       "market_price_usd": 11.68,
       "market_price_as_of": "2026-10-31",
       "total_listings": 21
+    },
+    {
+      "card_id": 32120,
+      "name": "Gyarados",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "23/83",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.68,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 168
     },
     {
       "card_id": 6469,
@@ -83607,30 +83691,6 @@
       "total_listings": 51
     },
     {
-      "card_id": 32167,
-      "name": "Venusaur EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "1/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.46,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 112
-    },
-    {
-      "card_id": 23643,
-      "name": "Mewtwo EX (61)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "61/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.45,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 109
-    },
-    {
       "card_id": 24858,
       "name": "Celesteela GX (Full Art)",
       "set_id": 5500013,
@@ -84373,18 +84433,6 @@
       "market_price_usd": 11.23,
       "market_price_as_of": "2026-12-10",
       "total_listings": 64
-    },
-    {
-      "card_id": 23650,
-      "name": "Chespin (9)",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "9/162",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.22,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 187
     },
     {
       "card_id": 33862,
@@ -85323,18 +85371,6 @@
       "total_listings": 307
     },
     {
-      "card_id": 32107,
-      "name": "Clefairy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "50/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.98,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 134
-    },
-    {
       "card_id": 35254,
       "name": "Double Rainbow Energy",
       "set_id": 5500227,
@@ -85405,6 +85441,18 @@
       "market_price_usd": 10.96,
       "market_price_as_of": "2026-11-27",
       "total_listings": 167
+    },
+    {
+      "card_id": 32107,
+      "name": "Clefairy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "50/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.96,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 165
     },
     {
       "card_id": 5102,
@@ -85525,18 +85573,6 @@
       "market_price_usd": 10.92,
       "market_price_as_of": "2026-11-08",
       "total_listings": 41
-    },
-    {
-      "card_id": 38795,
-      "name": "Marill - 10/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "010/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 10.92,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 50
     },
     {
       "card_id": 6519,
@@ -87483,18 +87519,6 @@
       "total_listings": 43
     },
     {
-      "card_id": 38046,
-      "name": "Gulpin",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC12/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 10.41,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 99
-    },
-    {
       "card_id": 20729,
       "name": "Cutiefly - 172/162",
       "set_id": 5500066,
@@ -87627,6 +87651,18 @@
       "total_listings": 265
     },
     {
+      "card_id": 32139,
+      "name": "Fire Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "76/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.37,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 172
+    },
+    {
       "card_id": 15479,
       "name": "M Aerodactyl EX - XY98",
       "set_id": 5500069,
@@ -87697,6 +87733,18 @@
       "market_price_usd": 10.35,
       "market_price_as_of": "2026-11-06",
       "total_listings": 55
+    },
+    {
+      "card_id": 32108,
+      "name": "Darkness Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "81/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.35,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 164
     },
     {
       "card_id": 38761,
@@ -87781,18 +87829,6 @@
       "market_price_usd": 10.33,
       "market_price_as_of": "2026-11-17",
       "total_listings": 159
-    },
-    {
-      "card_id": 38045,
-      "name": "Meowstic",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC15/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 10.33,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 125
     },
     {
       "card_id": 24429,
@@ -88081,6 +88117,18 @@
       "market_price_usd": 10.25,
       "market_price_as_of": "2026-11-28",
       "total_listings": 19
+    },
+    {
+      "card_id": 38045,
+      "name": "Meowstic",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC15/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 10.25,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 130
     },
     {
       "card_id": 6232,
@@ -88467,6 +88515,18 @@
       "total_listings": 407
     },
     {
+      "card_id": 38046,
+      "name": "Gulpin",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC12/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 10.16,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 111
+    },
+    {
       "card_id": 13935,
       "name": "Pikachu V - SWSH143",
       "set_id": 5500149,
@@ -88645,18 +88705,6 @@
       "market_price_usd": 10.11,
       "market_price_as_of": "2026-11-17",
       "total_listings": 243
-    },
-    {
-      "card_id": 32120,
-      "name": "Gyarados",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "23/83",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.11,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 185
     },
     {
       "card_id": 818,
@@ -88909,18 +88957,6 @@
       "market_price_usd": 10.04,
       "market_price_as_of": "2026-12-10",
       "total_listings": 10
-    },
-    {
-      "card_id": 32139,
-      "name": "Fire Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "76/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.04,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 176
     },
     {
       "card_id": 37497,
@@ -91491,6 +91527,18 @@
       "total_listings": 18
     },
     {
+      "card_id": 32127,
+      "name": "Haunter",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "34/83",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.52,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 231
+    },
+    {
       "card_id": 32878,
       "name": "Quilava (46)",
       "set_id": 5500205,
@@ -92415,18 +92463,6 @@
       "total_listings": 146
     },
     {
-      "card_id": 32123,
-      "name": "Metal Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "82/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.33,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 193
-    },
-    {
       "card_id": 36847,
       "name": "Slowbro",
       "set_id": 5500054,
@@ -92557,18 +92593,6 @@
       "market_price_usd": 9.31,
       "market_price_as_of": "2026-12-13",
       "total_listings": 179
-    },
-    {
-      "card_id": 32108,
-      "name": "Darkness Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "81/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.31,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 138
     },
     {
       "card_id": 14284,
@@ -94095,6 +94119,18 @@
       "total_listings": 151
     },
     {
+      "card_id": 32123,
+      "name": "Metal Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "82/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.99,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 219
+    },
+    {
       "card_id": 34253,
       "name": "Electrode",
       "set_id": 5500005,
@@ -94189,6 +94225,18 @@
       "market_price_usd": 8.97,
       "market_price_as_of": "2026-10-31",
       "total_listings": 72
+    },
+    {
+      "card_id": 32151,
+      "name": "Grass Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "75/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.97,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 174
     },
     {
       "card_id": 32725,
@@ -94333,18 +94381,6 @@
       "market_price_usd": 8.93,
       "market_price_as_of": "2026-12-05",
       "total_listings": 96
-    },
-    {
-      "card_id": 27916,
-      "name": "Greninja",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "40/122",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.93,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 197
     },
     {
       "card_id": 33645,
@@ -94659,18 +94695,6 @@
       "total_listings": 169
     },
     {
-      "card_id": 32151,
-      "name": "Grass Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "75/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.87,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 164
-    },
-    {
       "card_id": 32544,
       "name": "Zekrom",
       "set_id": 5500207,
@@ -94815,6 +94839,18 @@
       "total_listings": 5
     },
     {
+      "card_id": 32137,
+      "name": "Meowstic EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "37/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 8.82,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 80
+    },
+    {
       "card_id": 30112,
       "name": "Pecharunt ex - 085/064",
       "set_id": 5500139,
@@ -94861,6 +94897,18 @@
       "market_price_usd": 8.8,
       "market_price_as_of": "2026-12-07",
       "total_listings": 55
+    },
+    {
+      "card_id": 27916,
+      "name": "Greninja",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "40/122",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.8,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 256
     },
     {
       "card_id": 28263,
@@ -95199,6 +95247,18 @@
       "total_listings": 31
     },
     {
+      "card_id": 27939,
+      "name": "Luxray BREAK",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "47/122",
+      "rarity": "Rare BREAK",
+      "printing": "Holofoil",
+      "market_price_usd": 8.74,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 89
+    },
+    {
       "card_id": 3,
       "name": "Oracle - 2004 (Kevin Nguyen)",
       "set_id": 5500029,
@@ -95437,18 +95497,6 @@
       "market_price_usd": 8.68,
       "market_price_as_of": "2026-11-20",
       "total_listings": 31
-    },
-    {
-      "card_id": 38069,
-      "name": "Swablu",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC23/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 8.68,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 113
     },
     {
       "card_id": 50,
@@ -96795,18 +96843,6 @@
       "total_listings": 61
     },
     {
-      "card_id": 38064,
-      "name": "Snorunt",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC7/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 8.45,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 119
-    },
-    {
       "card_id": 31573,
       "name": "Roserade GL",
       "set_id": 5500173,
@@ -97299,6 +97335,18 @@
       "total_listings": 125
     },
     {
+      "card_id": 32113,
+      "name": "Diglett",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "38/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.35,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 232
+    },
+    {
       "card_id": 33230,
       "name": "Holon Lake",
       "set_id": 5500220,
@@ -97575,6 +97623,18 @@
       "total_listings": 121
     },
     {
+      "card_id": 38064,
+      "name": "Snorunt",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC7/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 8.3,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 139
+    },
+    {
       "card_id": 6621,
       "name": "Tsareena - 20/149 (League Challenge) [4th Place]",
       "set_id": 5500087,
@@ -97621,6 +97681,18 @@
       "market_price_usd": 8.29,
       "market_price_as_of": "2026-11-30",
       "total_listings": 81
+    },
+    {
+      "card_id": 23611,
+      "name": "Snubbull",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "98/162",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.29,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 215
     },
     {
       "card_id": 25582,
@@ -98053,18 +98125,6 @@
       "market_price_usd": 8.21,
       "market_price_as_of": "2026-11-21",
       "total_listings": 21
-    },
-    {
-      "card_id": 27944,
-      "name": "Golduck BREAK",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "18/122",
-      "rarity": "Rare BREAK",
-      "printing": "Holofoil",
-      "market_price_usd": 8.2,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 96
     },
     {
       "card_id": 30520,
@@ -99399,6 +99459,18 @@
       "total_listings": 106
     },
     {
+      "card_id": 23626,
+      "name": "Zoroark BREAK",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "92/162",
+      "rarity": "Rare BREAK",
+      "printing": "Holofoil",
+      "market_price_usd": 7.97,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 97
+    },
+    {
       "card_id": 24985,
       "name": "Professor Kukui (Full Art)",
       "set_id": 5500018,
@@ -100707,18 +100779,6 @@
       "total_listings": 70
     },
     {
-      "card_id": 38803,
-      "name": "Treecko - 1/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "001/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 7.77,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 59
-    },
-    {
       "card_id": 18941,
       "name": "Blissey V (Full Art)",
       "set_id": 5500170,
@@ -101031,6 +101091,18 @@
       "total_listings": 156
     },
     {
+      "card_id": 23672,
+      "name": "M Glalie EX",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "35/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.7,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 187
+    },
+    {
       "card_id": 30897,
       "name": "Hawlucha - 63/111 (Cosmos Holo)",
       "set_id": 5500103,
@@ -101089,18 +101161,6 @@
       "market_price_usd": 7.69,
       "market_price_as_of": "2026-11-20",
       "total_listings": 674
-    },
-    {
-      "card_id": 23611,
-      "name": "Snubbull",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "98/162",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.68,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 146
     },
     {
       "card_id": 100101490,
@@ -101271,16 +101331,16 @@
       "total_listings": 4
     },
     {
-      "card_id": 23672,
-      "name": "M Glalie EX",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "35/162",
-      "rarity": "Ultra Rare",
+      "card_id": 27944,
+      "name": "Golduck BREAK",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "18/122",
+      "rarity": "Rare BREAK",
       "printing": "Holofoil",
       "market_price_usd": 7.62,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 193
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 97
     },
     {
       "card_id": 30522,
@@ -101463,6 +101523,18 @@
       "total_listings": 227
     },
     {
+      "card_id": 38803,
+      "name": "Treecko - 1/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "001/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 7.59,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 54
+    },
+    {
       "card_id": 15284,
       "name": "Pikachu - 58/102 (25th Anniversary)",
       "set_id": 5500069,
@@ -101607,18 +101679,6 @@
       "total_listings": 30
     },
     {
-      "card_id": 27939,
-      "name": "Luxray BREAK",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "47/122",
-      "rarity": "Rare BREAK",
-      "printing": "Holofoil",
-      "market_price_usd": 7.55,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 81
-    },
-    {
       "card_id": 29105,
       "name": "Chansey",
       "set_id": 5500008,
@@ -101749,6 +101809,18 @@
       "market_price_usd": 7.52,
       "market_price_as_of": "2026-11-11",
       "total_listings": 118
+    },
+    {
+      "card_id": 38063,
+      "name": "Slurpuff",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC20/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 7.52,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 119
     },
     {
       "card_id": 100018087,
@@ -102051,6 +102123,18 @@
       "total_listings": 69
     },
     {
+      "card_id": 32124,
+      "name": "Water Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "77/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.47,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 226
+    },
+    {
       "card_id": 36151,
       "name": "Sneasel",
       "set_id": 5500137,
@@ -102097,18 +102181,6 @@
       "market_price_usd": 7.46,
       "market_price_as_of": "2026-11-15",
       "total_listings": 186
-    },
-    {
-      "card_id": 38063,
-      "name": "Slurpuff",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC20/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 7.46,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 91
     },
     {
       "card_id": 31839,
@@ -102301,18 +102373,6 @@
       "market_price_usd": 7.42,
       "market_price_as_of": "2026-12-15",
       "total_listings": 131
-    },
-    {
-      "card_id": 32113,
-      "name": "Diglett",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "38/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.42,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 191
     },
     {
       "card_id": 32828,
@@ -102567,18 +102627,6 @@
       "total_listings": 198
     },
     {
-      "card_id": 32137,
-      "name": "Meowstic EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "37/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.39,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 81
-    },
-    {
       "card_id": 36734,
       "name": "Melony",
       "set_id": 5500218,
@@ -102793,18 +102841,6 @@
       "market_price_usd": 7.35,
       "market_price_as_of": "2026-11-17",
       "total_listings": 233
-    },
-    {
-      "card_id": 32124,
-      "name": "Water Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "77/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.35,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 208
     },
     {
       "card_id": 36180,
@@ -103251,6 +103287,18 @@
       "total_listings": 21
     },
     {
+      "card_id": 32109,
+      "name": "Magikarp",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "22/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.26,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 314
+    },
+    {
       "card_id": 32501,
       "name": "Palpitoad",
       "set_id": 5500207,
@@ -103321,6 +103369,18 @@
       "market_price_usd": 7.25,
       "market_price_as_of": "2026-12-08",
       "total_listings": 71
+    },
+    {
+      "card_id": 38800,
+      "name": "Rhyhorn - 8/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "008/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 7.25,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 75
     },
     {
       "card_id": 19561,
@@ -103573,6 +103633,18 @@
       "market_price_usd": 7.2,
       "market_price_as_of": "2026-11-23",
       "total_listings": 531
+    },
+    {
+      "card_id": 27972,
+      "name": "Palkia EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "31/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.2,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 120
     },
     {
       "card_id": 32875,
@@ -104127,6 +104199,30 @@
       "total_listings": 90
     },
     {
+      "card_id": 23680,
+      "name": "Zoroark",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "91/162",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.1,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 174
+    },
+    {
+      "card_id": 27977,
+      "name": "Ho-Oh EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "92/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.1,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 82
+    },
+    {
       "card_id": 30028,
       "name": "Item Finder",
       "set_id": 5500006,
@@ -104271,18 +104367,6 @@
       "total_listings": 478
     },
     {
-      "card_id": 38800,
-      "name": "Rhyhorn - 8/12",
-      "set_id": 5500172,
-      "set_name": "McDonald's Promos 2015",
-      "number": "008/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 7.07,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 83
-    },
-    {
       "card_id": 6420,
       "name": "Frozen City (Team Plasma) - 100/116 (League Promo)",
       "set_id": 5500087,
@@ -104377,6 +104461,18 @@
       "market_price_usd": 7.05,
       "market_price_as_of": "2026-12-08",
       "total_listings": 321
+    },
+    {
+      "card_id": 23641,
+      "name": "Mewtwo Spirit Link",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "144/162",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.05,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 232
     },
     {
       "card_id": 28889,
@@ -105099,18 +105195,6 @@
       "total_listings": 166
     },
     {
-      "card_id": 32127,
-      "name": "Haunter",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "34/83",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.97,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 204
-    },
-    {
       "card_id": 32667,
       "name": "Illumise",
       "set_id": 5500234,
@@ -105217,6 +105301,18 @@
       "market_price_usd": 6.95,
       "market_price_as_of": "2026-12-13",
       "total_listings": 2
+    },
+    {
+      "card_id": 38069,
+      "name": "Swablu",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC23/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 6.95,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 164
     },
     {
       "card_id": 100018081,
@@ -105349,6 +105445,18 @@
       "market_price_usd": 6.93,
       "market_price_as_of": "2026-11-28",
       "total_listings": 208
+    },
+    {
+      "card_id": 27925,
+      "name": "Suicune",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "30/122",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.93,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 164
     },
     {
       "card_id": 31779,
@@ -105699,18 +105807,6 @@
       "total_listings": 186
     },
     {
-      "card_id": 27972,
-      "name": "Palkia EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "31/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.88,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 108
-    },
-    {
       "card_id": 28710,
       "name": "Gallade",
       "set_id": 5500155,
@@ -105841,6 +105937,18 @@
       "market_price_usd": 6.85,
       "market_price_as_of": "2026-12-13",
       "total_listings": 99
+    },
+    {
+      "card_id": 23625,
+      "name": "Haunter",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "59/162",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.85,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 534
     },
     {
       "card_id": 36331,
@@ -106455,18 +106563,6 @@
       "total_listings": 99
     },
     {
-      "card_id": 23667,
-      "name": "Typhlosion",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "20/162",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.75,
-      "market_price_as_of": "2026-10-27",
-      "total_listings": 119
-    },
-    {
       "card_id": 37589,
       "name": "Skitty",
       "set_id": 5500050,
@@ -106501,18 +106597,6 @@
       "market_price_usd": 6.74,
       "market_price_as_of": "2026-12-10",
       "total_listings": 15
-    },
-    {
-      "card_id": 23680,
-      "name": "Zoroark",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "91/162",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.74,
-      "market_price_as_of": "2026-10-27",
-      "total_listings": 172
     },
     {
       "card_id": 29378,
@@ -107163,30 +107247,6 @@
       "total_listings": 38
     },
     {
-      "card_id": 23626,
-      "name": "Zoroark BREAK",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "92/162",
-      "rarity": "Rare BREAK",
-      "printing": "Holofoil",
-      "market_price_usd": 6.65,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 88
-    },
-    {
-      "card_id": 23681,
-      "name": "Houndoom EX",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "21/162",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.65,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 113
-    },
-    {
       "card_id": 37884,
       "name": "Team Magma's Secret Base",
       "set_id": 5500187,
@@ -107365,6 +107425,18 @@
       "market_price_usd": 6.63,
       "market_price_as_of": "2026-11-16",
       "total_listings": 308
+    },
+    {
+      "card_id": 38041,
+      "name": "Diancie",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC22/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 6.63,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 142
     },
     {
       "card_id": 6566,
@@ -107727,18 +107799,6 @@
       "total_listings": 142
     },
     {
-      "card_id": 27977,
-      "name": "Ho-Oh EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "92/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.57,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 95
-    },
-    {
       "card_id": 30913,
       "name": "Hydreigon - 074/119 (Cosmos Holo)",
       "set_id": 5500103,
@@ -108015,18 +108075,6 @@
       "total_listings": 113
     },
     {
-      "card_id": 23603,
-      "name": "Float Stone",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "137/162",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.52,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 379
-    },
-    {
       "card_id": 25189,
       "name": "Joltik - 150/142",
       "set_id": 5500045,
@@ -108159,18 +108207,6 @@
       "total_listings": 55
     },
     {
-      "card_id": 32109,
-      "name": "Magikarp",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "22/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.5,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 263
-    },
-    {
       "card_id": 34740,
       "name": "Lickilicky",
       "set_id": 5500078,
@@ -108253,6 +108289,18 @@
       "market_price_usd": 6.49,
       "market_price_as_of": "2026-12-07",
       "total_listings": 99
+    },
+    {
+      "card_id": 23681,
+      "name": "Houndoom EX",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "21/162",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.49,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 113
     },
     {
       "card_id": 31820,
@@ -108807,6 +108855,18 @@
       "total_listings": 71
     },
     {
+      "card_id": 23670,
+      "name": "Octillery",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "33/162",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.41,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 279
+    },
+    {
       "card_id": 30781,
       "name": "Garbodor",
       "set_id": 5500184,
@@ -109107,6 +109167,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 27960,
+      "name": "Gyarados Spirit Link",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "101/122",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.36,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 416
+    },
+    {
       "card_id": 31333,
       "name": "Pokemon Reversal",
       "set_id": 5500037,
@@ -109287,16 +109359,16 @@
       "total_listings": 50
     },
     {
-      "card_id": 23641,
-      "name": "Mewtwo Spirit Link",
+      "card_id": 23603,
+      "name": "Float Stone",
       "set_id": 5500195,
       "set_name": "XY - BREAKthrough",
-      "number": "144/162",
+      "number": "137/162",
       "rarity": "Uncommon",
       "printing": "Reverse Holofoil",
       "market_price_usd": 6.34,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 186
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 445
     },
     {
       "card_id": 26906,
@@ -109453,18 +109525,6 @@
       "market_price_usd": 6.32,
       "market_price_as_of": "2026-11-04",
       "total_listings": 105
-    },
-    {
-      "card_id": 32119,
-      "name": "Slowpoke",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "32/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.32,
-      "market_price_as_of": "2026-10-27",
-      "total_listings": 276
     },
     {
       "card_id": 35369,
@@ -109887,18 +109947,6 @@
       "total_listings": 306
     },
     {
-      "card_id": 27960,
-      "name": "Gyarados Spirit Link",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "101/122",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.26,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 376
-    },
-    {
       "card_id": 21141,
       "name": "Milo (Secret)",
       "set_id": 5500094,
@@ -109995,6 +110043,18 @@
       "total_listings": 139
     },
     {
+      "card_id": 32142,
+      "name": "Lightning Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "78/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.24,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 255
+    },
+    {
       "card_id": 36162,
       "name": "Murkrow (59)",
       "set_id": 5500137,
@@ -110041,6 +110101,18 @@
       "market_price_usd": 6.23,
       "market_price_as_of": "2026-11-27",
       "total_listings": 286
+    },
+    {
+      "card_id": 32145,
+      "name": "Psychic Energy",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "79/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.23,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 173
     },
     {
       "card_id": 34751,
@@ -110163,6 +110235,18 @@
       "total_listings": 199
     },
     {
+      "card_id": 32173,
+      "name": "Ninetales EX",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "13/83",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.22,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 68
+    },
+    {
       "card_id": 33933,
       "name": "Water Energy",
       "set_id": 5500229,
@@ -110245,18 +110329,6 @@
       "market_price_usd": 6.2,
       "market_price_as_of": "2026-12-04",
       "total_listings": 101
-    },
-    {
-      "card_id": 23625,
-      "name": "Haunter",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "59/162",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.2,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 457
     },
     {
       "card_id": 26330,
@@ -110715,18 +110787,6 @@
       "total_listings": 9
     },
     {
-      "card_id": 38062,
-      "name": "Wobbuffet",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC11/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 6.15,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 137
-    },
-    {
       "card_id": 100018018,
       "name": "Moltres - 130/128",
       "set_id": 5500219,
@@ -110775,6 +110835,18 @@
       "total_listings": 18
     },
     {
+      "card_id": 32149,
+      "name": "Butterfree",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "5/83",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.14,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 94
+    },
+    {
       "card_id": 36164,
       "name": "Beldum",
       "set_id": 5500137,
@@ -110785,18 +110857,6 @@
       "market_price_usd": 6.14,
       "market_price_as_of": "2026-11-05",
       "total_listings": 277
-    },
-    {
-      "card_id": 38068,
-      "name": "Flabebe",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC17/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 6.14,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 143
     },
     {
       "card_id": 17848,
@@ -111531,6 +111591,18 @@
       "total_listings": 100
     },
     {
+      "card_id": 23627,
+      "name": "Marowak BREAK",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "79/162",
+      "rarity": "Rare BREAK",
+      "printing": "Holofoil",
+      "market_price_usd": 6.06,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 122
+    },
+    {
       "card_id": 26646,
       "name": "Lucario (63)",
       "set_id": 5500169,
@@ -112263,18 +112335,6 @@
       "total_listings": 13
     },
     {
-      "card_id": 27942,
-      "name": "Arcanine",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "11/122",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.98,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 280
-    },
-    {
       "card_id": 29994,
       "name": "Kangaskhan",
       "set_id": 5500006,
@@ -112285,18 +112345,6 @@
       "market_price_usd": 5.98,
       "market_price_as_of": "2026-11-19",
       "total_listings": 227
-    },
-    {
-      "card_id": 32142,
-      "name": "Lightning Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "78/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.98,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 235
     },
     {
       "card_id": 34604,
@@ -112851,18 +112899,6 @@
       "total_listings": 156
     },
     {
-      "card_id": 32132,
-      "name": "Gastly",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "33/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.91,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 356
-    },
-    {
       "card_id": 33915,
       "name": "Root Fossil",
       "set_id": 5500229,
@@ -113307,6 +113343,18 @@
       "total_listings": 30
     },
     {
+      "card_id": 38062,
+      "name": "Wobbuffet",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC11/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 5.87,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 186
+    },
+    {
       "card_id": 16011,
       "name": "Ferrothorn - 209/182",
       "set_id": 5500212,
@@ -113689,6 +113737,18 @@
       "market_price_usd": 5.81,
       "market_price_as_of": "2026-11-07",
       "total_listings": 157
+    },
+    {
+      "card_id": 32132,
+      "name": "Gastly",
+      "set_id": 5500089,
+      "set_name": "Generations",
+      "number": "33/83",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.81,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 424
     },
     {
       "card_id": 35460,
@@ -114099,6 +114159,18 @@
       "total_listings": 54
     },
     {
+      "card_id": 38066,
+      "name": "Froslass",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC8/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 5.78,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 165
+    },
+    {
       "card_id": 6938,
       "name": "Solrock",
       "set_id": 5500112,
@@ -114447,18 +114519,6 @@
       "total_listings": 207
     },
     {
-      "card_id": 38041,
-      "name": "Diancie",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC22/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 5.73,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 114
-    },
-    {
       "card_id": 13939,
       "name": "Sobble - SWSH073",
       "set_id": 5500149,
@@ -114699,18 +114759,6 @@
       "total_listings": 142
     },
     {
-      "card_id": 23618,
-      "name": "Dedenne",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "57/162",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.7,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 236
-    },
-    {
       "card_id": 25399,
       "name": "Trevenant",
       "set_id": 5500120,
@@ -114903,6 +114951,18 @@
       "total_listings": 112
     },
     {
+      "card_id": 23618,
+      "name": "Dedenne",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "57/162",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.68,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 317
+    },
+    {
       "card_id": 24285,
       "name": "Minun",
       "set_id": 5500088,
@@ -114961,6 +115021,18 @@
       "market_price_usd": 5.68,
       "market_price_as_of": "2026-11-15",
       "total_listings": 142
+    },
+    {
+      "card_id": 38068,
+      "name": "Flabebe",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC17/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 5.68,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 175
     },
     {
       "card_id": 13952,
@@ -115345,6 +115417,18 @@
       "market_price_usd": 5.63,
       "market_price_as_of": "2026-11-25",
       "total_listings": 181
+    },
+    {
+      "card_id": 27942,
+      "name": "Arcanine",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "11/122",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.63,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 333
     },
     {
       "card_id": 30634,
@@ -116847,18 +116931,6 @@
       "total_listings": 212
     },
     {
-      "card_id": 32173,
-      "name": "Ninetales EX",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "13/83",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.49,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 67
-    },
-    {
       "card_id": 34081,
       "name": "Alcremie VMAX",
       "set_id": 5500028,
@@ -116977,18 +117049,6 @@
       "market_price_usd": 5.48,
       "market_price_as_of": "2026-11-16",
       "total_listings": 121
-    },
-    {
-      "card_id": 38059,
-      "name": "Fletchling",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC25/RC32",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 5.48,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 101
     },
     {
       "card_id": 14753,
@@ -117157,6 +117217,18 @@
       "market_price_usd": 5.46,
       "market_price_as_of": "2026-12-05",
       "total_listings": 91
+    },
+    {
+      "card_id": 23612,
+      "name": "Parallel City",
+      "set_id": 5500195,
+      "set_name": "XY - BREAKthrough",
+      "number": "145/162",
+      "rarity": "Uncommon",
+      "printing": "Normal",
+      "market_price_usd": 5.46,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 348
     },
     {
       "card_id": 27066,
@@ -118047,18 +118119,6 @@
       "total_listings": 87
     },
     {
-      "card_id": 23627,
-      "name": "Marowak BREAK",
-      "set_id": 5500195,
-      "set_name": "XY - BREAKthrough",
-      "number": "79/162",
-      "rarity": "Rare BREAK",
-      "printing": "Holofoil",
-      "market_price_usd": 5.37,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 102
-    },
-    {
       "card_id": 29832,
       "name": "Blaine's Tauros",
       "set_id": 5500157,
@@ -118153,18 +118213,6 @@
       "market_price_usd": 5.36,
       "market_price_as_of": "2026-11-13",
       "total_listings": 113
-    },
-    {
-      "card_id": 38066,
-      "name": "Froslass",
-      "set_id": 5500133,
-      "set_name": "Generations: Radiant Collection",
-      "number": "RC8/RC32",
-      "rarity": "Uncommon",
-      "printing": "Holofoil",
-      "market_price_usd": 5.36,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 150
     },
     {
       "card_id": 637,
@@ -118455,18 +118503,6 @@
       "total_listings": 57
     },
     {
-      "card_id": 27934,
-      "name": "Scizor EX",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "76/122",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.33,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 166
-    },
-    {
       "card_id": 28773,
       "name": "Mamoswine",
       "set_id": 5500155,
@@ -118753,18 +118789,6 @@
       "market_price_usd": 5.3,
       "market_price_as_of": "2026-11-17",
       "total_listings": 303
-    },
-    {
-      "card_id": 32145,
-      "name": "Psychic Energy",
-      "set_id": 5500089,
-      "set_name": "Generations",
-      "number": "79/83",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.3,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 152
     },
     {
       "card_id": 34988,
@@ -119463,6 +119487,18 @@
       "total_listings": 78
     },
     {
+      "card_id": 27934,
+      "name": "Scizor EX",
+      "set_id": 5500188,
+      "set_name": "XY - BREAKpoint",
+      "number": "76/122",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.24,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 178
+    },
+    {
       "card_id": 28099,
       "name": "Fluffy Berry",
       "set_id": 5500232,
@@ -119965,6 +120001,18 @@
       "market_price_usd": 5.18,
       "market_price_as_of": "2026-11-03",
       "total_listings": 111
+    },
+    {
+      "card_id": 38059,
+      "name": "Fletchling",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC25/RC32",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 5.18,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 146
     },
     {
       "card_id": 20254,
@@ -120783,6 +120831,18 @@
       "total_listings": 73
     },
     {
+      "card_id": 38060,
+      "name": "Yveltal",
+      "set_id": 5500133,
+      "set_name": "Generations: Radiant Collection",
+      "number": "RC16/RC32",
+      "rarity": "Uncommon",
+      "printing": "Holofoil",
+      "market_price_usd": 5.12,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 207
+    },
+    {
       "card_id": 4359,
       "name": "Hop's Dubwool (Best Buy Exclusive)",
       "set_id": 5500123,
@@ -121263,6 +121323,18 @@
       "total_listings": 26
     },
     {
+      "card_id": 38804,
+      "name": "Meditite - 9/12",
+      "set_id": 5500172,
+      "set_name": "McDonald's Promos 2015",
+      "number": "009/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.08,
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 68
+    },
+    {
       "card_id": 6169,
       "name": "Ordinary Rod - 171/202",
       "set_id": 5500194,
@@ -121585,18 +121657,6 @@
       "market_price_usd": 5.04,
       "market_price_as_of": "2026-10-30",
       "total_listings": 142
-    },
-    {
-      "card_id": 27925,
-      "name": "Suicune",
-      "set_id": 5500188,
-      "set_name": "XY - BREAKpoint",
-      "number": "30/122",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.04,
-      "market_price_as_of": "2026-10-27",
-      "total_listings": 147
     },
     {
       "card_id": 31446,
@@ -122111,8 +122171,8 @@
       "rarity": "Code Card",
       "printing": "Normal",
       "market_price_usd": 5.0,
-      "market_price_as_of": "2026-10-28",
-      "total_listings": 3
+      "market_price_as_of": "2026-12-15",
+      "total_listings": 2
     },
     {
       "card_id": 27484,
