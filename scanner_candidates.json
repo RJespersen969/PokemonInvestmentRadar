@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-16T18:13:01.895584+00:00",
+  "generated_at": "2026-12-17T14:31:36.459813+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 114,
+  "next_set_index": 119,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 10,
-  "total_candidates": 10219,
-  "cards_with_price_history": 28658,
+  "api_calls": 8,
+  "total_candidates": 10224,
+  "cards_with_price_history": 28667,
   "candidates": [
     {
       "card_id": 15396,
@@ -721,6 +721,18 @@
       "market_price_usd": 194.98,
       "market_price_as_of": "2026-11-13",
       "total_listings": 70
+    },
+    {
+      "card_id": 25688,
+      "name": "Kyogre EX (148 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "148/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 194.87,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 40
     },
     {
       "card_id": 33541,
@@ -1515,18 +1527,6 @@
       "total_listings": 19
     },
     {
-      "card_id": 25688,
-      "name": "Kyogre EX (148 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "148/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 181.16,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 30
-    },
-    {
       "card_id": 34917,
       "name": "Gardevoir ex (Delta Species)",
       "set_id": 5500221,
@@ -1753,18 +1753,6 @@
       "market_price_usd": 178.22,
       "market_price_as_of": "2026-11-22",
       "total_listings": 31
-    },
-    {
-      "card_id": 25678,
-      "name": "Groudon EX (150 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "150/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 178.13,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 36
     },
     {
       "card_id": 22378,
@@ -2173,6 +2161,18 @@
       "market_price_usd": 173.9,
       "market_price_as_of": "2026-11-16",
       "total_listings": 13
+    },
+    {
+      "card_id": 27364,
+      "name": "Dragonite EX (108 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "108/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 173.73,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 37
     },
     {
       "card_id": 30651,
@@ -2607,6 +2607,18 @@
       "total_listings": 45
     },
     {
+      "card_id": 27630,
+      "name": "M Gengar EX",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "35/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 167.74,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 113
+    },
+    {
       "card_id": 31938,
       "name": "Shaymin EX (94 Full Art)",
       "set_id": 5500176,
@@ -2761,6 +2773,18 @@
       "market_price_usd": 165.94,
       "market_price_as_of": "2026-11-11",
       "total_listings": 7
+    },
+    {
+      "card_id": 25678,
+      "name": "Groudon EX (150 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "150/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 165.83,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 40
     },
     {
       "card_id": 33414,
@@ -2953,18 +2977,6 @@
       "market_price_usd": 163.66,
       "market_price_as_of": "2026-12-02",
       "total_listings": 18
-    },
-    {
-      "card_id": 27364,
-      "name": "Dragonite EX (108 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "108/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 163.61,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 43
     },
     {
       "card_id": 33492,
@@ -3795,18 +3807,6 @@
       "total_listings": 51
     },
     {
-      "card_id": 27630,
-      "name": "M Gengar EX",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "35/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 153.45,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 117
-    },
-    {
       "card_id": 30055,
       "name": "Blastoise",
       "set_id": 5500006,
@@ -4611,6 +4611,18 @@
       "total_listings": 63
     },
     {
+      "card_id": 27394,
+      "name": "M Lucario EX (Secret)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "113/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 147.54,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 74
+    },
+    {
       "card_id": 26052,
       "name": "Zubat (118)",
       "set_id": 5500160,
@@ -5199,18 +5211,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 27394,
-      "name": "M Lucario EX (Secret)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "113/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 142.45,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 67
-    },
-    {
       "card_id": 33319,
       "name": "Quagsire",
       "set_id": 5500226,
@@ -5389,18 +5389,6 @@
       "market_price_usd": 140.22,
       "market_price_as_of": "2026-11-16",
       "total_listings": 10
-    },
-    {
-      "card_id": 27334,
-      "name": "Lucario EX (107 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "107/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 140.07,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 77
     },
     {
       "card_id": 33148,
@@ -5617,6 +5605,18 @@
       "market_price_usd": 139.99,
       "market_price_as_of": "2026-12-15",
       "total_listings": 9
+    },
+    {
+      "card_id": 27334,
+      "name": "Lucario EX (107 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "107/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 139.87,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 63
     },
     {
       "card_id": 34817,
@@ -9699,18 +9699,6 @@
       "total_listings": 7
     },
     {
-      "card_id": 25703,
-      "name": "M Gardevoir EX (156 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "156/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 107.27,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 58
-    },
-    {
       "card_id": 33495,
       "name": "The Boss's Way",
       "set_id": 5500062,
@@ -9841,6 +9829,18 @@
       "market_price_usd": 105.69,
       "market_price_as_of": "2026-11-16",
       "total_listings": 31
+    },
+    {
+      "card_id": 25703,
+      "name": "M Gardevoir EX (156 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "156/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 105.67,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 64
     },
     {
       "card_id": 26466,
@@ -12495,18 +12495,6 @@
       "total_listings": 81
     },
     {
-      "card_id": 25704,
-      "name": "M Aggron EX (154 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "154/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 94.12,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 65
-    },
-    {
       "card_id": 30338,
       "name": "Charmander",
       "set_id": 5500082,
@@ -12961,6 +12949,18 @@
       "market_price_usd": 91.84,
       "market_price_as_of": "2026-12-13",
       "total_listings": 34
+    },
+    {
+      "card_id": 25704,
+      "name": "M Aggron EX (154 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "154/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 91.76,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 63
     },
     {
       "card_id": 1001,
@@ -14221,18 +14221,6 @@
       "market_price_usd": 86.36,
       "market_price_as_of": "2026-11-22",
       "total_listings": 10
-    },
-    {
-      "card_id": 27595,
-      "name": "Gengar EX",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "34/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 86.31,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 139
     },
     {
       "card_id": 34208,
@@ -15723,6 +15711,18 @@
       "total_listings": 6
     },
     {
+      "card_id": 27595,
+      "name": "Gengar EX",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "34/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 80.07,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 128
+    },
+    {
       "card_id": 32057,
       "name": "Nidoking",
       "set_id": 5500230,
@@ -16947,6 +16947,18 @@
       "total_listings": 36
     },
     {
+      "card_id": 25684,
+      "name": "Gardevoir EX (155 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "155/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 76.47,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 53
+    },
+    {
       "card_id": 38453,
       "name": "Pikachu (Surfing)",
       "set_id": 5500075,
@@ -18013,18 +18025,6 @@
       "market_price_usd": 73.0,
       "market_price_as_of": "2026-10-31",
       "total_listings": 9
-    },
-    {
-      "card_id": 25684,
-      "name": "Gardevoir EX (155 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "155/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 72.89,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 44
     },
     {
       "card_id": 6783,
@@ -20151,6 +20151,18 @@
       "total_listings": 114
     },
     {
+      "card_id": 25610,
+      "name": "Primal Groudon EX (Omega)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "86/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 66.11,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 64
+    },
+    {
       "card_id": 4775,
       "name": "Mewtwo - 056/172 (Cosmos Holo)",
       "set_id": 5500123,
@@ -21099,6 +21111,18 @@
       "total_listings": 84
     },
     {
+      "card_id": 25618,
+      "name": "Primal Kyogre EX (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "55/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 63.85,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 114
+    },
+    {
       "card_id": 37860,
       "name": "Ceruledge - 014 [Staff]",
       "set_id": 5500111,
@@ -21841,18 +21865,6 @@
       "market_price_usd": 61.85,
       "market_price_as_of": "2026-12-15",
       "total_listings": 89
-    },
-    {
-      "card_id": 25618,
-      "name": "Primal Kyogre EX (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "55/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 61.83,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 128
     },
     {
       "card_id": 29979,
@@ -24099,18 +24111,6 @@
       "total_listings": 49
     },
     {
-      "card_id": 25701,
-      "name": "Wailord EX (147 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "147/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 57.18,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 53
-    },
-    {
       "card_id": 21361,
       "name": "Origin Forme Dialga V (Alternate Full Art)",
       "set_id": 5500099,
@@ -24361,6 +24361,18 @@
       "market_price_usd": 56.14,
       "market_price_as_of": "2026-12-15",
       "total_listings": 363
+    },
+    {
+      "card_id": 25701,
+      "name": "Wailord EX (147 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "147/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 56.0,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 43
     },
     {
       "card_id": 33512,
@@ -24771,6 +24783,18 @@
       "total_listings": 42
     },
     {
+      "card_id": 27699,
+      "name": "M Manectric EX (120 Secret Rare)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "120/119",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 55.15,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 81
+    },
+    {
       "card_id": 37857,
       "name": "Alakazam - 009 (Pokemon Center Exclusive)",
       "set_id": 5500111,
@@ -25179,18 +25203,6 @@
       "total_listings": 155
     },
     {
-      "card_id": 25610,
-      "name": "Primal Groudon EX (Omega)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "86/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 54.63,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 61
-    },
-    {
       "card_id": 28063,
       "name": "Cyndaquil",
       "set_id": 5500232,
@@ -25407,6 +25419,18 @@
       "total_listings": 286
     },
     {
+      "card_id": 25674,
+      "name": "Sharpedo EX (152 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "152/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 54.29,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 64
+    },
+    {
       "card_id": 33732,
       "name": "Machoke",
       "set_id": 5500007,
@@ -25525,18 +25549,6 @@
       "market_price_usd": 53.87,
       "market_price_as_of": "2026-11-01",
       "total_listings": 46
-    },
-    {
-      "card_id": 27699,
-      "name": "M Manectric EX (120 Secret Rare)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "120/119",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 53.84,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 83
     },
     {
       "card_id": 33766,
@@ -26125,18 +26137,6 @@
       "market_price_usd": 52.52,
       "market_price_as_of": "2026-11-30",
       "total_listings": 164
-    },
-    {
-      "card_id": 27387,
-      "name": "M Heracross EX (Secret)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "112/111",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 52.51,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 101
     },
     {
       "card_id": 25768,
@@ -27243,18 +27243,6 @@
       "total_listings": 98
     },
     {
-      "card_id": 25674,
-      "name": "Sharpedo EX (152 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "152/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 50.09,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 59
-    },
-    {
       "card_id": 6136,
       "name": "Whimsicott VSTAR - 065/172",
       "set_id": 5500194,
@@ -28311,6 +28299,18 @@
       "total_listings": 25
     },
     {
+      "card_id": 38818,
+      "name": "Pikachu - 5/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "005/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 49.01,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 42
+    },
+    {
       "card_id": 31265,
       "name": "Caterpie",
       "set_id": 5500037,
@@ -28621,6 +28621,18 @@
       "market_price_usd": 48.62,
       "market_price_as_of": "2026-11-02",
       "total_listings": 22
+    },
+    {
+      "card_id": 27303,
+      "name": "M Lucario EX",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "55/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 48.6,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 130
     },
     {
       "card_id": 27986,
@@ -29125,6 +29137,18 @@
       "market_price_usd": 47.71,
       "market_price_as_of": "2026-12-10",
       "total_listings": 41
+    },
+    {
+      "card_id": 27387,
+      "name": "M Heracross EX (Secret)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "112/111",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 47.65,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 100
     },
     {
       "card_id": 20780,
@@ -30375,18 +30399,6 @@
       "total_listings": 81
     },
     {
-      "card_id": 25662,
-      "name": "Aggron EX (153 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "153/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 45.65,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 55
-    },
-    {
       "card_id": 35954,
       "name": "Spinda",
       "set_id": 5500223,
@@ -31011,18 +31023,6 @@
       "total_listings": 23
     },
     {
-      "card_id": 38818,
-      "name": "Pikachu - 5/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "005/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 44.86,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 35
-    },
-    {
       "card_id": 2136342,
       "name": "N's Zekrom - 031 (Pokemon Center Exclusive)",
       "set_id": 5500111,
@@ -31033,6 +31033,18 @@
       "market_price_usd": 44.83,
       "market_price_as_of": "2026-11-25",
       "total_listings": 198
+    },
+    {
+      "card_id": 25662,
+      "name": "Aggron EX (153 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "153/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 44.83,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 46
     },
     {
       "card_id": 32312,
@@ -34203,18 +34215,6 @@
       "total_listings": 23
     },
     {
-      "card_id": 27303,
-      "name": "M Lucario EX",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "55/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 40.51,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 151
-    },
-    {
       "card_id": 25873,
       "name": "Marill",
       "set_id": 5500011,
@@ -34395,6 +34395,18 @@
       "total_listings": 85
     },
     {
+      "card_id": 27328,
+      "name": "Heracross EX (105 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "105/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 40.28,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 73
+    },
+    {
       "card_id": 28890,
       "name": "Dragonite VSTAR (Secret)",
       "set_id": 5500021,
@@ -34429,18 +34441,6 @@
       "market_price_usd": 40.24,
       "market_price_as_of": "2026-12-12",
       "total_listings": 62
-    },
-    {
-      "card_id": 27328,
-      "name": "Heracross EX (105 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "105/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 40.21,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 72
     },
     {
       "card_id": 28232,
@@ -34597,18 +34597,6 @@
       "market_price_usd": 40.06,
       "market_price_as_of": "2026-12-11",
       "total_listings": 80
-    },
-    {
-      "card_id": 27332,
-      "name": "Korrina (111 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "111/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 40.05,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 104
     },
     {
       "card_id": 18686,
@@ -35571,18 +35559,6 @@
       "total_listings": 44
     },
     {
-      "card_id": 27319,
-      "name": "Fossil Researcher (110 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "110/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 39.21,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 47
-    },
-    {
       "card_id": 16224,
       "name": "Slowpoke - 204/198",
       "set_id": 5500032,
@@ -35629,6 +35605,18 @@
       "market_price_usd": 39.16,
       "market_price_as_of": "2026-11-07",
       "total_listings": 49
+    },
+    {
+      "card_id": 27332,
+      "name": "Korrina (111 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "111/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 39.15,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 110
     },
     {
       "card_id": 5666,
@@ -36025,6 +36013,18 @@
       "market_price_usd": 38.77,
       "market_price_as_of": "2026-12-10",
       "total_listings": 97
+    },
+    {
+      "card_id": 27319,
+      "name": "Fossil Researcher (110 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "110/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 38.75,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 72
     },
     {
       "card_id": 33250,
@@ -40539,6 +40539,18 @@
       "total_listings": 8
     },
     {
+      "card_id": 25695,
+      "name": "Camerupt EX (146 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "146/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 34.32,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 67
+    },
+    {
       "card_id": 26218,
       "name": "Xerneas GX (Full Art)",
       "set_id": 5500192,
@@ -40897,6 +40909,18 @@
       "market_price_usd": 34.01,
       "market_price_as_of": "2026-12-13",
       "total_listings": 3
+    },
+    {
+      "card_id": 27287,
+      "name": "Sylveon",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "72/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 34.01,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 128
     },
     {
       "card_id": 25742,
@@ -41643,6 +41667,18 @@
       "total_listings": 331
     },
     {
+      "card_id": 27315,
+      "name": "Seismitoad EX (106 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "106/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 33.24,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 62
+    },
+    {
       "card_id": 13698,
       "name": "Genesect ex - 169/086",
       "set_id": 5500093,
@@ -41677,18 +41713,6 @@
       "market_price_usd": 33.23,
       "market_price_as_of": "2026-11-20",
       "total_listings": 68
-    },
-    {
-      "card_id": 27287,
-      "name": "Sylveon",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "72/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 33.2,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 107
     },
     {
       "card_id": 31997,
@@ -42135,6 +42159,18 @@
       "total_listings": 183
     },
     {
+      "card_id": 25692,
+      "name": "Teammates (160 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "160/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 32.73,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 81
+    },
+    {
       "card_id": 22757,
       "name": "Mallow (Full Art)",
       "set_id": 5500036,
@@ -42435,18 +42471,6 @@
       "total_listings": 113
     },
     {
-      "card_id": 25630,
-      "name": "Swampert (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "36/160",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 32.47,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 107
-    },
-    {
       "card_id": 35973,
       "name": "Vibrava",
       "set_id": 5500223,
@@ -42517,6 +42541,18 @@
       "market_price_usd": 32.42,
       "market_price_as_of": "2026-12-10",
       "total_listings": 28
+    },
+    {
+      "card_id": 27598,
+      "name": "Gengar Spirit Link",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "95/119",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 32.41,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 191
     },
     {
       "card_id": 36802,
@@ -42613,6 +42649,18 @@
       "market_price_usd": 32.29,
       "market_price_as_of": "2026-11-14",
       "total_listings": 49
+    },
+    {
+      "card_id": 25630,
+      "name": "Swampert (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "36/160",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 32.27,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 105
     },
     {
       "card_id": 2155089,
@@ -42877,18 +42925,6 @@
       "market_price_usd": 31.99,
       "market_price_as_of": "2026-11-04",
       "total_listings": 138
-    },
-    {
-      "card_id": 25692,
-      "name": "Teammates (160 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "160/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 31.97,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 74
     },
     {
       "card_id": 6762,
@@ -44451,18 +44487,6 @@
       "total_listings": 10
     },
     {
-      "card_id": 27315,
-      "name": "Seismitoad EX (106 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "106/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.46,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 63
-    },
-    {
       "card_id": 12652,
       "name": "Eevee - 155/214 (Let's Play, Eevee!) (Cracked Ice Holo)",
       "set_id": 5500101,
@@ -44799,18 +44823,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 25632,
-      "name": "M Gardevoir EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "106/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 30.18,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 158
-    },
-    {
       "card_id": 27009,
       "name": "Scizor",
       "set_id": 5500140,
@@ -45143,8 +45155,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 30.0,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 7
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 12
     },
     {
       "card_id": 6647,
@@ -45351,18 +45363,6 @@
       "total_listings": 274
     },
     {
-      "card_id": 27326,
-      "name": "Hawlucha EX",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "64/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 29.97,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 69
-    },
-    {
       "card_id": 20799,
       "name": "Metagross - 178/162",
       "set_id": 5500066,
@@ -45385,18 +45385,6 @@
       "market_price_usd": 29.96,
       "market_price_as_of": "2026-11-08",
       "total_listings": 52
-    },
-    {
-      "card_id": 25695,
-      "name": "Camerupt EX (146 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "146/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 29.95,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 66
     },
     {
       "card_id": 36112,
@@ -46203,18 +46191,6 @@
       "total_listings": 52
     },
     {
-      "card_id": 27598,
-      "name": "Gengar Spirit Link",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "95/119",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 29.24,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 123
-    },
-    {
       "card_id": 34289,
       "name": "Jolteon",
       "set_id": 5500102,
@@ -46321,6 +46297,18 @@
       "market_price_usd": 29.14,
       "market_price_as_of": "2026-11-08",
       "total_listings": 127
+    },
+    {
+      "card_id": 25632,
+      "name": "M Gardevoir EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "106/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 29.12,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 178
     },
     {
       "card_id": 26534,
@@ -47331,6 +47319,18 @@
       "total_listings": 87
     },
     {
+      "card_id": 27326,
+      "name": "Hawlucha EX",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "64/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 28.27,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 69
+    },
+    {
       "card_id": 31273,
       "name": "Sunkern",
       "set_id": 5500037,
@@ -48313,6 +48313,18 @@
       "market_price_usd": 27.36,
       "market_price_as_of": "2026-12-11",
       "total_listings": 9
+    },
+    {
+      "card_id": 25552,
+      "name": "Torchic (Omega)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "26/160",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 27.36,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 229
     },
     {
       "card_id": 36747,
@@ -49863,6 +49875,18 @@
       "total_listings": 209
     },
     {
+      "card_id": 27280,
+      "name": "Pikachu",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "27/111",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 26.17,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 414
+    },
+    {
       "card_id": 33761,
       "name": "Raticate",
       "set_id": 5500007,
@@ -50283,6 +50307,18 @@
       "total_listings": 24
     },
     {
+      "card_id": 25696,
+      "name": "Archie's Ace in the Hole (157 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "157/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.9,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 71
+    },
+    {
       "card_id": 29157,
       "name": "Dialga (5)",
       "set_id": 5500008,
@@ -50667,18 +50703,6 @@
       "total_listings": 329
     },
     {
-      "card_id": 27658,
-      "name": "AZ (117 Full Art)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "117/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.59,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 87
-    },
-    {
       "card_id": 14349,
       "name": "Tepig - 096/086",
       "set_id": 5500153,
@@ -50713,6 +50737,18 @@
       "market_price_usd": 25.57,
       "market_price_as_of": "2026-12-15",
       "total_listings": 170
+    },
+    {
+      "card_id": 25664,
+      "name": "Switch (163 Secret Rare)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "163/160",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.56,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 32
     },
     {
       "card_id": 33859,
@@ -51051,18 +51087,6 @@
       "total_listings": 50
     },
     {
-      "card_id": 25664,
-      "name": "Switch (163 Secret Rare)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "163/160",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.37,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 51
-    },
-    {
       "card_id": 28550,
       "name": "Pokemon Fan Club (106 Full Art)",
       "set_id": 5500019,
@@ -51229,18 +51253,6 @@
       "market_price_usd": 25.25,
       "market_price_as_of": "2026-11-02",
       "total_listings": 76
-    },
-    {
-      "card_id": 25698,
-      "name": "Enhanced Hammer (162 Secret Rare)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "162/160",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.23,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 57
     },
     {
       "card_id": 28087,
@@ -51481,18 +51493,6 @@
       "market_price_usd": 25.09,
       "market_price_as_of": "2026-12-12",
       "total_listings": 62
-    },
-    {
-      "card_id": 25696,
-      "name": "Archie's Ace in the Hole (157 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "157/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 25.09,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 76
     },
     {
       "card_id": 6319,
@@ -51961,6 +51961,18 @@
       "market_price_usd": 24.95,
       "market_price_as_of": "2026-11-15",
       "total_listings": 76
+    },
+    {
+      "card_id": 27658,
+      "name": "AZ (117 Full Art)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "117/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.94,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 104
     },
     {
       "card_id": 31285,
@@ -52515,6 +52527,18 @@
       "total_listings": 95
     },
     {
+      "card_id": 27670,
+      "name": "Florges EX (116 Full Art)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "116/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.51,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 53
+    },
+    {
       "card_id": 34051,
       "name": "Dodrio",
       "set_id": 5500222,
@@ -52887,6 +52911,18 @@
       "total_listings": 57
     },
     {
+      "card_id": 38827,
+      "name": "Honedge - 7/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "007/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 24.25,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 86
+    },
+    {
       "card_id": 4322,
       "name": "Umbreon - 130/197 (GameStop Exclusive)",
       "set_id": 5500123,
@@ -53079,18 +53115,6 @@
       "total_listings": 9
     },
     {
-      "card_id": 25605,
-      "name": "Dive Ball (161 Secret Rare)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "161/160",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.14,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 56
-    },
-    {
       "card_id": 26710,
       "name": "Kingdra EX (Full Art)",
       "set_id": 5500169,
@@ -53113,6 +53137,18 @@
       "market_price_usd": 24.11,
       "market_price_as_of": "2026-12-05",
       "total_listings": 79
+    },
+    {
+      "card_id": 25605,
+      "name": "Dive Ball (161 Secret Rare)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "161/160",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.1,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 65
     },
     {
       "card_id": 30373,
@@ -53461,18 +53497,6 @@
       "market_price_usd": 23.88,
       "market_price_as_of": "2026-11-17",
       "total_listings": 106
-    },
-    {
-      "card_id": 27280,
-      "name": "Pikachu",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "27/111",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 23.87,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 310
     },
     {
       "card_id": 31773,
@@ -53835,6 +53859,42 @@
       "total_listings": 57
     },
     {
+      "card_id": 25676,
+      "name": "Maxie's Hidden Ball Trick (158 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "158/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.55,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 75
+    },
+    {
+      "card_id": 25698,
+      "name": "Enhanced Hammer (162 Secret Rare)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "162/160",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.55,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 77
+    },
+    {
+      "card_id": 38825,
+      "name": "Froakie - 4/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "004/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 23.55,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 60
+    },
+    {
       "card_id": 5735,
       "name": "Dragapult ex - 130/167",
       "set_id": 5500194,
@@ -53881,6 +53941,18 @@
       "market_price_usd": 23.52,
       "market_price_as_of": "2026-12-07",
       "total_listings": 65
+    },
+    {
+      "card_id": 25708,
+      "name": "Trevenant EX (145 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "145/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 23.52,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 51
     },
     {
       "card_id": 29897,
@@ -54195,18 +54267,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 27670,
-      "name": "Florges EX (116 Full Art)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "116/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.37,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 42
-    },
-    {
       "card_id": 32485,
       "name": "Emolga",
       "set_id": 5500207,
@@ -54387,18 +54447,6 @@
       "total_listings": 300
     },
     {
-      "card_id": 25676,
-      "name": "Maxie's Hidden Ball Trick (158 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "158/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.28,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 84
-    },
-    {
       "card_id": 30170,
       "name": "Pecharunt ex - 093/064",
       "set_id": 5500139,
@@ -54481,18 +54529,6 @@
       "market_price_usd": 23.22,
       "market_price_as_of": "2026-12-11",
       "total_listings": 29
-    },
-    {
-      "card_id": 25708,
-      "name": "Trevenant EX (145 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "145/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.22,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 58
     },
     {
       "card_id": 32008,
@@ -54805,6 +54841,18 @@
       "market_price_usd": 22.96,
       "market_price_as_of": "2026-11-26",
       "total_listings": 343
+    },
+    {
+      "card_id": 25604,
+      "name": "Kyogre EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "54/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.96,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 93
     },
     {
       "card_id": 19888,
@@ -56643,6 +56691,18 @@
       "total_listings": 11
     },
     {
+      "card_id": 25631,
+      "name": "M Aggron EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "94/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.76,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 124
+    },
+    {
       "card_id": 31561,
       "name": "Luxray GL",
       "set_id": 5500173,
@@ -57387,18 +57447,6 @@
       "total_listings": 141
     },
     {
-      "card_id": 25631,
-      "name": "M Aggron EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "94/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 21.25,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 114
-    },
-    {
       "card_id": 32062,
       "name": "VS Seeker",
       "set_id": 5500230,
@@ -57433,6 +57481,18 @@
       "market_price_usd": 21.25,
       "market_price_as_of": "2026-12-10",
       "total_listings": 82
+    },
+    {
+      "card_id": 25652,
+      "name": "Professor Birch's Observations (159 Full Art)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "159/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.24,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 36
     },
     {
       "card_id": 29385,
@@ -58609,18 +58669,6 @@
       "market_price_usd": 20.62,
       "market_price_as_of": "2026-12-08",
       "total_listings": 43
-    },
-    {
-      "card_id": 38827,
-      "name": "Honedge - 7/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "007/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 20.62,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 80
     },
     {
       "card_id": 32857,
@@ -60891,18 +60939,6 @@
       "total_listings": 280
     },
     {
-      "card_id": 38823,
-      "name": "Inkay - 6/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "006/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 19.75,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 62
-    },
-    {
       "card_id": 38133,
       "name": "Flareon",
       "set_id": 5500144,
@@ -61227,18 +61263,6 @@
       "total_listings": 16
     },
     {
-      "card_id": 25552,
-      "name": "Torchic (Omega)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "26/160",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.57,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 206
-    },
-    {
       "card_id": 36677,
       "name": "Mr. Mime (22)",
       "set_id": 5500126,
@@ -61273,18 +61297,6 @@
       "market_price_usd": 19.54,
       "market_price_as_of": "2026-12-11",
       "total_listings": 1
-    },
-    {
-      "card_id": 25604,
-      "name": "Kyogre EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "54/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.54,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 111
     },
     {
       "card_id": 14637,
@@ -61335,6 +61347,18 @@
       "total_listings": 421
     },
     {
+      "card_id": 25562,
+      "name": "Nidoqueen (Omega)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "69/160",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 19.52,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 213
+    },
+    {
       "card_id": 35013,
       "name": "Chimchar (56)",
       "set_id": 5500174,
@@ -61381,18 +61405,6 @@
       "market_price_usd": 19.5,
       "market_price_as_of": "2026-12-02",
       "total_listings": 54
-    },
-    {
-      "card_id": 38825,
-      "name": "Froakie - 4/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "004/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 19.49,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 56
     },
     {
       "card_id": 16069,
@@ -61609,18 +61621,6 @@
       "market_price_usd": 19.4,
       "market_price_as_of": "2026-12-13",
       "total_listings": 25
-    },
-    {
-      "card_id": 25652,
-      "name": "Professor Birch's Observations (159 Full Art)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "159/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 19.4,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 24
     },
     {
       "card_id": 13981,
@@ -62655,6 +62655,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 27661,
+      "name": "Manectric EX (113 Full Art)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "113/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.91,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 77
+    },
+    {
       "card_id": 6628,
       "name": "Delibird - 38/149 (Pokemon League) [2nd Place]",
       "set_id": 5500087,
@@ -62701,18 +62713,6 @@
       "market_price_usd": 18.88,
       "market_price_as_of": "2026-11-10",
       "total_listings": 164
-    },
-    {
-      "card_id": 27661,
-      "name": "Manectric EX (113 Full Art)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "113/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.87,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 74
     },
     {
       "card_id": 33200,
@@ -62833,18 +62833,6 @@
       "market_price_usd": 18.84,
       "market_price_as_of": "2026-11-19",
       "total_listings": 61
-    },
-    {
-      "card_id": 27682,
-      "name": "Malamar EX (115 Full Art)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "115/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.83,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 71
     },
     {
       "card_id": 5164,
@@ -63075,6 +63063,18 @@
       "total_listings": 28
     },
     {
+      "card_id": 27682,
+      "name": "Malamar EX (115 Full Art)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "115/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.72,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 79
+    },
+    {
       "card_id": 33204,
       "name": "Corphish - 062/110",
       "set_id": 5500220,
@@ -63169,6 +63169,18 @@
       "market_price_usd": 18.69,
       "market_price_as_of": "2026-12-09",
       "total_listings": 29
+    },
+    {
+      "card_id": 27286,
+      "name": "Dragonite EX",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "74/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.68,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 184
     },
     {
       "card_id": 32733,
@@ -63889,18 +63901,6 @@
       "market_price_usd": 18.42,
       "market_price_as_of": "2026-10-31",
       "total_listings": 37
-    },
-    {
-      "card_id": 25562,
-      "name": "Nidoqueen (Omega)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "69/160",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 18.42,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 172
     },
     {
       "card_id": 25806,
@@ -65055,6 +65055,18 @@
       "total_listings": 142
     },
     {
+      "card_id": 25686,
+      "name": "Sceptile (Omega)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "9/160",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.9,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 147
+    },
+    {
       "card_id": 26845,
       "name": "Gyarados GX",
       "set_id": 5500043,
@@ -65197,18 +65209,6 @@
       "market_price_usd": 17.83,
       "market_price_as_of": "2026-12-15",
       "total_listings": 9
-    },
-    {
-      "card_id": 38828,
-      "name": "Fennekin - 3/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "003/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 17.82,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 61
     },
     {
       "card_id": 19914,
@@ -65425,18 +65425,6 @@
       "market_price_usd": 17.72,
       "market_price_as_of": "2026-12-11",
       "total_listings": 7
-    },
-    {
-      "card_id": 25686,
-      "name": "Sceptile (Omega)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "9/160",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.7,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 140
     },
     {
       "card_id": 34755,
@@ -65833,6 +65821,18 @@
       "market_price_usd": 17.5,
       "market_price_as_of": "2026-11-04",
       "total_listings": 16
+    },
+    {
+      "card_id": 36998,
+      "name": "Jigglypuff (#12)",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "12/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 17.5,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 2
     },
     {
       "card_id": 628,
@@ -67443,18 +67443,6 @@
       "total_listings": 83
     },
     {
-      "card_id": 25590,
-      "name": "Rhyperior (Omega)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "77/160",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.78,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 115
-    },
-    {
       "card_id": 32304,
       "name": "Dark Ariados",
       "set_id": 5500156,
@@ -67525,18 +67513,6 @@
       "market_price_usd": 16.74,
       "market_price_as_of": "2026-11-25",
       "total_listings": 50
-    },
-    {
-      "card_id": 27286,
-      "name": "Dragonite EX",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "74/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.74,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 192
     },
     {
       "card_id": 33700,
@@ -67693,18 +67669,6 @@
       "market_price_usd": 16.68,
       "market_price_as_of": "2026-11-26",
       "total_listings": 327
-    },
-    {
-      "card_id": 27647,
-      "name": "Lysandre's Trump Card (118 Full Art)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "118/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.68,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 91
     },
     {
       "card_id": 23202,
@@ -67981,6 +67945,18 @@
       "market_price_usd": 16.56,
       "market_price_as_of": "2026-11-10",
       "total_listings": 223
+    },
+    {
+      "card_id": 25574,
+      "name": "Tentacool (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "71/160",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.55,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 269
     },
     {
       "card_id": 29480,
@@ -68655,6 +68631,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 38828,
+      "name": "Fennekin - 3/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "003/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 16.34,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 64
+    },
+    {
       "card_id": 32240,
       "name": "Girafarig",
       "set_id": 5500156,
@@ -68991,18 +68979,6 @@
       "total_listings": 68
     },
     {
-      "card_id": 25574,
-      "name": "Tentacool (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "71/160",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.17,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 211
-    },
-    {
       "card_id": 38135,
       "name": "Zekrom",
       "set_id": 5500144,
@@ -69241,6 +69217,18 @@
       "market_price_usd": 16.08,
       "market_price_as_of": "2026-11-25",
       "total_listings": 157
+    },
+    {
+      "card_id": 25608,
+      "name": "Kingdra (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "108/160",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.08,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 144
     },
     {
       "card_id": 26975,
@@ -69507,6 +69495,30 @@
       "total_listings": 268
     },
     {
+      "card_id": 38822,
+      "name": "Fletchling - 11/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "011/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 15.96,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 76
+    },
+    {
+      "card_id": 38823,
+      "name": "Inkay - 6/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "006/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 15.96,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 63
+    },
+    {
       "card_id": 29191,
       "name": "Palkia",
       "set_id": 5500008,
@@ -69553,18 +69565,6 @@
       "market_price_usd": 15.94,
       "market_price_as_of": "2026-12-12",
       "total_listings": 86
-    },
-    {
-      "card_id": 27300,
-      "name": "Tyrantrum",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "62/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.94,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 307
     },
     {
       "card_id": 38260,
@@ -69673,18 +69673,6 @@
       "market_price_usd": 15.89,
       "market_price_as_of": "2026-10-31",
       "total_listings": 103
-    },
-    {
-      "card_id": 27338,
-      "name": "M Heracross EX",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "5/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.89,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 161
     },
     {
       "card_id": 29394,
@@ -69805,6 +69793,18 @@
       "market_price_usd": 15.86,
       "market_price_as_of": "2026-11-16",
       "total_listings": 69
+    },
+    {
+      "card_id": 27338,
+      "name": "M Heracross EX",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "5/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.85,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 159
     },
     {
       "card_id": 33664,
@@ -69987,18 +69987,6 @@
       "total_listings": 159
     },
     {
-      "card_id": 25602,
-      "name": "Groudon EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "85/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.79,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 100
-    },
-    {
       "card_id": 1861,
       "name": "Time-Space Distortion - 2008 (Paul Atanassov)",
       "set_id": 5500029,
@@ -70141,6 +70129,30 @@
       "market_price_usd": 15.71,
       "market_price_as_of": "2026-11-12",
       "total_listings": 180
+    },
+    {
+      "card_id": 25602,
+      "name": "Groudon EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "85/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.7,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 91
+    },
+    {
+      "card_id": 27323,
+      "name": "Battle Reporter (109 Full Art)",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "109/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.69,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 98
     },
     {
       "card_id": 27857,
@@ -70335,6 +70347,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 27647,
+      "name": "Lysandre's Trump Card (118 Full Art)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "118/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.62,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 98
+    },
+    {
       "card_id": 32832,
       "name": "Cyndaquil (57)",
       "set_id": 5500205,
@@ -70381,18 +70405,6 @@
       "market_price_usd": 15.6,
       "market_price_as_of": "2026-12-15",
       "total_listings": 91
-    },
-    {
-      "card_id": 27323,
-      "name": "Battle Reporter (109 Full Art)",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "109/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.6,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 100
     },
     {
       "card_id": 27842,
@@ -70873,6 +70885,18 @@
       "market_price_usd": 15.4,
       "market_price_as_of": "2026-11-29",
       "total_listings": 344
+    },
+    {
+      "card_id": 27340,
+      "name": "Lucario EX",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "54/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.4,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 68
     },
     {
       "card_id": 31297,
@@ -71497,18 +71521,6 @@
       "market_price_usd": 15.17,
       "market_price_as_of": "2026-11-19",
       "total_listings": 48
-    },
-    {
-      "card_id": 25608,
-      "name": "Kingdra (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "108/160",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.16,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 112
     },
     {
       "card_id": 32735,
@@ -72339,18 +72351,6 @@
       "total_listings": 10
     },
     {
-      "card_id": 38829,
-      "name": "Bunnelby - 10/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "010/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 14.99,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 93
-    },
-    {
       "card_id": 5271,
       "name": "Dialga (Japanese 11th Movie Commemoration Set)",
       "set_id": 5500123,
@@ -72997,6 +72997,18 @@
       "market_price_usd": 14.81,
       "market_price_as_of": "2026-11-10",
       "total_listings": 328
+    },
+    {
+      "card_id": 27300,
+      "name": "Tyrantrum",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "62/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.79,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 356
     },
     {
       "card_id": 23462,
@@ -74895,6 +74907,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 38829,
+      "name": "Bunnelby - 10/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "010/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 14.15,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 95
+    },
+    {
       "card_id": 21654,
       "name": "Serena (Secret)",
       "set_id": 5500161,
@@ -75265,18 +75289,6 @@
       "market_price_usd": 14.0,
       "market_price_as_of": "2026-11-01",
       "total_listings": 60
-    },
-    {
-      "card_id": 27340,
-      "name": "Lucario EX",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "54/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 14.0,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 58
     },
     {
       "card_id": 28168,
@@ -75651,6 +75663,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 25628,
+      "name": "Azumarill (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "104/160",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.89,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 101
+    },
+    {
       "card_id": 38265,
       "name": "Cinccino",
       "set_id": 5500098,
@@ -75889,6 +75913,18 @@
       "market_price_usd": 13.81,
       "market_price_as_of": "2026-11-22",
       "total_listings": 18
+    },
+    {
+      "card_id": 38819,
+      "name": "Snubbull - 8/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "008/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.81,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 50
     },
     {
       "card_id": 36886,
@@ -76213,18 +76249,6 @@
       "market_price_usd": 13.68,
       "market_price_as_of": "2026-11-30",
       "total_listings": 131
-    },
-    {
-      "card_id": 27668,
-      "name": "M Manectric EX",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "24/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 13.67,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 174
     },
     {
       "card_id": 29805,
@@ -77091,18 +77115,6 @@
       "total_listings": 38
     },
     {
-      "card_id": 25628,
-      "name": "Azumarill (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "104/160",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 13.4,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 78
-    },
-    {
       "card_id": 35348,
       "name": "Seadra - 40/97",
       "set_id": 5500224,
@@ -77427,18 +77439,6 @@
       "total_listings": 112
     },
     {
-      "card_id": 38826,
-      "name": "Chespin - 2/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "002/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 13.29,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 55
-    },
-    {
       "card_id": 23643,
       "name": "Mewtwo EX (61)",
       "set_id": 5500195,
@@ -77725,6 +77725,18 @@
       "market_price_usd": 13.19,
       "market_price_as_of": "2026-12-12",
       "total_listings": 67
+    },
+    {
+      "card_id": 27668,
+      "name": "M Manectric EX",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "24/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.19,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 167
     },
     {
       "card_id": 36128,
@@ -78279,6 +78291,18 @@
       "total_listings": 50
     },
     {
+      "card_id": 38826,
+      "name": "Chespin - 2/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "002/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.0,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 59
+    },
+    {
       "card_id": 31264,
       "name": "Clefairy",
       "set_id": 5500037,
@@ -78399,6 +78423,18 @@
       "total_listings": 167
     },
     {
+      "card_id": 25590,
+      "name": "Rhyperior (Omega)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "77/160",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.97,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 138
+    },
+    {
       "card_id": 35362,
       "name": "Taillow",
       "set_id": 5500224,
@@ -78409,18 +78445,6 @@
       "market_price_usd": 12.97,
       "market_price_as_of": "2026-11-15",
       "total_listings": 145
-    },
-    {
-      "card_id": 38822,
-      "name": "Fletchling - 11/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "011/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.97,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 58
     },
     {
       "card_id": 5923,
@@ -79899,6 +79923,18 @@
       "total_listings": 316
     },
     {
+      "card_id": 38824,
+      "name": "Weedle - 1/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "001/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.51,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 48
+    },
+    {
       "card_id": 100018031,
       "name": "Greninja ex - 148/128",
       "set_id": 5500219,
@@ -80379,18 +80415,6 @@
       "total_listings": 107
     },
     {
-      "card_id": 27295,
-      "name": "Aurorus",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "26/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 12.37,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 308
-    },
-    {
       "card_id": 34653,
       "name": "Golbat",
       "set_id": 5500231,
@@ -80545,18 +80569,6 @@
       "market_price_usd": 12.32,
       "market_price_as_of": "2026-11-15",
       "total_listings": 157
-    },
-    {
-      "card_id": 38824,
-      "name": "Weedle - 1/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "001/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.31,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 40
     },
     {
       "card_id": 14493,
@@ -80797,6 +80809,18 @@
       "market_price_usd": 12.25,
       "market_price_as_of": "2026-11-03",
       "total_listings": 26
+    },
+    {
+      "card_id": 36991,
+      "name": "Clefairy (#19)",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "19/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 12.25,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 3
     },
     {
       "card_id": 17369,
@@ -81915,6 +81939,18 @@
       "total_listings": 13
     },
     {
+      "card_id": 27299,
+      "name": "Leafeon",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "7/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.97,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 174
+    },
+    {
       "card_id": 37688,
       "name": "Professor's Research [Professor Rowan] - 147/172",
       "set_id": 5500026,
@@ -82033,6 +82069,18 @@
       "market_price_usd": 11.94,
       "market_price_as_of": "2026-12-05",
       "total_listings": 164
+    },
+    {
+      "card_id": 27295,
+      "name": "Aurorus",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "26/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.94,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 378
     },
     {
       "card_id": 36932,
@@ -82599,18 +82647,6 @@
       "total_listings": 103
     },
     {
-      "card_id": 27674,
-      "name": "Dialga EX",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "62/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.79,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 71
-    },
-    {
       "card_id": 33701,
       "name": "Lairon - 36/109",
       "set_id": 5500228,
@@ -82681,18 +82717,6 @@
       "market_price_usd": 11.77,
       "market_price_as_of": "2026-12-12",
       "total_listings": 155
-    },
-    {
-      "card_id": 27297,
-      "name": "Glaceon",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "19/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.77,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 127
     },
     {
       "card_id": 30459,
@@ -82849,6 +82873,18 @@
       "market_price_usd": 11.72,
       "market_price_as_of": "2026-11-14",
       "total_listings": 78
+    },
+    {
+      "card_id": 27674,
+      "name": "Dialga EX",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "62/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 11.71,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 79
     },
     {
       "card_id": 29135,
@@ -83355,18 +83391,6 @@
       "total_listings": 49
     },
     {
-      "card_id": 38819,
-      "name": "Snubbull - 8/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "008/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 11.57,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 44
-    },
-    {
       "card_id": 19717,
       "name": "Sceptile GX",
       "set_id": 5500141,
@@ -83823,6 +83847,18 @@
       "total_listings": 40
     },
     {
+      "card_id": 27297,
+      "name": "Glaceon",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "19/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.47,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 151
+    },
+    {
       "card_id": 28945,
       "name": "Double Dragon Energy",
       "set_id": 5500095,
@@ -83869,6 +83905,18 @@
       "market_price_usd": 11.45,
       "market_price_as_of": "2026-11-17",
       "total_listings": 227
+    },
+    {
+      "card_id": 38821,
+      "name": "Swirlix - 9/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "009/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 11.45,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 38
     },
     {
       "card_id": 13947,
@@ -85575,18 +85623,6 @@
       "total_listings": 276
     },
     {
-      "card_id": 38821,
-      "name": "Swirlix - 9/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "009/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 10.97,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 43
-    },
-    {
       "card_id": 30131,
       "name": "Okidogi",
       "set_id": 5500139,
@@ -86091,6 +86127,18 @@
       "total_listings": 51
     },
     {
+      "card_id": 27612,
+      "name": "Diancie",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "71/119",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.82,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 65
+    },
+    {
       "card_id": 27849,
       "name": "Rotom ex - 126/094",
       "set_id": 5500152,
@@ -86139,16 +86187,16 @@
       "total_listings": 81
     },
     {
-      "card_id": 27299,
-      "name": "Leafeon",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "7/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
+      "card_id": 25613,
+      "name": "Gardevoir EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "105/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
       "market_price_usd": 10.81,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 154
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 77
     },
     {
       "card_id": 13423,
@@ -86641,6 +86689,18 @@
       "market_price_usd": 10.69,
       "market_price_as_of": "2026-12-11",
       "total_listings": 31
+    },
+    {
+      "card_id": 25547,
+      "name": "Skitty",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "113/160",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.69,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 211
     },
     {
       "card_id": 29106,
@@ -88047,6 +88107,18 @@
       "total_listings": 15
     },
     {
+      "card_id": 25582,
+      "name": "Bidoof (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "117/160",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.32,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 252
+    },
+    {
       "card_id": 26297,
       "name": "Flying Pikachu",
       "set_id": 5500147,
@@ -88995,6 +89067,18 @@
       "total_listings": 127
     },
     {
+      "card_id": 36966,
+      "name": "Clefairy (#13)",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "13/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 10.08,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 6
+    },
+    {
       "card_id": 5888,
       "name": "Dedenne ex - 093/193",
       "set_id": 5500194,
@@ -89787,6 +89871,18 @@
       "total_listings": 27
     },
     {
+      "card_id": 38820,
+      "name": "Furfrou - 12/12",
+      "set_id": 5500200,
+      "set_name": "McDonald's Promos 2014",
+      "number": "012/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 9.99,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 75
+    },
+    {
       "card_id": 4197,
       "name": "Play! Pokemon Prize Pack Series Five",
       "set_id": 5500194,
@@ -90159,18 +90255,6 @@
       "total_listings": 99
     },
     {
-      "card_id": 38820,
-      "name": "Furfrou - 12/12",
-      "set_id": 5500200,
-      "set_name": "McDonald's Promos 2014",
-      "number": "012/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 9.89,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 72
-    },
-    {
       "card_id": 32479,
       "name": "Gothorita",
       "set_id": 5500207,
@@ -90279,30 +90363,6 @@
       "total_listings": 68
     },
     {
-      "card_id": 25547,
-      "name": "Skitty",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "113/160",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.85,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 134
-    },
-    {
-      "card_id": 25576,
-      "name": "Milotic",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "44/160",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.85,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 93
-    },
-    {
       "card_id": 32347,
       "name": "Trubbish",
       "set_id": 5500189,
@@ -90373,6 +90433,18 @@
       "market_price_usd": 9.83,
       "market_price_as_of": "2026-10-31",
       "total_listings": 98
+    },
+    {
+      "card_id": 27284,
+      "name": "Amaura",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "25/111",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.83,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 442
     },
     {
       "card_id": 32683,
@@ -90579,18 +90651,6 @@
       "total_listings": 159
     },
     {
-      "card_id": 27284,
-      "name": "Amaura",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "25/111",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.78,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 370
-    },
-    {
       "card_id": 18069,
       "name": "Slakoth - 212/191",
       "set_id": 5500180,
@@ -90685,18 +90745,6 @@
       "market_price_usd": 9.75,
       "market_price_as_of": "2026-12-10",
       "total_listings": 37
-    },
-    {
-      "card_id": 36966,
-      "name": "Clefairy (#13)",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "13/30",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 9.75,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 2
     },
     {
       "card_id": 38125,
@@ -91491,6 +91539,18 @@
       "total_listings": 115
     },
     {
+      "card_id": 27279,
+      "name": "Eevee",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "80/111",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.57,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 454
+    },
+    {
       "card_id": 28257,
       "name": "Genesect - BW99",
       "set_id": 5500091,
@@ -91861,18 +91921,6 @@
       "market_price_usd": 9.49,
       "market_price_as_of": "2026-11-15",
       "total_listings": 91
-    },
-    {
-      "card_id": 36991,
-      "name": "Clefairy (#19)",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "19/30",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 9.49,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 1
     },
     {
       "card_id": 100018063,
@@ -92295,18 +92343,6 @@
       "total_listings": 39
     },
     {
-      "card_id": 25613,
-      "name": "Gardevoir EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "105/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.39,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 75
-    },
-    {
       "card_id": 37480,
       "name": "Sightseer - 189a/214",
       "set_id": 5500060,
@@ -92449,18 +92485,6 @@
       "market_price_usd": 9.37,
       "market_price_as_of": "2026-12-11",
       "total_listings": 19
-    },
-    {
-      "card_id": 27279,
-      "name": "Eevee",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "80/111",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.36,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 380
     },
     {
       "card_id": 32532,
@@ -92725,6 +92749,18 @@
       "market_price_usd": 9.31,
       "market_price_as_of": "2026-12-10",
       "total_listings": 25
+    },
+    {
+      "card_id": 25576,
+      "name": "Milotic",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "44/160",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.31,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 135
     },
     {
       "card_id": 26132,
@@ -93375,18 +93411,6 @@
       "total_listings": 247
     },
     {
-      "card_id": 27612,
-      "name": "Diancie",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "71/119",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.15,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 56
-    },
-    {
       "card_id": 36986,
       "name": "Slakoth (#15)",
       "set_id": 5500012,
@@ -93395,8 +93419,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 9.15,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 0
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 6
     },
     {
       "card_id": 18596,
@@ -94393,6 +94417,18 @@
       "market_price_usd": 8.97,
       "market_price_as_of": "2026-12-15",
       "total_listings": 19
+    },
+    {
+      "card_id": 27291,
+      "name": "Tyrunt",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "61/111",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.96,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 515
     },
     {
       "card_id": 29204,
@@ -95521,18 +95557,6 @@
       "market_price_usd": 8.71,
       "market_price_as_of": "2026-12-05",
       "total_listings": 51
-    },
-    {
-      "card_id": 27291,
-      "name": "Tyrunt",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "61/111",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.71,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 433
     },
     {
       "card_id": 28961,
@@ -97827,18 +97851,6 @@
       "total_listings": 215
     },
     {
-      "card_id": 25582,
-      "name": "Bidoof (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "117/160",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.29,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 209
-    },
-    {
       "card_id": 35579,
       "name": "Shining Volcanion",
       "set_id": 5500058,
@@ -97885,6 +97897,18 @@
       "market_price_usd": 8.28,
       "market_price_as_of": "2026-11-26",
       "total_listings": 95
+    },
+    {
+      "card_id": 27594,
+      "name": "Battle Compressor",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "92/119",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.28,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 414
     },
     {
       "card_id": 29449,
@@ -99063,6 +99087,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 25575,
+      "name": "Ludicolo (Alpha)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "37/160",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.02,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 242
+    },
+    {
       "card_id": 29144,
       "name": "Mightyena",
       "set_id": 5500008,
@@ -99399,18 +99435,6 @@
       "total_listings": 60
     },
     {
-      "card_id": 27594,
-      "name": "Battle Compressor",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "92/119",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.99,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 336
-    },
-    {
       "card_id": 29103,
       "name": "Misdreavus",
       "set_id": 5500008,
@@ -99505,18 +99529,6 @@
       "market_price_usd": 7.99,
       "market_price_as_of": "2026-11-14",
       "total_listings": 141
-    },
-    {
-      "card_id": 36983,
-      "name": "Clefable (#28)",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "28/30",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 7.99,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 6
     },
     {
       "card_id": 762,
@@ -100851,6 +100863,18 @@
       "total_listings": 339
     },
     {
+      "card_id": 27325,
+      "name": "Politoed",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "18/111",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.77,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 81
+    },
+    {
       "card_id": 35051,
       "name": "Spearow",
       "set_id": 5500235,
@@ -101367,6 +101391,18 @@
       "total_listings": 126
     },
     {
+      "card_id": 36965,
+      "name": "Bidoof",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "12/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 7.65,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 1
+    },
+    {
       "card_id": 6568,
       "name": "Metal Energy (2007-2008 League Promo)",
       "set_id": 5500087,
@@ -101509,18 +101545,6 @@
       "market_price_usd": 7.6,
       "market_price_as_of": "2026-12-13",
       "total_listings": 29
-    },
-    {
-      "card_id": 27593,
-      "name": "VS Seeker",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "109/119",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.6,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 331
     },
     {
       "card_id": 34306,
@@ -102087,18 +102111,6 @@
       "total_listings": 217
     },
     {
-      "card_id": 27325,
-      "name": "Politoed",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "18/111",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.49,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 28
-    },
-    {
       "card_id": 35024,
       "name": "Bronzong",
       "set_id": 5500174,
@@ -102421,18 +102433,6 @@
       "market_price_usd": 7.42,
       "market_price_as_of": "2026-12-09",
       "total_listings": 369
-    },
-    {
-      "card_id": 25658,
-      "name": "Weakness Policy (164 Secret Rare)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "164/160",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.42,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 79
     },
     {
       "card_id": 27042,
@@ -102865,18 +102865,6 @@
       "market_price_usd": 7.36,
       "market_price_as_of": "2026-12-04",
       "total_listings": 90
-    },
-    {
-      "card_id": 25575,
-      "name": "Ludicolo (Alpha)",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "37/160",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.36,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 196
     },
     {
       "card_id": 31569,
@@ -103875,6 +103863,18 @@
       "total_listings": 167
     },
     {
+      "card_id": 27283,
+      "name": "Plusle",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "31/111",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.18,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 269
+    },
+    {
       "card_id": 37837,
       "name": "Alakazam - 009",
       "set_id": 5500111,
@@ -104007,16 +104007,16 @@
       "total_listings": 172
     },
     {
-      "card_id": 27649,
-      "name": "Xerosic (119 Full Art)",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "119/119",
-      "rarity": "Ultra Rare",
+      "card_id": 25658,
+      "name": "Weakness Policy (164 Secret Rare)",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "164/160",
+      "rarity": "Secret Rare",
       "printing": "Holofoil",
       "market_price_usd": 7.16,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 93
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 97
     },
     {
       "card_id": 31805,
@@ -104403,6 +104403,30 @@
       "total_listings": 84
     },
     {
+      "card_id": 27298,
+      "name": "Raichu",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "28/111",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.09,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 193
+    },
+    {
+      "card_id": 27593,
+      "name": "VS Seeker",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "109/119",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.09,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 375
+    },
+    {
       "card_id": 34323,
       "name": "Darkness Energy (Special)",
       "set_id": 5500102,
@@ -104535,6 +104559,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 27649,
+      "name": "Xerosic (119 Full Art)",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "119/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.06,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 95
+    },
+    {
       "card_id": 31491,
       "name": "Milcery",
       "set_id": 5500042,
@@ -104605,6 +104641,18 @@
       "market_price_usd": 7.05,
       "market_price_as_of": "2026-12-15",
       "total_listings": 232
+    },
+    {
+      "card_id": 27378,
+      "name": "Heracross EX",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "4/111",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.05,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 77
     },
     {
       "card_id": 28889,
@@ -105663,18 +105711,6 @@
       "total_listings": 107
     },
     {
-      "card_id": 36965,
-      "name": "Bidoof",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "12/30",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 6.92,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 0
-    },
-    {
       "card_id": 777,
       "name": "Cyndaquil - 2011 (Christopher Kan)",
       "set_id": 5500029,
@@ -106321,18 +106357,6 @@
       "market_price_usd": 6.81,
       "market_price_as_of": "2026-12-10",
       "total_listings": 85
-    },
-    {
-      "card_id": 27378,
-      "name": "Heracross EX",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "4/111",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.81,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 69
     },
     {
       "card_id": 15454,
@@ -107999,8 +108023,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 6.57,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 1
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 4
     },
     {
       "card_id": 1495,
@@ -108205,6 +108229,18 @@
       "market_price_usd": 6.53,
       "market_price_as_of": "2026-12-10",
       "total_listings": 163
+    },
+    {
+      "card_id": 25549,
+      "name": "Mudkip",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "33/160",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.53,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 428
     },
     {
       "card_id": 6190,
@@ -108855,16 +108891,16 @@
       "total_listings": 15
     },
     {
-      "card_id": 36972,
-      "name": "Pidgey (#29)",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "29/30",
-      "rarity": "Common",
-      "printing": "Normal",
+      "card_id": 25651,
+      "name": "Blaziken",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "28/160",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
       "market_price_usd": 6.44,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 4
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 105
     },
     {
       "card_id": 15953,
@@ -109299,6 +109335,18 @@
       "total_listings": 3
     },
     {
+      "card_id": 25621,
+      "name": "Wailord EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "38/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.37,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 72
+    },
+    {
       "card_id": 26204,
       "name": "Sliggoo",
       "set_id": 5500192,
@@ -109427,8 +109475,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 6.36,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 9
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 13
     },
     {
       "card_id": 38759,
@@ -109503,16 +109551,16 @@
       "total_listings": 114
     },
     {
-      "card_id": 27283,
-      "name": "Plusle",
+      "card_id": 27321,
+      "name": "Flygon",
       "set_id": 5500027,
       "set_name": "XY - Furious Fists",
-      "number": "31/111",
-      "rarity": "Common",
+      "number": "76/111",
+      "rarity": "Rare",
       "printing": "Reverse Holofoil",
       "market_price_usd": 6.35,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 175
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 161
     },
     {
       "card_id": 6318,
@@ -110163,6 +110211,18 @@
       "total_listings": 175
     },
     {
+      "card_id": 36983,
+      "name": "Clefable (#28)",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "28/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 6.25,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 10
+    },
+    {
       "card_id": 37869,
       "name": "Team Aqua's Walrein",
       "set_id": 5500187,
@@ -110221,6 +110281,18 @@
       "market_price_usd": 6.24,
       "market_price_as_of": "2026-12-15",
       "total_listings": 220
+    },
+    {
+      "card_id": 27310,
+      "name": "Blaziken",
+      "set_id": 5500027,
+      "set_name": "XY - Furious Fists",
+      "number": "14/111",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.24,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 158
     },
     {
       "card_id": 31175,
@@ -110365,18 +110437,6 @@
       "market_price_usd": 6.22,
       "market_price_as_of": "2026-11-26",
       "total_listings": 237
-    },
-    {
-      "card_id": 25548,
-      "name": "Silent Lab",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "140/160",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.22,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 177
     },
     {
       "card_id": 28442,
@@ -110739,30 +110799,6 @@
       "total_listings": 49
     },
     {
-      "card_id": 27310,
-      "name": "Blaziken",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "14/111",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.17,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 129
-    },
-    {
-      "card_id": 27636,
-      "name": "Florges EX",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "67/119",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.17,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 53
-    },
-    {
       "card_id": 32411,
       "name": "Archen",
       "set_id": 5500189,
@@ -110821,6 +110857,18 @@
       "market_price_usd": 6.16,
       "market_price_as_of": "2026-12-09",
       "total_listings": 313
+    },
+    {
+      "card_id": 25548,
+      "name": "Silent Lab",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "140/160",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.16,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 254
     },
     {
       "card_id": 28757,
@@ -111373,6 +111421,18 @@
       "market_price_usd": 6.1,
       "market_price_as_of": "2026-11-06",
       "total_listings": 50
+    },
+    {
+      "card_id": 27636,
+      "name": "Florges EX",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "67/119",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.1,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 49
     },
     {
       "card_id": 28691,
@@ -111995,8 +112055,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 6.03,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 15
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 18
     },
     {
       "card_id": 17861,
@@ -112753,18 +112813,6 @@
       "market_price_usd": 5.95,
       "market_price_as_of": "2026-12-12",
       "total_listings": 73
-    },
-    {
-      "card_id": 25651,
-      "name": "Blaziken",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "28/160",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.95,
-      "market_price_as_of": "2026-10-29",
-      "total_listings": 83
     },
     {
       "card_id": 37975,
@@ -113895,6 +113943,18 @@
       "total_listings": 111
     },
     {
+      "card_id": 36982,
+      "name": "Clefable (#16)",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "16/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 5.82,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 11
+    },
+    {
       "card_id": 6376,
       "name": "Flabebe - 101/162 (Pokemon League)",
       "set_id": 5500087,
@@ -115011,18 +115071,6 @@
       "total_listings": 180
     },
     {
-      "card_id": 25621,
-      "name": "Wailord EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "38/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.69,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 66
-    },
-    {
       "card_id": 28134,
       "name": "Curse Powder",
       "set_id": 5500232,
@@ -115561,6 +115609,18 @@
       "market_price_usd": 5.64,
       "market_price_as_of": "2026-12-10",
       "total_listings": 171
+    },
+    {
+      "card_id": 25558,
+      "name": "Hippopotas",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "87/160",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.64,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 338
     },
     {
       "card_id": 25765,
@@ -116411,8 +116471,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 5.56,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 4
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 14
     },
     {
       "card_id": 4549,
@@ -116785,6 +116845,18 @@
       "market_price_usd": 5.52,
       "market_price_as_of": "2026-10-31",
       "total_listings": 838
+    },
+    {
+      "card_id": 25645,
+      "name": "Aggron EX",
+      "set_id": 5500118,
+      "set_name": "XY - Primal Clash",
+      "number": "93/160",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.52,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 90
     },
     {
       "card_id": 27013,
@@ -117265,18 +117337,6 @@
       "market_price_usd": 5.47,
       "market_price_as_of": "2026-11-29",
       "total_listings": 248
-    },
-    {
-      "card_id": 25558,
-      "name": "Hippopotas",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "87/160",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.47,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 223
     },
     {
       "card_id": 28858,
@@ -118779,18 +118839,6 @@
       "total_listings": 245
     },
     {
-      "card_id": 36998,
-      "name": "Jigglypuff (#12)",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "12/30",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 5.32,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 1
-    },
-    {
       "card_id": 6550,
       "name": "Regigigas - 84/111 (League Challenge) [3rd Place]",
       "set_id": 5500087,
@@ -119715,6 +119763,18 @@
       "total_listings": 0
     },
     {
+      "card_id": 27611,
+      "name": "Swalot",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "38/119",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.23,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 102
+    },
+    {
       "card_id": 30538,
       "name": "Machamp EX",
       "set_id": 5500196,
@@ -119893,6 +119953,30 @@
       "market_price_usd": 5.21,
       "market_price_as_of": "2026-12-02",
       "total_listings": 12
+    },
+    {
+      "card_id": 27651,
+      "name": "Feraligatr",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "17/119",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.21,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 100
+    },
+    {
+      "card_id": 27652,
+      "name": "Chandelure",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "43/119",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.21,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 61
     },
     {
       "card_id": 36426,
@@ -120133,6 +120217,18 @@
       "market_price_usd": 5.19,
       "market_price_as_of": "2026-11-11",
       "total_listings": 162
+    },
+    {
+      "card_id": 36972,
+      "name": "Pidgey (#29)",
+      "set_id": 5500012,
+      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
+      "number": "29/30",
+      "rarity": "Common",
+      "printing": "Normal",
+      "market_price_usd": 5.19,
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 9
     },
     {
       "card_id": 20197,
@@ -120433,18 +120529,6 @@
       "market_price_usd": 5.16,
       "market_price_as_of": "2026-11-30",
       "total_listings": 220
-    },
-    {
-      "card_id": 36982,
-      "name": "Clefable (#16)",
-      "set_id": 5500012,
-      "set_name": "XY Trainer Kit: Bisharp & Wigglytuff",
-      "number": "16/30",
-      "rarity": "Common",
-      "printing": "Normal",
-      "market_price_usd": 5.16,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 6
     },
     {
       "card_id": 37894,
@@ -121851,18 +121935,6 @@
       "total_listings": 61
     },
     {
-      "card_id": 27298,
-      "name": "Raichu",
-      "set_id": 5500027,
-      "set_name": "XY - Furious Fists",
-      "number": "28/111",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.04,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 142
-    },
-    {
       "card_id": 31446,
       "name": "Raboot",
       "set_id": 5500042,
@@ -121957,6 +122029,18 @@
       "market_price_usd": 5.03,
       "market_price_as_of": "2026-11-02",
       "total_listings": 158
+    },
+    {
+      "card_id": 27653,
+      "name": "Slurpuff",
+      "set_id": 5500067,
+      "set_name": "XY - Phantom Forces",
+      "number": "69/119",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.03,
+      "market_price_as_of": "2026-12-16",
+      "total_listings": 66
     },
     {
       "card_id": 30654,
@@ -122161,30 +122245,6 @@
       "market_price_usd": 5.01,
       "market_price_as_of": "2026-10-22",
       "total_listings": 127
-    },
-    {
-      "card_id": 25645,
-      "name": "Aggron EX",
-      "set_id": 5500118,
-      "set_name": "XY - Primal Clash",
-      "number": "93/160",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.01,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 72
-    },
-    {
-      "card_id": 27611,
-      "name": "Swalot",
-      "set_id": 5500067,
-      "set_name": "XY - Phantom Forces",
-      "number": "38/119",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.01,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 97
     },
     {
       "card_id": 28217,
@@ -122591,8 +122651,8 @@
       "rarity": "Common",
       "printing": "Normal",
       "market_price_usd": 5.0,
-      "market_price_as_of": "2026-10-30",
-      "total_listings": 6
+      "market_price_as_of": "2026-12-17",
+      "total_listings": 13
     },
     {
       "card_id": 4223,
