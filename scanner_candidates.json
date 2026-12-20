@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-19T13:28:55.009215+00:00",
+  "generated_at": "2026-12-20T13:38:19.123093+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 129,
+  "next_set_index": 134,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
-  "api_calls": 9,
-  "total_candidates": 10258,
-  "cards_with_price_history": 28677,
+  "api_calls": 8,
+  "total_candidates": 10274,
+  "cards_with_price_history": 28684,
   "candidates": [
     {
       "card_id": 15396,
@@ -1635,18 +1635,6 @@
       "total_listings": 27
     },
     {
-      "card_id": 30861,
-      "name": "Krookodile",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "127/124",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 180.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 5
-    },
-    {
       "card_id": 32098,
       "name": "Moltres ex",
       "set_id": 5500230,
@@ -2425,6 +2413,18 @@
       "market_price_usd": 170.39,
       "market_price_as_of": "2026-11-04",
       "total_listings": 27
+    },
+    {
+      "card_id": 32799,
+      "name": "Archeops",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "110/108",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 170.24,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 6
     },
     {
       "card_id": 34807,
@@ -3707,8 +3707,8 @@
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
       "market_price_usd": 155.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 41
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 37
     },
     {
       "card_id": 38545,
@@ -3937,6 +3937,18 @@
       "market_price_usd": 151.94,
       "market_price_as_of": "2026-11-19",
       "total_listings": 50
+    },
+    {
+      "card_id": 30857,
+      "name": "Registeel EX (122 Full Art)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "122/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 151.93,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 24
     },
     {
       "card_id": 33246,
@@ -4611,18 +4623,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 30862,
-      "name": "Serperior",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "125/124",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 148.81,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 6
-    },
-    {
       "card_id": 36466,
       "name": "Kabutops (6)",
       "set_id": 5500105,
@@ -4647,6 +4647,18 @@
       "total_listings": 102
     },
     {
+      "card_id": 30860,
+      "name": "Reuniclus",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "126/124",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 148.33,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 17
+    },
+    {
       "card_id": 32906,
       "name": "Togetic",
       "set_id": 5500205,
@@ -4669,6 +4681,18 @@
       "market_price_usd": 148.06,
       "market_price_as_of": "2026-11-16",
       "total_listings": 63
+    },
+    {
+      "card_id": 30862,
+      "name": "Serperior",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "125/124",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 147.99,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 9
     },
     {
       "card_id": 27394,
@@ -5091,18 +5115,6 @@
       "total_listings": 242
     },
     {
-      "card_id": 27114,
-      "name": "Terrakion",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "151/149",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 143.8,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 14
-    },
-    {
       "card_id": 36902,
       "name": "Lucario LV.X - DP12",
       "set_id": 5500116,
@@ -5259,6 +5271,18 @@
       "total_listings": 6
     },
     {
+      "card_id": 30790,
+      "name": "Mew EX",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "46/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 142.46,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 32
+    },
+    {
       "card_id": 33319,
       "name": "Quagsire",
       "set_id": 5500226,
@@ -5307,6 +5331,18 @@
       "total_listings": 32
     },
     {
+      "card_id": 27114,
+      "name": "Terrakion",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "151/149",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 141.45,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 13
+    },
+    {
       "card_id": 16713,
       "name": "Vileplume GX (Full Art)",
       "set_id": 5500206,
@@ -5341,6 +5377,18 @@
       "market_price_usd": 141.11,
       "market_price_as_of": "2026-11-11",
       "total_listings": 46
+    },
+    {
+      "card_id": 27073,
+      "name": "Cresselia EX (143 Full Art)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "143/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 141.01,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 18
     },
     {
       "card_id": 37683,
@@ -5727,6 +5775,18 @@
       "total_listings": 30
     },
     {
+      "card_id": 27092,
+      "name": "Celebi EX (141 Full Art)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "141/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 138.67,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 22
+    },
+    {
       "card_id": 25977,
       "name": "Machamp (16)",
       "set_id": 5500160,
@@ -6001,18 +6061,6 @@
       "market_price_usd": 135.42,
       "market_price_as_of": "2026-11-28",
       "total_listings": 107
-    },
-    {
-      "card_id": 30857,
-      "name": "Registeel EX (122 Full Art)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "122/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 135.34,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 16
     },
     {
       "card_id": 31842,
@@ -6339,18 +6387,6 @@
       "total_listings": 293
     },
     {
-      "card_id": 30860,
-      "name": "Reuniclus",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "126/124",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 132.5,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 14
-    },
-    {
       "card_id": 25848,
       "name": "Togetic",
       "set_id": 5500011,
@@ -6445,18 +6481,6 @@
       "market_price_usd": 130.99,
       "market_price_as_of": "2026-11-14",
       "total_listings": 31
-    },
-    {
-      "card_id": 30790,
-      "name": "Mew EX",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "46/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 130.54,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 20
     },
     {
       "card_id": 4524,
@@ -6661,18 +6685,6 @@
       "market_price_usd": 129.21,
       "market_price_as_of": "2026-11-10",
       "total_listings": 125
-    },
-    {
-      "card_id": 27073,
-      "name": "Cresselia EX (143 Full Art)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "143/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 129.04,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 28
     },
     {
       "card_id": 885,
@@ -8079,6 +8091,18 @@
       "total_listings": 4
     },
     {
+      "card_id": 32712,
+      "name": "Umbreon (61)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "61/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 119.8,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 60
+    },
+    {
       "card_id": 33789,
       "name": "Wartortle",
       "set_id": 5500007,
@@ -8463,18 +8487,6 @@
       "total_listings": 64
     },
     {
-      "card_id": 32712,
-      "name": "Umbreon (61)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "61/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 116.97,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 60
-    },
-    {
       "card_id": 27462,
       "name": "Absol G Lv.X",
       "set_id": 5500063,
@@ -8617,18 +8629,6 @@
       "market_price_usd": 115.99,
       "market_price_as_of": "2026-11-16",
       "total_listings": 29
-    },
-    {
-      "card_id": 26984,
-      "name": "Psyduck (32)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "32/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 115.84,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 86
     },
     {
       "card_id": 36872,
@@ -8821,6 +8821,18 @@
       "market_price_usd": 114.93,
       "market_price_as_of": "2026-11-14",
       "total_listings": 11
+    },
+    {
+      "card_id": 26984,
+      "name": "Psyduck (32)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "32/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 114.81,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 84
     },
     {
       "card_id": 32612,
@@ -9229,18 +9241,6 @@
       "market_price_usd": 110.91,
       "market_price_as_of": "2026-12-18",
       "total_listings": 56
-    },
-    {
-      "card_id": 27092,
-      "name": "Celebi EX (141 Full Art)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "141/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 110.82,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 22
     },
     {
       "card_id": 16671,
@@ -10515,6 +10515,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 30861,
+      "name": "Krookodile",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "127/124",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 102.43,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 14
+    },
+    {
       "card_id": 36884,
       "name": "Hypno (8)",
       "set_id": 5500054,
@@ -10669,18 +10681,6 @@
       "market_price_usd": 101.5,
       "market_price_as_of": "2026-12-18",
       "total_listings": 52
-    },
-    {
-      "card_id": 27109,
-      "name": "Landorus EX (144 Full Art)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "144/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 101.49,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 47
     },
     {
       "card_id": 38128,
@@ -11451,18 +11451,6 @@
       "total_listings": 84
     },
     {
-      "card_id": 32776,
-      "name": "Pokemon Catcher (Gold)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "111/108",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 99.89,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 30
-    },
-    {
       "card_id": 15464,
       "name": "Darkrai & Cresselia Legend - 99/102 & 100/102 (Single Oversized Promo)",
       "set_id": 5500069,
@@ -11691,6 +11679,18 @@
       "total_listings": 30
     },
     {
+      "card_id": 32742,
+      "name": "Umbreon (60)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "60/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 99.03,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 37
+    },
+    {
       "card_id": 4563,
       "name": "Space Center - 91/107 (10th Anniversary)",
       "set_id": 5500123,
@@ -11785,6 +11785,18 @@
       "market_price_usd": 98.9,
       "market_price_as_of": "2026-12-13",
       "total_listings": 1
+    },
+    {
+      "card_id": 32788,
+      "name": "Kyogre EX",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "26/108",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 98.85,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 25
     },
     {
       "card_id": 36436,
@@ -11941,30 +11953,6 @@
       "market_price_usd": 97.75,
       "market_price_as_of": "2026-12-13",
       "total_listings": 6
-    },
-    {
-      "card_id": 32742,
-      "name": "Umbreon (60)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "60/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 97.71,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 45
-    },
-    {
-      "card_id": 32788,
-      "name": "Kyogre EX",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "26/108",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 97.65,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 24
     },
     {
       "card_id": 25840,
@@ -12543,6 +12531,18 @@
       "total_listings": 51
     },
     {
+      "card_id": 32776,
+      "name": "Pokemon Catcher (Gold)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "111/108",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 94.49,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 30
+    },
+    {
       "card_id": 36657,
       "name": "Venomoth (13)",
       "set_id": 5500126,
@@ -12839,8 +12839,8 @@
       "rarity": "Holo Rare",
       "printing": "Holofoil",
       "market_price_usd": 93.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 23
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 33
     },
     {
       "card_id": 34826,
@@ -12925,6 +12925,18 @@
       "market_price_usd": 92.43,
       "market_price_as_of": "2026-12-10",
       "total_listings": 55
+    },
+    {
+      "card_id": 27109,
+      "name": "Landorus EX (144 Full Art)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "144/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 92.42,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 54
     },
     {
       "card_id": 18188,
@@ -13309,6 +13321,18 @@
       "market_price_usd": 90.59,
       "market_price_as_of": "2026-11-17",
       "total_listings": 97
+    },
+    {
+      "card_id": 38324,
+      "name": "Rayquaza",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "11/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 90.59,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 37
     },
     {
       "card_id": 29108,
@@ -14475,18 +14499,6 @@
       "total_listings": 57
     },
     {
-      "card_id": 38324,
-      "name": "Rayquaza",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "11/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 85.6,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 20
-    },
-    {
       "card_id": 19924,
       "name": "Magikarp",
       "set_id": 5500177,
@@ -14579,8 +14591,8 @@
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 85.07,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 177
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 201
     },
     {
       "card_id": 35043,
@@ -15075,18 +15087,6 @@
       "total_listings": 65
     },
     {
-      "card_id": 32804,
-      "name": "Groudon EX",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "54/108",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 82.91,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 32
-    },
-    {
       "card_id": 37797,
       "name": "Feraligatr (Prime) - HGSS07",
       "set_id": 5500065,
@@ -15375,6 +15375,18 @@
       "total_listings": 130
     },
     {
+      "card_id": 32804,
+      "name": "Groudon EX",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "54/108",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 81.73,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 29
+    },
+    {
       "card_id": 35259,
       "name": "Torchic - 066/100",
       "set_id": 5500227,
@@ -15493,6 +15505,18 @@
       "market_price_usd": 81.24,
       "market_price_as_of": "2026-11-08",
       "total_listings": 143
+    },
+    {
+      "card_id": 27008,
+      "name": "Charizard",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "20/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 81.19,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 56
     },
     {
       "card_id": 35991,
@@ -15899,8 +15923,8 @@
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
       "market_price_usd": 80.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 21
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 20
     },
     {
       "card_id": 33307,
@@ -15997,18 +16021,6 @@
       "market_price_usd": 79.99,
       "market_price_as_of": "2026-11-16",
       "total_listings": 36
-    },
-    {
-      "card_id": 27008,
-      "name": "Charizard",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "20/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 79.99,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 57
     },
     {
       "card_id": 31515,
@@ -19311,6 +19323,18 @@
       "total_listings": 17
     },
     {
+      "card_id": 26966,
+      "name": "Snorlax",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "109/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 69.22,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 219
+    },
+    {
       "card_id": 33825,
       "name": "Impostor Professor Oak",
       "set_id": 5500007,
@@ -20319,6 +20343,18 @@
       "total_listings": 54
     },
     {
+      "card_id": 27004,
+      "name": "Ditto",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "108/149",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 66.05,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 27
+    },
+    {
       "card_id": 27511,
       "name": "Swampert",
       "set_id": 5500063,
@@ -20773,18 +20809,6 @@
       "market_price_usd": 65.0,
       "market_price_as_of": "2026-11-16",
       "total_listings": 50
-    },
-    {
-      "card_id": 26966,
-      "name": "Snorlax",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "109/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 65.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 163
     },
     {
       "card_id": 32075,
@@ -22611,18 +22635,6 @@
       "total_listings": 64
     },
     {
-      "card_id": 27102,
-      "name": "Cheren (148 Full Art)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "148/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 60.14,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 56
-    },
-    {
       "card_id": 26221,
       "name": "Yveltal GX (Secret)",
       "set_id": 5500192,
@@ -22849,6 +22861,18 @@
       "market_price_usd": 59.99,
       "market_price_as_of": "2026-11-16",
       "total_listings": 51
+    },
+    {
+      "card_id": 27102,
+      "name": "Cheren (148 Full Art)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "148/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 59.99,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 55
     },
     {
       "card_id": 32623,
@@ -23221,6 +23245,18 @@
       "market_price_usd": 59.24,
       "market_price_as_of": "2026-11-10",
       "total_listings": 49
+    },
+    {
+      "card_id": 26962,
+      "name": "Pikachu",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "50/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 59.22,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 234
     },
     {
       "card_id": 19915,
@@ -23665,6 +23701,18 @@
       "market_price_usd": 58.32,
       "market_price_as_of": "2026-11-10",
       "total_listings": 76
+    },
+    {
+      "card_id": 32702,
+      "name": "Eevee (83)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "83/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 58.3,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 63
     },
     {
       "card_id": 18750,
@@ -24771,6 +24819,18 @@
       "total_listings": 30
     },
     {
+      "card_id": 30852,
+      "name": "Terrakion EX (121 Full Art)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "121/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 55.35,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 33
+    },
+    {
       "card_id": 25800,
       "name": "Vileplume",
       "set_id": 5500011,
@@ -24951,18 +25011,6 @@
       "total_listings": 36
     },
     {
-      "card_id": 32702,
-      "name": "Eevee (83)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "83/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 55.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 45
-    },
-    {
       "card_id": 34378,
       "name": "Metal Energy (Basic)",
       "set_id": 5500102,
@@ -25069,18 +25117,6 @@
       "market_price_usd": 54.95,
       "market_price_as_of": "2026-12-19",
       "total_listings": 194
-    },
-    {
-      "card_id": 32773,
-      "name": "Raikou EX",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "38/108",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 54.95,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 27
     },
     {
       "card_id": 37684,
@@ -26319,18 +26355,6 @@
       "total_listings": 85
     },
     {
-      "card_id": 32729,
-      "name": "Scyther",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "4/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 52.33,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 65
-    },
-    {
       "card_id": 35175,
       "name": "Blastoise",
       "set_id": 5500053,
@@ -26713,6 +26737,18 @@
       "market_price_usd": 51.51,
       "market_price_as_of": "2026-12-13",
       "total_listings": 27
+    },
+    {
+      "card_id": 32809,
+      "name": "Entei EX",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "13/108",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 51.5,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 19
     },
     {
       "card_id": 25937,
@@ -27157,6 +27193,18 @@
       "market_price_usd": 50.48,
       "market_price_as_of": "2026-11-13",
       "total_listings": 139
+    },
+    {
+      "card_id": 32773,
+      "name": "Raikou EX",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "38/108",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 50.48,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 24
     },
     {
       "card_id": 14466,
@@ -28251,6 +28299,18 @@
       "total_listings": 16
     },
     {
+      "card_id": 32729,
+      "name": "Scyther",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "4/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 49.23,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 70
+    },
+    {
       "card_id": 26060,
       "name": "Desert Shaman",
       "set_id": 5500160,
@@ -28705,18 +28765,6 @@
       "market_price_usd": 48.63,
       "market_price_as_of": "2026-11-11",
       "total_listings": 75
-    },
-    {
-      "card_id": 32809,
-      "name": "Entei EX",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "13/108",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 48.62,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 22
     },
     {
       "card_id": 27303,
@@ -29785,18 +29833,6 @@
       "market_price_usd": 46.72,
       "market_price_as_of": "2026-12-08",
       "total_listings": 2
-    },
-    {
-      "card_id": 26962,
-      "name": "Pikachu",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "50/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 46.72,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 183
     },
     {
       "card_id": 25789,
@@ -31215,6 +31251,18 @@
       "total_listings": 286
     },
     {
+      "card_id": 26969,
+      "name": "Blastoise",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "31/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 44.7,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 66
+    },
+    {
       "card_id": 22824,
       "name": "Metagross GX (Secret)",
       "set_id": 5500036,
@@ -31261,6 +31309,18 @@
       "market_price_usd": 44.62,
       "market_price_as_of": "2026-11-10",
       "total_listings": 45
+    },
+    {
+      "card_id": 27035,
+      "name": "Celebi EX",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "9/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 44.56,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 27
     },
     {
       "card_id": 35311,
@@ -31741,18 +31801,6 @@
       "market_price_usd": 43.8,
       "market_price_as_of": "2026-12-15",
       "total_listings": 124
-    },
-    {
-      "card_id": 26961,
-      "name": "Squirtle",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "29/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 43.8,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 278
     },
     {
       "card_id": 22370,
@@ -32247,6 +32295,18 @@
       "total_listings": 143
     },
     {
+      "card_id": 38325,
+      "name": "Dragonite",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "5/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 43.19,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 51
+    },
+    {
       "card_id": 19782,
       "name": "Tyranitar GX (Full Art)",
       "set_id": 5500141,
@@ -32293,6 +32353,18 @@
       "market_price_usd": 43.12,
       "market_price_as_of": "2026-11-26",
       "total_listings": 137
+    },
+    {
+      "card_id": 32737,
+      "name": "Leafeon",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "6/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 43.12,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 38
     },
     {
       "card_id": 15640,
@@ -32545,6 +32617,18 @@
       "market_price_usd": 42.78,
       "market_price_as_of": "2026-12-10",
       "total_listings": 12
+    },
+    {
+      "card_id": 26961,
+      "name": "Squirtle",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "29/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 42.74,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 318
     },
     {
       "card_id": 33364,
@@ -33061,6 +33145,18 @@
       "market_price_usd": 42.01,
       "market_price_as_of": "2026-11-16",
       "total_listings": 59
+    },
+    {
+      "card_id": 32725,
+      "name": "Drilbur",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "55/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 42.0,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 43
     },
     {
       "card_id": 15441,
@@ -33699,18 +33795,6 @@
       "total_listings": 182
     },
     {
-      "card_id": 26969,
-      "name": "Blastoise",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "31/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 41.15,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 60
-    },
-    {
       "card_id": 35188,
       "name": "Venusaur",
       "set_id": 5500053,
@@ -33972,6 +34056,18 @@
       "printing": "Holofoil",
       "market_price_usd": 40.86,
       "market_price_as_of": "2026-12-05",
+      "total_listings": 54
+    },
+    {
+      "card_id": 32716,
+      "name": "Glaceon",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "30/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 40.86,
+      "market_price_as_of": "2026-12-20",
       "total_listings": 54
     },
     {
@@ -34333,6 +34429,18 @@
       "market_price_usd": 40.34,
       "market_price_as_of": "2026-12-05",
       "total_listings": 66
+    },
+    {
+      "card_id": 32701,
+      "name": "Eevee (84)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "84/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 40.34,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 62
     },
     {
       "card_id": 34785,
@@ -34719,18 +34827,6 @@
       "total_listings": 3
     },
     {
-      "card_id": 30852,
-      "name": "Terrakion EX (121 Full Art)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "121/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 40.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 32
-    },
-    {
       "card_id": 31337,
       "name": "Sunflora",
       "set_id": 5500037,
@@ -35016,6 +35112,18 @@
       "printing": "Reverse Holofoil",
       "market_price_usd": 39.98,
       "market_price_as_of": "2026-11-16",
+      "total_listings": 31
+    },
+    {
+      "card_id": 27104,
+      "name": "Rocky Helmet (Secret)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "153/149",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 39.98,
+      "market_price_as_of": "2026-12-20",
       "total_listings": 31
     },
     {
@@ -35739,30 +35847,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 32737,
-      "name": "Leafeon",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "6/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 39.07,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 38
-    },
-    {
-      "card_id": 32701,
-      "name": "Eevee (84)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "84/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 39.04,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 59
-    },
-    {
       "card_id": 23684,
       "name": "Houndoom EX (Full Art)",
       "set_id": 5500195,
@@ -35797,6 +35881,18 @@
       "market_price_usd": 39.01,
       "market_price_as_of": "2026-11-15",
       "total_listings": 48
+    },
+    {
+      "card_id": 32717,
+      "name": "Venusaur",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "3/108",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 39.0,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 70
     },
     {
       "card_id": 33564,
@@ -36039,6 +36135,18 @@
       "total_listings": 124
     },
     {
+      "card_id": 32719,
+      "name": "Jolteon",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "37/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 38.79,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 54
+    },
+    {
       "card_id": 24300,
       "name": "Latios Prism Star",
       "set_id": 5500088,
@@ -36087,18 +36195,6 @@
       "total_listings": 68
     },
     {
-      "card_id": 27104,
-      "name": "Rocky Helmet (Secret)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "153/149",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.66,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 31
-    },
-    {
       "card_id": 33567,
       "name": "Swellow",
       "set_id": 5500233,
@@ -36133,18 +36229,6 @@
       "market_price_usd": 38.63,
       "market_price_as_of": "2026-12-13",
       "total_listings": 16
-    },
-    {
-      "card_id": 30739,
-      "name": "Rayquaza EX",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "85/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 38.63,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 137
     },
     {
       "card_id": 28197,
@@ -36649,18 +36733,6 @@
       "market_price_usd": 38.09,
       "market_price_as_of": "2026-12-15",
       "total_listings": 128
-    },
-    {
-      "card_id": 32717,
-      "name": "Venusaur",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "3/108",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 38.08,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 85
     },
     {
       "card_id": 35264,
@@ -37643,8 +37715,8 @@
       "rarity": "Rare",
       "printing": "Reverse Holofoil",
       "market_price_usd": 37.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 56
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 53
     },
     {
       "card_id": 33885,
@@ -39495,6 +39567,18 @@
       "total_listings": 26
     },
     {
+      "card_id": 32703,
+      "name": "Minun",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "40/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 35.26,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 118
+    },
+    {
       "card_id": 32817,
       "name": "Pikachu",
       "set_id": 5500205,
@@ -39567,18 +39651,6 @@
       "total_listings": 67
     },
     {
-      "card_id": 32708,
-      "name": "Bulbasaur",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "1/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 35.19,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 106
-    },
-    {
       "card_id": 35448,
       "name": "Jigglypuff",
       "set_id": 5500225,
@@ -39625,18 +39697,6 @@
       "market_price_usd": 35.11,
       "market_price_as_of": "2026-11-12",
       "total_listings": 54
-    },
-    {
-      "card_id": 38325,
-      "name": "Dragonite",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "5/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 35.11,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 51
     },
     {
       "card_id": 16263,
@@ -39853,6 +39913,18 @@
       "market_price_usd": 35.0,
       "market_price_as_of": "2026-11-12",
       "total_listings": 38
+    },
+    {
+      "card_id": 32709,
+      "name": "Darkrai EX",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "63/108",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 35.0,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 69
     },
     {
       "card_id": 33561,
@@ -40419,18 +40491,6 @@
       "total_listings": 13
     },
     {
-      "card_id": 32716,
-      "name": "Glaceon",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "30/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 34.49,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 53
-    },
-    {
       "card_id": 33960,
       "name": "Swablu",
       "set_id": 5500222,
@@ -40825,18 +40885,6 @@
       "market_price_usd": 34.19,
       "market_price_as_of": "2026-11-11",
       "total_listings": 44
-    },
-    {
-      "card_id": 32719,
-      "name": "Jolteon",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "37/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 34.19,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 46
     },
     {
       "card_id": 36692,
@@ -41979,6 +42027,18 @@
       "total_listings": 289
     },
     {
+      "card_id": 27007,
+      "name": "Charmander",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "18/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 33.07,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 103
+    },
+    {
       "card_id": 36366,
       "name": "Dark Alakazam (18)",
       "set_id": 5500190,
@@ -42255,16 +42315,16 @@
       "total_listings": 29
     },
     {
-      "card_id": 27035,
-      "name": "Celebi EX",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "9/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 32.74,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 29
+      "card_id": 32745,
+      "name": "Vaporeon",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "25/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 32.76,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 68
     },
     {
       "card_id": 35292,
@@ -42409,18 +42469,6 @@
       "market_price_usd": 32.62,
       "market_price_as_of": "2026-12-10",
       "total_listings": 39
-    },
-    {
-      "card_id": 27007,
-      "name": "Charmander",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "18/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 32.6,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 90
     },
     {
       "card_id": 31153,
@@ -43299,18 +43347,6 @@
       "total_listings": 78
     },
     {
-      "card_id": 32706,
-      "name": "Plusle",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "39/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 31.76,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 90
-    },
-    {
       "card_id": 17236,
       "name": "Maushold - 210/091",
       "set_id": 5500030,
@@ -43537,18 +43573,6 @@
       "market_price_usd": 31.62,
       "market_price_as_of": "2026-12-10",
       "total_listings": 21
-    },
-    {
-      "card_id": 32710,
-      "name": "Slowpoke",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "23/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 31.62,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 115
     },
     {
       "card_id": 27952,
@@ -44283,6 +44307,18 @@
       "total_listings": 192
     },
     {
+      "card_id": 32710,
+      "name": "Slowpoke",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "23/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 30.83,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 135
+    },
+    {
       "card_id": 100034357,
       "name": "Mewtwo ex - 151/128",
       "set_id": 5500219,
@@ -44413,6 +44449,18 @@
       "market_price_usd": 30.7,
       "market_price_as_of": "2026-11-18",
       "total_listings": 335
+    },
+    {
+      "card_id": 30739,
+      "name": "Rayquaza EX",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "85/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.68,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 154
     },
     {
       "card_id": 33848,
@@ -44629,6 +44677,18 @@
       "market_price_usd": 30.5,
       "market_price_as_of": "2026-11-11",
       "total_listings": 152
+    },
+    {
+      "card_id": 32754,
+      "name": "Ivysaur",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "2/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 30.5,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 114
     },
     {
       "card_id": 33765,
@@ -44955,18 +45015,6 @@
       "total_listings": 6
     },
     {
-      "card_id": 27009,
-      "name": "Scizor",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "94/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 30.18,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 49
-    },
-    {
       "card_id": 28278,
       "name": "Lilligant - BW49",
       "set_id": 5500091,
@@ -45097,6 +45145,18 @@
       "market_price_usd": 30.1,
       "market_price_as_of": "2026-11-25",
       "total_listings": 121
+    },
+    {
+      "card_id": 32708,
+      "name": "Bulbasaur",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "1/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 30.1,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 128
     },
     {
       "card_id": 35272,
@@ -45939,18 +45999,6 @@
       "total_listings": 55
     },
     {
-      "card_id": 32709,
-      "name": "Darkrai EX",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "63/108",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 29.63,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 57
-    },
-    {
       "card_id": 16476,
       "name": "Arceus & Dialga & Palkia GX",
       "set_id": 5500206,
@@ -46011,18 +46059,6 @@
       "total_listings": 12
     },
     {
-      "card_id": 32703,
-      "name": "Minun",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "40/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 29.57,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 85
-    },
-    {
       "card_id": 33709,
       "name": "Combusken - 28/109",
       "set_id": 5500228,
@@ -46057,18 +46093,6 @@
       "market_price_usd": 29.51,
       "market_price_as_of": "2026-11-17",
       "total_listings": 154
-    },
-    {
-      "card_id": 30788,
-      "name": "Roserade (15)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "15/124",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 29.51,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 108
     },
     {
       "card_id": 16096,
@@ -46131,6 +46155,18 @@
       "total_listings": 57
     },
     {
+      "card_id": 27009,
+      "name": "Scizor",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "94/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 29.48,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 46
+    },
+    {
       "card_id": 32056,
       "name": "Raticate",
       "set_id": 5500230,
@@ -46141,18 +46177,6 @@
       "market_price_usd": 29.46,
       "market_price_as_of": "2026-11-13",
       "total_listings": 79
-    },
-    {
-      "card_id": 32745,
-      "name": "Vaporeon",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "25/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 29.46,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 56
     },
     {
       "card_id": 34783,
@@ -47079,6 +47103,18 @@
       "total_listings": 46
     },
     {
+      "card_id": 32724,
+      "name": "Slowbro",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "24/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 28.63,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 75
+    },
+    {
       "card_id": 33993,
       "name": "Cacnea",
       "set_id": 5500222,
@@ -47425,6 +47461,18 @@
       "market_price_usd": 28.3,
       "market_price_as_of": "2026-11-24",
       "total_listings": 157
+    },
+    {
+      "card_id": 32706,
+      "name": "Plusle",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "39/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 28.29,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 125
     },
     {
       "card_id": 37853,
@@ -48255,6 +48303,18 @@
       "total_listings": 13
     },
     {
+      "card_id": 30764,
+      "name": "Garchomp (91)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "91/124",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 27.48,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 90
+    },
+    {
       "card_id": 33980,
       "name": "Electrike - 047/106",
       "set_id": 5500222,
@@ -48697,6 +48757,18 @@
       "market_price_usd": 27.21,
       "market_price_as_of": "2026-12-15",
       "total_listings": 7
+    },
+    {
+      "card_id": 38328,
+      "name": "Latias",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "9/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 27.21,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 44
     },
     {
       "card_id": 3894,
@@ -49155,6 +49227,18 @@
       "total_listings": 166
     },
     {
+      "card_id": 30757,
+      "name": "Audino",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "108/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 26.92,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 57
+    },
+    {
       "card_id": 15795,
       "name": "Heracross - 194/193",
       "set_id": 5500150,
@@ -49405,6 +49489,18 @@
       "market_price_usd": 26.67,
       "market_price_as_of": "2026-11-14",
       "total_listings": 148
+    },
+    {
+      "card_id": 32727,
+      "name": "Joltik (42)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "42/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 26.65,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 71
     },
     {
       "card_id": 13447,
@@ -49935,6 +50031,18 @@
       "total_listings": 127
     },
     {
+      "card_id": 26970,
+      "name": "Scyther",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "7/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 26.27,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 157
+    },
+    {
       "card_id": 38104,
       "name": "Charizard",
       "set_id": 5500130,
@@ -50051,8 +50159,8 @@
       "rarity": "Rare",
       "printing": "Reverse Holofoil",
       "market_price_usd": 26.2,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 43
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 48
     },
     {
       "card_id": 29368,
@@ -50283,18 +50391,6 @@
       "total_listings": 161
     },
     {
-      "card_id": 32754,
-      "name": "Ivysaur",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "2/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 26.0,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 101
-    },
-    {
       "card_id": 34959,
       "name": "Leafeon (24)",
       "set_id": 5500174,
@@ -50304,18 +50400,6 @@
       "printing": "Reverse Holofoil",
       "market_price_usd": 26.0,
       "market_price_as_of": "2026-11-08",
-      "total_listings": 37
-    },
-    {
-      "card_id": 38328,
-      "name": "Latias",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "9/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 26.0,
-      "market_price_as_of": "2026-11-02",
       "total_listings": 37
     },
     {
@@ -50701,18 +50785,6 @@
       "market_price_usd": 25.77,
       "market_price_as_of": "2026-11-05",
       "total_listings": 25
-    },
-    {
-      "card_id": 32724,
-      "name": "Slowbro",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "24/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 25.76,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 52
     },
     {
       "card_id": 27504,
@@ -51217,6 +51289,18 @@
       "market_price_usd": 25.39,
       "market_price_as_of": "2026-12-08",
       "total_listings": 188
+    },
+    {
+      "card_id": 30788,
+      "name": "Roserade (15)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "15/124",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 25.39,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 127
     },
     {
       "card_id": 38281,
@@ -52503,6 +52587,18 @@
       "total_listings": 26
     },
     {
+      "card_id": 26973,
+      "name": "Pidove",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "123/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 24.65,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 62
+    },
+    {
       "card_id": 14675,
       "name": "Alolan Marowak GX - SM187",
       "set_id": 5500076,
@@ -52597,18 +52693,6 @@
       "market_price_usd": 24.58,
       "market_price_as_of": "2026-12-10",
       "total_listings": 154
-    },
-    {
-      "card_id": 32727,
-      "name": "Joltik (42)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "42/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 24.58,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 39
     },
     {
       "card_id": 34664,
@@ -52885,18 +52969,6 @@
       "market_price_usd": 24.38,
       "market_price_as_of": "2026-11-20",
       "total_listings": 15
-    },
-    {
-      "card_id": 26970,
-      "name": "Scyther",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "7/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 24.35,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 132
     },
     {
       "card_id": 35948,
@@ -53271,6 +53343,18 @@
       "total_listings": 79
     },
     {
+      "card_id": 32746,
+      "name": "Torchic (14)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "14/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 24.11,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 81
+    },
+    {
       "card_id": 25605,
       "name": "Dive Ball (161 Secret Rare)",
       "set_id": 5500118,
@@ -53535,6 +53619,18 @@
       "total_listings": 196
     },
     {
+      "card_id": 27027,
+      "name": "Vileplume",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "3/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 23.98,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 51
+    },
+    {
       "card_id": 31512,
       "name": "Machamp GL",
       "set_id": 5500173,
@@ -53629,6 +53725,18 @@
       "market_price_usd": 23.88,
       "market_price_as_of": "2026-11-17",
       "total_listings": 106
+    },
+    {
+      "card_id": 38784,
+      "name": "Scraggy - 10/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "010/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 23.86,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 26
     },
     {
       "card_id": 31773,
@@ -54687,18 +54795,6 @@
       "total_listings": 30
     },
     {
-      "card_id": 30757,
-      "name": "Audino",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "108/124",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 23.17,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 49
-    },
-    {
       "card_id": 34697,
       "name": "Shiftry",
       "set_id": 5500231,
@@ -55249,18 +55345,6 @@
       "market_price_usd": 22.77,
       "market_price_as_of": "2026-11-16",
       "total_listings": 48
-    },
-    {
-      "card_id": 26973,
-      "name": "Pidove",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "123/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 22.75,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 52
     },
     {
       "card_id": 36008,
@@ -56113,6 +56197,18 @@
       "market_price_usd": 22.17,
       "market_price_as_of": "2026-12-09",
       "total_listings": 31
+    },
+    {
+      "card_id": 32705,
+      "name": "Sableye",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "62/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 22.16,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 118
     },
     {
       "card_id": 34408,
@@ -56991,6 +57087,18 @@
       "total_listings": 82
     },
     {
+      "card_id": 38326,
+      "name": "Latios",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "10/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 21.72,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 46
+    },
+    {
       "card_id": 6058,
       "name": "Shadow Rider Calyrex VMAX - 075/198",
       "set_id": 5500194,
@@ -57723,18 +57831,6 @@
       "total_listings": 144
     },
     {
-      "card_id": 38784,
-      "name": "Scraggy - 10/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "010/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 21.24,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 36
-    },
-    {
       "card_id": 30147,
       "name": "Bewear - 079/064",
       "set_id": 5500139,
@@ -58119,6 +58215,18 @@
       "total_listings": 32
     },
     {
+      "card_id": 32730,
+      "name": "Blaziken",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "17/108",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 21.03,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 35
+    },
+    {
       "card_id": 15625,
       "name": "Frigibax - 208/193",
       "set_id": 5500150,
@@ -58129,6 +58237,18 @@
       "market_price_usd": 21.02,
       "market_price_as_of": "2026-11-30",
       "total_listings": 166
+    },
+    {
+      "card_id": 32762,
+      "name": "Aerodactyl",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "53/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 21.02,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 43
     },
     {
       "card_id": 33737,
@@ -58215,6 +58335,18 @@
       "total_listings": 53
     },
     {
+      "card_id": 30750,
+      "name": "Garchomp (90)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "90/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.98,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 55
+    },
+    {
       "card_id": 16768,
       "name": "Dwebble",
       "set_id": 5500211,
@@ -58225,18 +58357,6 @@
       "market_price_usd": 20.97,
       "market_price_as_of": "2026-12-09",
       "total_listings": 283
-    },
-    {
-      "card_id": 32730,
-      "name": "Blaziken",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "17/108",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.97,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 36
     },
     {
       "card_id": 33523,
@@ -58587,18 +58707,6 @@
       "total_listings": 244
     },
     {
-      "card_id": 32762,
-      "name": "Aerodactyl",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "53/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.77,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 37
-    },
-    {
       "card_id": 33339,
       "name": "Rocket's Tricky Gym",
       "set_id": 5500226,
@@ -58729,18 +58837,6 @@
       "market_price_usd": 20.69,
       "market_price_as_of": "2026-11-15",
       "total_listings": 38
-    },
-    {
-      "card_id": 32705,
-      "name": "Sableye",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "62/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.66,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 102
     },
     {
       "card_id": 33906,
@@ -59199,18 +59295,6 @@
       "total_listings": 137
     },
     {
-      "card_id": 30750,
-      "name": "Garchomp (90)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "90/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.47,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 46
-    },
-    {
       "card_id": 32083,
       "name": "Dodrio",
       "set_id": 5500230,
@@ -59355,6 +59439,18 @@
       "total_listings": 54
     },
     {
+      "card_id": 32707,
+      "name": "Piplup",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "27/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.42,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 109
+    },
+    {
       "card_id": 26251,
       "name": "Mysterious Treasure (Secret)",
       "set_id": 5500192,
@@ -59485,6 +59581,18 @@
       "market_price_usd": 20.34,
       "market_price_as_of": "2026-11-17",
       "total_listings": 53
+    },
+    {
+      "card_id": 27041,
+      "name": "Meloetta",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "77/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.33,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 45
     },
     {
       "card_id": 38113,
@@ -59631,30 +59739,6 @@
       "total_listings": 46
     },
     {
-      "card_id": 30753,
-      "name": "Gabite (89)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "89/124",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.26,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 296
-    },
-    {
-      "card_id": 32746,
-      "name": "Torchic (14)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "14/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 20.26,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 65
-    },
-    {
       "card_id": 33970,
       "name": "Makuhita",
       "set_id": 5500222,
@@ -59785,6 +59869,18 @@
       "market_price_usd": 20.19,
       "market_price_as_of": "2026-12-18",
       "total_listings": 16
+    },
+    {
+      "card_id": 30753,
+      "name": "Gabite (89)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "89/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 20.19,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 319
     },
     {
       "card_id": 31747,
@@ -60025,18 +60121,6 @@
       "market_price_usd": 20.06,
       "market_price_as_of": "2026-11-16",
       "total_listings": 61
-    },
-    {
-      "card_id": 38326,
-      "name": "Latios",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "10/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 20.06,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 36
     },
     {
       "card_id": 30229,
@@ -60659,8 +60743,8 @@
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 19.95,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 242
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 294
     },
     {
       "card_id": 34282,
@@ -60855,6 +60939,18 @@
       "total_listings": 27
     },
     {
+      "card_id": 32753,
+      "name": "Slowking",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "49/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 19.85,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 31
+    },
+    {
       "card_id": 6114,
       "name": "Medicham V - 083/203",
       "set_id": 5500194,
@@ -60889,18 +60985,6 @@
       "market_price_usd": 19.83,
       "market_price_as_of": "2026-12-10",
       "total_listings": 41
-    },
-    {
-      "card_id": 32707,
-      "name": "Piplup",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "27/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.83,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 77
     },
     {
       "card_id": 36574,
@@ -61069,6 +61153,18 @@
       "market_price_usd": 19.76,
       "market_price_as_of": "2026-11-07",
       "total_listings": 99
+    },
+    {
+      "card_id": 32733,
+      "name": "Flareon",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "12/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 19.76,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 34
     },
     {
       "card_id": 35509,
@@ -61587,18 +61683,6 @@
       "total_listings": 167
     },
     {
-      "card_id": 27027,
-      "name": "Vileplume",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "3/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.48,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 32
-    },
-    {
       "card_id": 38252,
       "name": "Gardevoir",
       "set_id": 5500098,
@@ -61621,6 +61705,18 @@
       "market_price_usd": 19.47,
       "market_price_as_of": "2026-12-04",
       "total_listings": 246
+    },
+    {
+      "card_id": 38322,
+      "name": "Dragonair (4)",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "4/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 19.47,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 47
     },
     {
       "card_id": 33876,
@@ -61897,18 +61993,6 @@
       "market_price_usd": 19.34,
       "market_price_as_of": "2026-12-18",
       "total_listings": 67
-    },
-    {
-      "card_id": 30764,
-      "name": "Garchomp (91)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "91/124",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.34,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 78
     },
     {
       "card_id": 14498,
@@ -63387,18 +63471,6 @@
       "total_listings": 184
     },
     {
-      "card_id": 32733,
-      "name": "Flareon",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "12/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 18.68,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 40
-    },
-    {
       "card_id": 34452,
       "name": "Mismagius",
       "set_id": 5500035,
@@ -64107,6 +64179,18 @@
       "total_listings": 60
     },
     {
+      "card_id": 30820,
+      "name": "Registeel EX",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "81/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 18.41,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 46
+    },
+    {
       "card_id": 14297,
       "name": "Terrakion - 135/086",
       "set_id": 5500153,
@@ -64623,18 +64707,6 @@
       "total_listings": 131
     },
     {
-      "card_id": 32796,
-      "name": "Tornadus EX",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "90/108",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 18.16,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 26
-    },
-    {
       "card_id": 34297,
       "name": "Tangela",
       "set_id": 5500102,
@@ -64825,6 +64897,18 @@
       "market_price_usd": 18.07,
       "market_price_as_of": "2026-12-15",
       "total_listings": 25
+    },
+    {
+      "card_id": 26967,
+      "name": "Wartortle",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "30/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 18.05,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 371
     },
     {
       "card_id": 32029,
@@ -65379,18 +65463,6 @@
       "total_listings": 73
     },
     {
-      "card_id": 30752,
-      "name": "Swablu (104)",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "104/124",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.86,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 65
-    },
-    {
       "card_id": 34542,
       "name": "Porygon-Z",
       "set_id": 5500135,
@@ -65751,6 +65823,30 @@
       "total_listings": 211
     },
     {
+      "card_id": 30769,
+      "name": "Houndoom",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "75/124",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.62,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 61
+    },
+    {
+      "card_id": 32796,
+      "name": "Tornadus EX",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "90/108",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.62,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 17
+    },
+    {
       "card_id": 34727,
       "name": "Indigo Plateau",
       "set_id": 5500078,
@@ -65883,18 +65979,6 @@
       "total_listings": 98
     },
     {
-      "card_id": 38322,
-      "name": "Dragonair (4)",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "4/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.57,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 35
-    },
-    {
       "card_id": 38486,
       "name": "Metagross",
       "set_id": 5500146,
@@ -65929,18 +66013,6 @@
       "market_price_usd": 17.54,
       "market_price_as_of": "2026-11-28",
       "total_listings": 160
-    },
-    {
-      "card_id": 27025,
-      "name": "Servine",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "12/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.54,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 95
     },
     {
       "card_id": 21881,
@@ -66183,16 +66255,16 @@
       "total_listings": 299
     },
     {
-      "card_id": 26982,
-      "name": "Lopunny",
+      "card_id": 26971,
+      "name": "Farfetch'd",
       "set_id": 5500140,
       "set_name": "Boundaries Crossed",
-      "number": "117/149",
+      "number": "107/149",
       "rarity": "Uncommon",
       "printing": "Reverse Holofoil",
       "market_price_usd": 17.44,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 269
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 135
     },
     {
       "card_id": 34430,
@@ -66421,6 +66493,18 @@
       "market_price_usd": 17.35,
       "market_price_as_of": "2026-11-07",
       "total_listings": 75
+    },
+    {
+      "card_id": 27060,
+      "name": "Flygon",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "99/149",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 17.34,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 29
     },
     {
       "card_id": 16213,
@@ -66735,18 +66819,6 @@
       "total_listings": 227
     },
     {
-      "card_id": 27041,
-      "name": "Meloetta",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "77/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 17.18,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 44
-    },
-    {
       "card_id": 30958,
       "name": "Gallade - 61/135 (Cosmos Holo)",
       "set_id": 5500103,
@@ -67023,18 +67095,6 @@
       "total_listings": 15
     },
     {
-      "card_id": 27060,
-      "name": "Flygon",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "99/149",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 17.05,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 21
-    },
-    {
       "card_id": 37814,
       "name": "Hoothoot - HGSS05",
       "set_id": 5500065,
@@ -67201,6 +67261,18 @@
       "market_price_usd": 17.0,
       "market_price_as_of": "2026-12-18",
       "total_listings": 4
+    },
+    {
+      "card_id": 27025,
+      "name": "Servine",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "12/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.0,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 126
     },
     {
       "card_id": 31326,
@@ -67587,18 +67659,6 @@
       "total_listings": 119
     },
     {
-      "card_id": 30769,
-      "name": "Houndoom",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "75/124",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.84,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 41
-    },
-    {
       "card_id": 4228,
       "name": "Pikachu - 42/146 (2014 Movie Promo)",
       "set_id": 5500123,
@@ -67863,18 +67923,6 @@
       "total_listings": 58
     },
     {
-      "card_id": 30820,
-      "name": "Registeel EX",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "81/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.72,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 45
-    },
-    {
       "card_id": 33890,
       "name": "Lileep",
       "set_id": 5500229,
@@ -67909,6 +67957,18 @@
       "market_price_usd": 16.71,
       "market_price_as_of": "2026-11-28",
       "total_listings": 96
+    },
+    {
+      "card_id": 27002,
+      "name": "Landorus EX",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "89/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 16.71,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 15
     },
     {
       "card_id": 6567,
@@ -68595,6 +68655,18 @@
       "total_listings": 36
     },
     {
+      "card_id": 32735,
+      "name": "Zorua (70)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "70/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.48,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 87
+    },
+    {
       "card_id": 34990,
       "name": "Call Energy",
       "set_id": 5500174,
@@ -69087,6 +69159,18 @@
       "total_listings": 261
     },
     {
+      "card_id": 30748,
+      "name": "Vulpix",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "18/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.28,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 104
+    },
+    {
       "card_id": 36877,
       "name": "Muk (28)",
       "set_id": 5500054,
@@ -69363,18 +69447,6 @@
       "total_listings": 78
     },
     {
-      "card_id": 27037,
-      "name": "Cresselia EX",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "67/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 16.12,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 25
-    },
-    {
       "card_id": 33117,
       "name": "Salamence",
       "set_id": 5500064,
@@ -69517,18 +69589,6 @@
       "market_price_usd": 16.08,
       "market_price_as_of": "2026-12-16",
       "total_listings": 144
-    },
-    {
-      "card_id": 26975,
-      "name": "Computer Search",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "137/149",
-      "rarity": "Rare Ace",
-      "printing": "Holofoil",
-      "market_price_usd": 16.08,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 142
     },
     {
       "card_id": 6077,
@@ -69855,6 +69915,18 @@
       "total_listings": 86
     },
     {
+      "card_id": 30752,
+      "name": "Swablu (104)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "104/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.93,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 97
+    },
+    {
       "card_id": 29896,
       "name": "Misty's Tentacool (32)",
       "set_id": 5500157,
@@ -69865,6 +69937,18 @@
       "market_price_usd": 15.91,
       "market_price_as_of": "2026-11-17",
       "total_listings": 96
+    },
+    {
+      "card_id": 30742,
+      "name": "Magikarp",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "23/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.91,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 163
     },
     {
       "card_id": 36830,
@@ -69901,6 +69985,18 @@
       "market_price_usd": 15.9,
       "market_price_as_of": "2026-12-11",
       "total_listings": 8
+    },
+    {
+      "card_id": 27037,
+      "name": "Cresselia EX",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "67/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 15.9,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 27
     },
     {
       "card_id": 30925,
@@ -69949,6 +70045,18 @@
       "market_price_usd": 15.89,
       "market_price_as_of": "2026-11-17",
       "total_listings": 202
+    },
+    {
+      "card_id": 38787,
+      "name": "Dwebble - 3/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "003/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 15.89,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 36
     },
     {
       "card_id": 12694,
@@ -70299,18 +70407,6 @@
       "total_listings": 219
     },
     {
-      "card_id": 30748,
-      "name": "Vulpix",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "18/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.74,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 71
-    },
-    {
       "card_id": 12724,
       "name": "Electivire - 25/132 (Cosmos Holo)",
       "set_id": 5500101,
@@ -70611,6 +70707,18 @@
       "total_listings": 65
     },
     {
+      "card_id": 26975,
+      "name": "Computer Search",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "137/149",
+      "rarity": "Rare Ace",
+      "printing": "Holofoil",
+      "market_price_usd": 15.62,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 133
+    },
+    {
       "card_id": 27647,
       "name": "Lysandre's Trump Card (118 Full Art)",
       "set_id": 5500067,
@@ -70741,18 +70849,6 @@
       "market_price_usd": 15.59,
       "market_price_as_of": "2026-12-13",
       "total_listings": 82
-    },
-    {
-      "card_id": 27002,
-      "name": "Landorus EX",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "89/149",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 15.59,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 25
     },
     {
       "card_id": 37697,
@@ -70921,6 +71017,18 @@
       "market_price_usd": 15.53,
       "market_price_as_of": "2026-11-28",
       "total_listings": 113
+    },
+    {
+      "card_id": 30745,
+      "name": "Cubone",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "60/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.53,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 111
     },
     {
       "card_id": 23465,
@@ -71197,6 +71305,18 @@
       "market_price_usd": 15.39,
       "market_price_as_of": "2026-11-30",
       "total_listings": 222
+    },
+    {
+      "card_id": 26982,
+      "name": "Lopunny",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "117/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.39,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 308
     },
     {
       "card_id": 878,
@@ -71619,18 +71739,6 @@
       "total_listings": 25
     },
     {
-      "card_id": 30745,
-      "name": "Cubone",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "60/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.2,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 72
-    },
-    {
       "card_id": 5997,
       "name": "Grand Tree - 136/142",
       "set_id": 5500194,
@@ -71749,18 +71857,6 @@
       "market_price_usd": 15.17,
       "market_price_as_of": "2026-11-19",
       "total_listings": 48
-    },
-    {
-      "card_id": 32735,
-      "name": "Zorua (70)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "70/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.16,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 73
     },
     {
       "card_id": 38547,
@@ -72135,18 +72231,6 @@
       "total_listings": 256
     },
     {
-      "card_id": 30742,
-      "name": "Magikarp",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "23/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.03,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 124
-    },
-    {
       "card_id": 14520,
       "name": "Boldore (Master Ball Pattern)",
       "set_id": 5500153,
@@ -72519,18 +72603,6 @@
       "total_listings": 129
     },
     {
-      "card_id": 30847,
-      "name": "Shedinja",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "48/124",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 14.99,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 69
-    },
-    {
       "card_id": 35359,
       "name": "Bagon - 49/97",
       "set_id": 5500224,
@@ -72635,8 +72707,8 @@
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 14.98,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 47
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 50
     },
     {
       "card_id": 7185,
@@ -72793,18 +72865,6 @@
       "market_price_usd": 14.93,
       "market_price_as_of": "2026-11-25",
       "total_listings": 139
-    },
-    {
-      "card_id": 38787,
-      "name": "Dwebble - 3/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "003/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 14.93,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 35
     },
     {
       "card_id": 26185,
@@ -73549,6 +73609,18 @@
       "market_price_usd": 14.65,
       "market_price_as_of": "2026-12-05",
       "total_listings": 129
+    },
+    {
+      "card_id": 27081,
+      "name": "Dusknoir",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "63/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.65,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 68
     },
     {
       "card_id": 28265,
@@ -75543,18 +75615,6 @@
       "total_listings": 112
     },
     {
-      "card_id": 27081,
-      "name": "Dusknoir",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "63/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 14.0,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 60
-    },
-    {
       "card_id": 28168,
       "name": "Metal Energy (Special)",
       "set_id": 5500232,
@@ -75723,16 +75783,16 @@
       "total_listings": 71
     },
     {
-      "card_id": 38792,
-      "name": "Purrloin - 9/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "009/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
+      "card_id": 30847,
+      "name": "Shedinja",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "48/124",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
       "market_price_usd": 13.95,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 38
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 87
     },
     {
       "card_id": 6958,
@@ -75793,6 +75853,18 @@
       "market_price_usd": 13.94,
       "market_price_as_of": "2026-11-21",
       "total_listings": 25
+    },
+    {
+      "card_id": 30798,
+      "name": "Ninetales",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "19/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.93,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 38
     },
     {
       "card_id": 33768,
@@ -76429,6 +76501,18 @@
       "market_price_usd": 13.74,
       "market_price_as_of": "2026-11-16",
       "total_listings": 50
+    },
+    {
+      "card_id": 27020,
+      "name": "Meowth",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "106/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.74,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 52
     },
     {
       "card_id": 14884,
@@ -77607,18 +77691,6 @@
       "total_listings": 80
     },
     {
-      "card_id": 30798,
-      "name": "Ninetales",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "19/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 13.34,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 35
-    },
-    {
       "card_id": 37802,
       "name": "Noctowl - HGSS06",
       "set_id": 5500065,
@@ -77689,6 +77761,18 @@
       "market_price_usd": 13.31,
       "market_price_as_of": "2026-12-04",
       "total_listings": 116
+    },
+    {
+      "card_id": 38792,
+      "name": "Purrloin - 9/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "009/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 13.31,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 37
     },
     {
       "card_id": 36396,
@@ -78699,6 +78783,18 @@
       "total_listings": 112
     },
     {
+      "card_id": 38782,
+      "name": "Axew - 12/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "012/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.98,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 57
+    },
+    {
       "card_id": 90,
       "name": "Darkrai EX - 2013 (Jason Klaczynski)",
       "set_id": 5500029,
@@ -79071,18 +79167,6 @@
       "total_listings": 212
     },
     {
-      "card_id": 38790,
-      "name": "Woobat - 7/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "007/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.87,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 42
-    },
-    {
       "card_id": 14073,
       "name": "Galarian Moltres - SWSH125 (Prerelease)",
       "set_id": 5500149,
@@ -79251,18 +79335,6 @@
       "total_listings": 22
     },
     {
-      "card_id": 27010,
-      "name": "Togepi",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "110/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 12.8,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 63
-    },
-    {
       "card_id": 34651,
       "name": "Metang - 44/101",
       "set_id": 5500231,
@@ -79381,6 +79453,18 @@
       "market_price_usd": 12.76,
       "market_price_as_of": "2026-11-24",
       "total_listings": 668
+    },
+    {
+      "card_id": 32723,
+      "name": "Zorua (69)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "69/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.76,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 149
     },
     {
       "card_id": 6479,
@@ -79647,18 +79731,6 @@
       "total_listings": 71
     },
     {
-      "card_id": 38782,
-      "name": "Axew - 12/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "012/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.67,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 56
-    },
-    {
       "card_id": 16519,
       "name": "Naganadel & Guzzlord GX",
       "set_id": 5500206,
@@ -79765,6 +79837,18 @@
       "market_price_usd": 12.64,
       "market_price_as_of": "2026-12-16",
       "total_listings": 144
+    },
+    {
+      "card_id": 38790,
+      "name": "Woobat - 7/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "007/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.64,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 45
     },
     {
       "card_id": 14334,
@@ -80451,6 +80535,18 @@
       "total_listings": 509
     },
     {
+      "card_id": 27010,
+      "name": "Togepi",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "110/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.43,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 86
+    },
+    {
       "card_id": 28501,
       "name": "Yanmega",
       "set_id": 5500113,
@@ -81075,6 +81171,18 @@
       "total_listings": 38
     },
     {
+      "card_id": 38786,
+      "name": "Servine - 1/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "001/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.24,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 42
+    },
+    {
       "card_id": 15476,
       "name": "M Absol EX - XY63",
       "set_id": 5500069,
@@ -81193,6 +81301,18 @@
       "market_price_usd": 12.2,
       "market_price_as_of": "2026-11-15",
       "total_listings": 35
+    },
+    {
+      "card_id": 38789,
+      "name": "Pignite - 4/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "004/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 12.2,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 63
     },
     {
       "card_id": 22820,
@@ -81435,6 +81555,18 @@
       "total_listings": 30
     },
     {
+      "card_id": 32704,
+      "name": "Ultra Ball",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "102/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.14,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 215
+    },
+    {
       "card_id": 13807,
       "name": "Haxorus (Master Ball Pattern)",
       "set_id": 5500093,
@@ -81471,6 +81603,18 @@
       "total_listings": 39
     },
     {
+      "card_id": 27071,
+      "name": "Serperior",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "13/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.12,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 41
+    },
+    {
       "card_id": 14580,
       "name": "Ho-Oh GX - SM57",
       "set_id": 5500076,
@@ -81493,18 +81637,6 @@
       "market_price_usd": 12.1,
       "market_price_as_of": "2026-12-15",
       "total_listings": 10
-    },
-    {
-      "card_id": 38786,
-      "name": "Servine - 1/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "001/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.1,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 51
     },
     {
       "card_id": 25039,
@@ -82131,18 +82263,6 @@
       "total_listings": 15
     },
     {
-      "card_id": 38789,
-      "name": "Pignite - 4/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "004/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 11.97,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 65
-    },
-    {
       "card_id": 14376,
       "name": "Woobat - 119/086",
       "set_id": 5500153,
@@ -82431,6 +82551,18 @@
       "total_listings": 303
     },
     {
+      "card_id": 27046,
+      "name": "Sandshrew",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "78/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.89,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 141
+    },
+    {
       "card_id": 36424,
       "name": "Houndour (39)",
       "set_id": 5500105,
@@ -82489,18 +82621,6 @@
       "market_price_usd": 11.86,
       "market_price_as_of": "2026-12-15",
       "total_listings": 455
-    },
-    {
-      "card_id": 32704,
-      "name": "Ultra Ball",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "102/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.86,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 193
     },
     {
       "card_id": 35260,
@@ -84903,6 +85023,18 @@
       "total_listings": 169
     },
     {
+      "card_id": 38785,
+      "name": "Emolga - 6/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "006/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 11.2,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 50
+    },
+    {
       "card_id": 15442,
       "name": "Primarina GX - SM39",
       "set_id": 5500069,
@@ -85719,18 +85851,6 @@
       "total_listings": 418
     },
     {
-      "card_id": 27061,
-      "name": "Samurott",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "41/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.99,
-      "market_price_as_of": "2026-10-26",
-      "total_listings": 71
-    },
-    {
       "card_id": 27570,
       "name": "Lickilicky C",
       "set_id": 5500063,
@@ -86175,18 +86295,6 @@
       "total_listings": 243
     },
     {
-      "card_id": 38785,
-      "name": "Emolga - 6/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "006/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 10.89,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 45
-    },
-    {
       "card_id": 14173,
       "name": "Flapple - SWSH022 (Prerelease)",
       "set_id": 5500149,
@@ -86209,18 +86317,6 @@
       "market_price_usd": 10.86,
       "market_price_as_of": "2026-11-27",
       "total_listings": 179
-    },
-    {
-      "card_id": 30761,
-      "name": "Ampharos",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "40/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.86,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 48
     },
     {
       "card_id": 33801,
@@ -87027,18 +87123,6 @@
       "total_listings": 46
     },
     {
-      "card_id": 27086,
-      "name": "Scolipede",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "74/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.65,
-      "market_price_as_of": "2026-10-26",
-      "total_listings": 47
-    },
-    {
       "card_id": 30122,
       "name": "Fezandipiti ex - 084/064",
       "set_id": 5500139,
@@ -87145,18 +87229,6 @@
       "market_price_usd": 10.63,
       "market_price_as_of": "2026-11-04",
       "total_listings": 8
-    },
-    {
-      "card_id": 32723,
-      "name": "Zorua (69)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "69/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.63,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 141
     },
     {
       "card_id": 38100,
@@ -87375,18 +87447,6 @@
       "total_listings": 0
     },
     {
-      "card_id": 32736,
-      "name": "Empoleon",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "29/108",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.57,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 44
-    },
-    {
       "card_id": 23021,
       "name": "Arceus V (Full Art)",
       "set_id": 5500201,
@@ -87459,18 +87519,6 @@
       "total_listings": 75
     },
     {
-      "card_id": 27046,
-      "name": "Sandshrew",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "78/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.54,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 121
-    },
-    {
       "card_id": 32077,
       "name": "Multi Energy",
       "set_id": 5500230,
@@ -87493,6 +87541,18 @@
       "market_price_usd": 10.54,
       "market_price_as_of": "2026-11-28",
       "total_listings": 19
+    },
+    {
+      "card_id": 30744,
+      "name": "Trubbish",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "53/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.53,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 77
     },
     {
       "card_id": 31053,
@@ -87901,6 +87961,18 @@
       "market_price_usd": 10.42,
       "market_price_as_of": "2026-12-10",
       "total_listings": 83
+    },
+    {
+      "card_id": 30761,
+      "name": "Ampharos",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "40/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.42,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 50
     },
     {
       "card_id": 36365,
@@ -89667,6 +89739,18 @@
       "total_listings": 129
     },
     {
+      "card_id": 30805,
+      "name": "Wailord",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "26/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.0,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 28
+    },
+    {
       "card_id": 31341,
       "name": "Girafarig",
       "set_id": 5500037,
@@ -89991,18 +90075,6 @@
       "total_listings": 59
     },
     {
-      "card_id": 32748,
-      "name": "Torkoal",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "18/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.99,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 62
-    },
-    {
       "card_id": 34747,
       "name": "Nidoran F",
       "set_id": 5500078,
@@ -90157,6 +90229,18 @@
       "market_price_usd": 9.97,
       "market_price_as_of": "2026-11-08",
       "total_listings": 172
+    },
+    {
+      "card_id": 32748,
+      "name": "Torkoal",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "18/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.97,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 96
     },
     {
       "card_id": 20036,
@@ -90541,6 +90625,18 @@
       "market_price_usd": 9.86,
       "market_price_as_of": "2026-11-09",
       "total_listings": 138
+    },
+    {
+      "card_id": 30741,
+      "name": "Ho-Oh EX",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "22/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 9.86,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 159
     },
     {
       "card_id": 34744,
@@ -91359,6 +91455,18 @@
       "total_listings": 203
     },
     {
+      "card_id": 27061,
+      "name": "Samurott",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "41/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.65,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 75
+    },
+    {
       "card_id": 28666,
       "name": "Rotom (Team Plasma)",
       "set_id": 5500155,
@@ -91933,6 +92041,18 @@
       "market_price_usd": 9.54,
       "market_price_as_of": "2026-12-05",
       "total_listings": 169
+    },
+    {
+      "card_id": 27006,
+      "name": "Charmeleon",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "19/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.53,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 133
     },
     {
       "card_id": 29437,
@@ -92703,6 +92823,18 @@
       "total_listings": 19
     },
     {
+      "card_id": 27087,
+      "name": "Heracross",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "8/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.36,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 76
+    },
+    {
       "card_id": 28112,
       "name": "Warp Energy",
       "set_id": 5500232,
@@ -92881,18 +93013,6 @@
       "market_price_usd": 9.32,
       "market_price_as_of": "2026-11-28",
       "total_listings": 106
-    },
-    {
-      "card_id": 26967,
-      "name": "Wartortle",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "30/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.32,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 329
     },
     {
       "card_id": 30420,
@@ -93327,6 +93447,18 @@
       "total_listings": 196
     },
     {
+      "card_id": 26976,
+      "name": "Oddish",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "1/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.21,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 117
+    },
+    {
       "card_id": 5899,
       "name": "Boss's Orders [Lysandre] - 058/072",
       "set_id": 5500194,
@@ -93421,6 +93553,18 @@
       "market_price_usd": 9.19,
       "market_price_as_of": "2026-11-04",
       "total_listings": 29
+    },
+    {
+      "card_id": 32718,
+      "name": "Joltik (41)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "41/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.19,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 61
     },
     {
       "card_id": 34425,
@@ -93543,18 +93687,6 @@
       "total_listings": 279
     },
     {
-      "card_id": 26976,
-      "name": "Oddish",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "1/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.16,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 92
-    },
-    {
       "card_id": 33688,
       "name": "Hariyama - 33/109",
       "set_id": 5500228,
@@ -93649,18 +93781,6 @@
       "market_price_usd": 9.14,
       "market_price_as_of": "2026-11-24",
       "total_listings": 56
-    },
-    {
-      "card_id": 30777,
-      "name": "Blend Energy WLFM",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "118/124",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.14,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 259
     },
     {
       "card_id": 32539,
@@ -93769,6 +93889,18 @@
       "market_price_usd": 9.12,
       "market_price_as_of": "2026-12-05",
       "total_listings": 165
+    },
+    {
+      "card_id": 26993,
+      "name": "Trapinch",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "83/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.12,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 150
     },
     {
       "card_id": 34546,
@@ -94431,6 +94563,18 @@
       "total_listings": 42
     },
     {
+      "card_id": 27086,
+      "name": "Scolipede",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "74/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.99,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 47
+    },
+    {
       "card_id": 28370,
       "name": "Riolu",
       "set_id": 5500113,
@@ -94623,18 +94767,6 @@
       "total_listings": 174
     },
     {
-      "card_id": 32725,
-      "name": "Drilbur",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "55/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.97,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 27
-    },
-    {
       "card_id": 5874,
       "name": "Quick Ball - 179/202",
       "set_id": 5500194,
@@ -94731,18 +94863,6 @@
       "total_listings": 83
     },
     {
-      "card_id": 30744,
-      "name": "Trubbish",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "53/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.95,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 54
-    },
-    {
       "card_id": 14015,
       "name": "Blastoise V - SWSH101",
       "set_id": 5500149,
@@ -94837,6 +94957,18 @@
       "market_price_usd": 8.93,
       "market_price_as_of": "2026-11-07",
       "total_listings": 44
+    },
+    {
+      "card_id": 38788,
+      "name": "Dewott - 5/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "005/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 8.93,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 43
     },
     {
       "card_id": 6248,
@@ -95125,6 +95257,18 @@
       "market_price_usd": 8.87,
       "market_price_as_of": "2026-11-07",
       "total_listings": 169
+    },
+    {
+      "card_id": 32731,
+      "name": "Chatot",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "85/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.87,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 124
     },
     {
       "card_id": 33718,
@@ -95643,18 +95787,6 @@
       "total_listings": 59
     },
     {
-      "card_id": 38788,
-      "name": "Dewott - 5/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "005/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 8.75,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 50
-    },
-    {
       "card_id": 12895,
       "name": "Camerupt - 4/107 (EX Deoxys)",
       "set_id": 5500101,
@@ -95871,16 +96003,16 @@
       "total_listings": 57
     },
     {
-      "card_id": 30789,
-      "name": "Milotic",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "28/124",
+      "card_id": 38334,
+      "name": "Dragonair (3)",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "3/20",
       "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.7,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 47
+      "printing": "Holofoil",
+      "market_price_usd": 8.71,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 36
     },
     {
       "card_id": 28437,
@@ -96615,18 +96747,6 @@
       "total_listings": 116
     },
     {
-      "card_id": 27071,
-      "name": "Serperior",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "13/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.55,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 51
-    },
-    {
       "card_id": 32967,
       "name": "Poke Kid (Full Art)",
       "set_id": 5500175,
@@ -96673,18 +96793,6 @@
       "market_price_usd": 8.54,
       "market_price_as_of": "2026-11-30",
       "total_listings": 284
-    },
-    {
-      "card_id": 26997,
-      "name": "Town Map",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "136/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.53,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 210
     },
     {
       "card_id": 34409,
@@ -96759,6 +96867,18 @@
       "total_listings": 64
     },
     {
+      "card_id": 26997,
+      "name": "Town Map",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "136/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.52,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 219
+    },
+    {
       "card_id": 34531,
       "name": "Unown [F]",
       "set_id": 5500135,
@@ -96817,6 +96937,18 @@
       "market_price_usd": 8.51,
       "market_price_as_of": "2026-12-07",
       "total_listings": 50
+    },
+    {
+      "card_id": 26998,
+      "name": "Black Kyurem",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "100/149",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.51,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 211
     },
     {
       "card_id": 30069,
@@ -96937,18 +97069,6 @@
       "market_price_usd": 8.5,
       "market_price_as_of": "2026-11-30",
       "total_listings": 124
-    },
-    {
-      "card_id": 27087,
-      "name": "Heracross",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "8/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.5,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 62
     },
     {
       "card_id": 28432,
@@ -97369,6 +97489,18 @@
       "market_price_usd": 8.43,
       "market_price_as_of": "2026-12-03",
       "total_listings": 136
+    },
+    {
+      "card_id": 30777,
+      "name": "Blend Energy WLFM",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "118/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.43,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 265
     },
     {
       "card_id": 31620,
@@ -98367,18 +98499,6 @@
       "total_listings": 113
     },
     {
-      "card_id": 30805,
-      "name": "Wailord",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "26/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.24,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 26
-    },
-    {
       "card_id": 34492,
       "name": "Premier Ball",
       "set_id": 5500035,
@@ -98475,6 +98595,18 @@
       "total_listings": 274
     },
     {
+      "card_id": 30839,
+      "name": "Magmar",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "20/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.21,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 215
+    },
+    {
       "card_id": 30944,
       "name": "Zoroark - 73/146 (Cosmos Holo)",
       "set_id": 5500103,
@@ -98559,6 +98691,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 32787,
+      "name": "Haxorus",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "89/108",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.19,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 60
+    },
+    {
       "card_id": 15312,
       "name": "Cinderace V - SWSH015",
       "set_id": 5500069,
@@ -98629,6 +98773,18 @@
       "market_price_usd": 8.17,
       "market_price_as_of": "2026-11-25",
       "total_listings": 437
+    },
+    {
+      "card_id": 30789,
+      "name": "Milotic",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "28/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.17,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 43
     },
     {
       "card_id": 33079,
@@ -98857,18 +99013,6 @@
       "market_price_usd": 8.12,
       "market_price_as_of": "2026-12-03",
       "total_listings": 112
-    },
-    {
-      "card_id": 32787,
-      "name": "Haxorus",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "89/108",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.12,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 66
     },
     {
       "card_id": 36096,
@@ -99183,18 +99327,6 @@
       "total_listings": 275
     },
     {
-      "card_id": 27006,
-      "name": "Charmeleon",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "19/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.05,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 116
-    },
-    {
       "card_id": 30380,
       "name": "Shuppet",
       "set_id": 5500082,
@@ -99423,6 +99555,18 @@
       "total_listings": 584
     },
     {
+      "card_id": 27096,
+      "name": "Electabuzz",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "53/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.01,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 341
+    },
+    {
       "card_id": 33638,
       "name": "Grass Energy",
       "set_id": 5500228,
@@ -99517,6 +99661,18 @@
       "market_price_usd": 8.0,
       "market_price_as_of": "2026-11-09",
       "total_listings": 83
+    },
+    {
+      "card_id": 30812,
+      "name": "Deino (93)",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "93/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.0,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 218
     },
     {
       "card_id": 30970,
@@ -100395,6 +100551,18 @@
       "total_listings": 191
     },
     {
+      "card_id": 32793,
+      "name": "Krookodile",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "66/108",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.89,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 39
+    },
+    {
       "card_id": 34777,
       "name": "Diglett",
       "set_id": 5500078,
@@ -100645,6 +100813,18 @@
       "market_price_usd": 7.85,
       "market_price_as_of": "2026-11-16",
       "total_listings": 183
+    },
+    {
+      "card_id": 38327,
+      "name": "Salamence",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "8/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.85,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 68
     },
     {
       "card_id": 14673,
@@ -100909,18 +101089,6 @@
       "market_price_usd": 7.79,
       "market_price_as_of": "2026-12-07",
       "total_listings": 36
-    },
-    {
-      "card_id": 26993,
-      "name": "Trapinch",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "83/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.79,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 133
     },
     {
       "card_id": 33845,
@@ -101511,6 +101679,18 @@
       "total_listings": 10
     },
     {
+      "card_id": 27042,
+      "name": "Shaymin",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "10/149",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.67,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 43
+    },
+    {
       "card_id": 31316,
       "name": "Blissey",
       "set_id": 5500037,
@@ -101641,18 +101821,6 @@
       "market_price_usd": 7.63,
       "market_price_as_of": "2026-11-30",
       "total_listings": 142
-    },
-    {
-      "card_id": 32714,
-      "name": "Dark Claw",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "92/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.63,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 211
     },
     {
       "card_id": 32868,
@@ -101869,6 +102037,18 @@
       "market_price_usd": 7.58,
       "market_price_as_of": "2026-11-28",
       "total_listings": 222
+    },
+    {
+      "card_id": 32777,
+      "name": "Larvesta (20)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "20/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.58,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 121
     },
     {
       "card_id": 31007,
@@ -102123,6 +102303,18 @@
       "total_listings": 35
     },
     {
+      "card_id": 32758,
+      "name": "Zoroark",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "71/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.53,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 38
+    },
+    {
       "card_id": 21011,
       "name": "Oleana (Full Art)",
       "set_id": 5500094,
@@ -102241,18 +102433,6 @@
       "market_price_usd": 7.51,
       "market_price_as_of": "2026-12-09",
       "total_listings": 264
-    },
-    {
-      "card_id": 38327,
-      "name": "Salamence",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "8/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.51,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 42
     },
     {
       "card_id": 12822,
@@ -102519,6 +102699,18 @@
       "total_listings": 186
     },
     {
+      "card_id": 27048,
+      "name": "Stoutland",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "122/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.45,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 42
+    },
+    {
       "card_id": 31839,
       "name": "Wingull (81)",
       "set_id": 5500096,
@@ -102529,18 +102721,6 @@
       "market_price_usd": 7.45,
       "market_price_as_of": "2026-11-06",
       "total_listings": 287
-    },
-    {
-      "card_id": 32758,
-      "name": "Zoroark",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "71/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.45,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 40
     },
     {
       "card_id": 35689,
@@ -102687,18 +102867,6 @@
       "total_listings": 369
     },
     {
-      "card_id": 27042,
-      "name": "Shaymin",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "10/149",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.42,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 58
-    },
-    {
       "card_id": 27162,
       "name": "Hydreigon BREAK",
       "set_id": 5500004,
@@ -102709,6 +102877,30 @@
       "market_price_usd": 7.42,
       "market_price_as_of": "2026-12-15",
       "total_listings": 131
+    },
+    {
+      "card_id": 32714,
+      "name": "Dark Claw",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "92/108",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.42,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 214
+    },
+    {
+      "card_id": 32736,
+      "name": "Empoleon",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "29/108",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.42,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 56
     },
     {
       "card_id": 32828,
@@ -103107,6 +103299,18 @@
       "total_listings": 51
     },
     {
+      "card_id": 32739,
+      "name": "Chansey (80)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "80/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.37,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 89
+    },
+    {
       "card_id": 37486,
       "name": "Tapu Lele GX - 60a/145",
       "set_id": 5500060,
@@ -103417,18 +103621,6 @@
       "market_price_usd": 7.31,
       "market_price_as_of": "2026-12-07",
       "total_listings": 188
-    },
-    {
-      "card_id": 30741,
-      "name": "Ho-Oh EX",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "22/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.31,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 156
     },
     {
       "card_id": 31063,
@@ -103777,18 +103969,6 @@
       "market_price_usd": 7.24,
       "market_price_as_of": "2026-12-09",
       "total_listings": 79
-    },
-    {
-      "card_id": 27036,
-      "name": "Gold Potion",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "140/149",
-      "rarity": "Rare Ace",
-      "printing": "Holofoil",
-      "market_price_usd": 7.24,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 123
     },
     {
       "card_id": 33879,
@@ -104271,6 +104451,18 @@
       "total_listings": 97
     },
     {
+      "card_id": 26987,
+      "name": "Buneary",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "116/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.15,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 208
+    },
+    {
       "card_id": 31805,
       "name": "Makuhita",
       "set_id": 5500096,
@@ -104427,30 +104619,6 @@
       "total_listings": 42
     },
     {
-      "card_id": 30839,
-      "name": "Magmar",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "20/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.13,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 194
-    },
-    {
-      "card_id": 38334,
-      "name": "Dragonair (3)",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "3/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 7.13,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 32
-    },
-    {
       "card_id": 4150,
       "name": "Dragonite - 119/181 (Cosmos Holo)",
       "set_id": 5500123,
@@ -104521,6 +104689,18 @@
       "market_price_usd": 7.11,
       "market_price_as_of": "2026-12-11",
       "total_listings": 30
+    },
+    {
+      "card_id": 30760,
+      "name": "Houndour",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "74/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.11,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 164
     },
     {
       "card_id": 35374,
@@ -104967,6 +105147,18 @@
       "total_listings": 145
     },
     {
+      "card_id": 32760,
+      "name": "Sandile",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "64/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.04,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 170
+    },
+    {
       "card_id": 37478,
       "name": "Entei GX - 10a/73",
       "set_id": 5500060,
@@ -105241,6 +105433,18 @@
       "market_price_usd": 7.0,
       "market_price_as_of": "2026-11-16",
       "total_listings": 56
+    },
+    {
+      "card_id": 38330,
+      "name": "Haxorus",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "16/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 7.0,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 53
     },
     {
       "card_id": 4046,
@@ -105615,6 +105819,18 @@
       "total_listings": 13
     },
     {
+      "card_id": 26990,
+      "name": "Snivy",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "11/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.96,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 169
+    },
+    {
       "card_id": 34989,
       "name": "Aipom (51)",
       "set_id": 5500174,
@@ -105963,18 +106179,6 @@
       "total_listings": 144
     },
     {
-      "card_id": 32800,
-      "name": "Bisharp (79)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "79/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.91,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 37
-    },
-    {
       "card_id": 35115,
       "name": "Nuzleaf - 49/100",
       "set_id": 5500235,
@@ -106131,6 +106335,18 @@
       "total_listings": 107
     },
     {
+      "card_id": 27094,
+      "name": "Crustle",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "85/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.89,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 65
+    },
+    {
       "card_id": 29859,
       "name": "Secret Mission",
       "set_id": 5500157,
@@ -106213,6 +106429,18 @@
       "market_price_usd": 6.88,
       "market_price_as_of": "2026-11-08",
       "total_listings": 245
+    },
+    {
+      "card_id": 27036,
+      "name": "Gold Potion",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "140/149",
+      "rarity": "Rare Ace",
+      "printing": "Holofoil",
+      "market_price_usd": 6.87,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 116
     },
     {
       "card_id": 32018,
@@ -107679,6 +107907,30 @@
       "total_listings": 328
     },
     {
+      "card_id": 27031,
+      "name": "Sandslash",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "79/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.65,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 126
+    },
+    {
+      "card_id": 30756,
+      "name": "Spheal",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "29/124",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.65,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 197
+    },
+    {
       "card_id": 31169,
       "name": "Bisharp (Team Plasma) (73)",
       "set_id": 5500106,
@@ -107847,16 +108099,16 @@
       "total_listings": 187
     },
     {
-      "card_id": 27048,
-      "name": "Stoutland",
+      "card_id": 27044,
+      "name": "Raticate",
       "set_id": 5500140,
       "set_name": "Boundaries Crossed",
-      "number": "122/149",
-      "rarity": "Holo Rare",
+      "number": "105/149",
+      "rarity": "Uncommon",
       "printing": "Reverse Holofoil",
       "market_price_usd": 6.63,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 49
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 157
     },
     {
       "card_id": 34439,
@@ -107967,6 +108219,18 @@
       "total_listings": 183
     },
     {
+      "card_id": 32800,
+      "name": "Bisharp (79)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "79/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.61,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 36
+    },
+    {
       "card_id": 864,
       "name": "Zekrom - 2011 (Ross Cawthon)",
       "set_id": 5500029,
@@ -108061,18 +108325,6 @@
       "market_price_usd": 6.59,
       "market_price_as_of": "2026-12-06",
       "total_listings": 104
-    },
-    {
-      "card_id": 26990,
-      "name": "Snivy",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "11/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.59,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 131
     },
     {
       "card_id": 34313,
@@ -108253,6 +108505,18 @@
       "market_price_usd": 6.57,
       "market_price_as_of": "2026-12-19",
       "total_listings": 108
+    },
+    {
+      "card_id": 30762,
+      "name": "Flaaffy",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "39/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.57,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 73
     },
     {
       "card_id": 30913,
@@ -108603,18 +108867,6 @@
       "total_listings": 236
     },
     {
-      "card_id": 27094,
-      "name": "Crustle",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "85/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.51,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 54
-    },
-    {
       "card_id": 29446,
       "name": "Koga's Pidgey (49)",
       "set_id": 5500085,
@@ -108627,16 +108879,16 @@
       "total_listings": 183
     },
     {
-      "card_id": 30762,
-      "name": "Flaaffy",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "39/124",
+      "card_id": 32734,
+      "name": "Prinplup",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "28/108",
       "rarity": "Uncommon",
       "printing": "Reverse Holofoil",
       "market_price_usd": 6.51,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 51
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 124
     },
     {
       "card_id": 33636,
@@ -108697,18 +108949,6 @@
       "market_price_usd": 6.5,
       "market_price_as_of": "2026-11-08",
       "total_listings": 74
-    },
-    {
-      "card_id": 30834,
-      "name": "Terrakion EX",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "71/124",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.5,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 55
     },
     {
       "card_id": 34740,
@@ -108915,18 +109155,6 @@
       "total_listings": 139
     },
     {
-      "card_id": 26971,
-      "name": "Farfetch'd",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "107/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.47,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 111
-    },
-    {
       "card_id": 30263,
       "name": "Chimchar",
       "set_id": 5500034,
@@ -108937,18 +109165,6 @@
       "market_price_usd": 6.47,
       "market_price_as_of": "2026-11-09",
       "total_listings": 507
-    },
-    {
-      "card_id": 32753,
-      "name": "Slowking",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "49/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.47,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 20
     },
     {
       "card_id": 34271,
@@ -109179,18 +109395,6 @@
       "total_listings": 111
     },
     {
-      "card_id": 27020,
-      "name": "Meowth",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "106/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.43,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 35
-    },
-    {
       "card_id": 34219,
       "name": "Double Colorless Energy",
       "set_id": 5500005,
@@ -109347,18 +109551,6 @@
       "total_listings": 279
     },
     {
-      "card_id": 30781,
-      "name": "Garbodor",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "54/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.41,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 43
-    },
-    {
       "card_id": 14169,
       "name": "Frosmoth - SWSH007 (Prerelease)",
       "set_id": 5500149,
@@ -109428,18 +109620,6 @@
       "printing": "Holofoil",
       "market_price_usd": 6.4,
       "market_price_as_of": "2026-12-13",
-      "total_listings": 128
-    },
-    {
-      "card_id": 30760,
-      "name": "Houndour",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "74/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.4,
-      "market_price_as_of": "2026-11-02",
       "total_listings": 128
     },
     {
@@ -109537,18 +109717,6 @@
       "market_price_usd": 6.38,
       "market_price_as_of": "2026-11-07",
       "total_listings": 69
-    },
-    {
-      "card_id": 32777,
-      "name": "Larvesta (20)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "20/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.38,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 103
     },
     {
       "card_id": 5614,
@@ -109887,6 +110055,18 @@
       "total_listings": 183
     },
     {
+      "card_id": 30810,
+      "name": "Aggron",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "80/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.34,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 66
+    },
+    {
       "card_id": 31417,
       "name": "Arctozolt",
       "set_id": 5500042,
@@ -109897,18 +110077,6 @@
       "market_price_usd": 6.34,
       "market_price_as_of": "2026-12-06",
       "total_listings": 88
-    },
-    {
-      "card_id": 32772,
-      "name": "Larvesta (21)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "21/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.34,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 76
     },
     {
       "card_id": 34806,
@@ -110259,6 +110427,18 @@
       "total_listings": 470
     },
     {
+      "card_id": 27045,
+      "name": "Skarmory (96)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "96/149",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.28,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 100
+    },
+    {
       "card_id": 30118,
       "name": "Xerosic's Machinations - 089/064",
       "set_id": 5500139,
@@ -110389,6 +110569,18 @@
       "market_price_usd": 6.26,
       "market_price_as_of": "2026-10-09",
       "total_listings": 306
+    },
+    {
+      "card_id": 30781,
+      "name": "Garbodor",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "54/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.26,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 52
     },
     {
       "card_id": 32509,
@@ -110835,18 +111027,6 @@
       "total_listings": 186
     },
     {
-      "card_id": 30810,
-      "name": "Aggron",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "80/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.2,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 61
-    },
-    {
       "card_id": 27502,
       "name": "Raticate G",
       "set_id": 5500063,
@@ -110967,18 +111147,6 @@
       "total_listings": 281
     },
     {
-      "card_id": 32739,
-      "name": "Chansey (80)",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "80/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.18,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 82
-    },
-    {
       "card_id": 4089,
       "name": "Jolteon ex - 030/131 (Prismatic Evolutions Stamp)",
       "set_id": 5500123,
@@ -111061,6 +111229,18 @@
       "market_price_usd": 6.17,
       "market_price_as_of": "2026-12-19",
       "total_listings": 141
+    },
+    {
+      "card_id": 30834,
+      "name": "Terrakion EX",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "71/124",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 6.17,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 40
     },
     {
       "card_id": 32411,
@@ -111459,18 +111639,6 @@
       "total_listings": 362
     },
     {
-      "card_id": 32731,
-      "name": "Chatot",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "85/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.12,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 103
-    },
-    {
       "card_id": 35518,
       "name": "Team Aqua Technical Machine 01",
       "set_id": 5500225,
@@ -111817,18 +111985,6 @@
       "market_price_usd": 6.09,
       "market_price_as_of": "2026-11-05",
       "total_listings": 126
-    },
-    {
-      "card_id": 38330,
-      "name": "Haxorus",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "16/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 6.09,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 43
     },
     {
       "card_id": 6859,
@@ -112659,18 +112815,6 @@
       "total_listings": 9
     },
     {
-      "card_id": 27093,
-      "name": "Zebstrika",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "57/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.99,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 51
-    },
-    {
       "card_id": 32437,
       "name": "Tynamo (39)",
       "set_id": 5500189,
@@ -112875,18 +113019,6 @@
       "total_listings": 132
     },
     {
-      "card_id": 38331,
-      "name": "Super Rod",
-      "set_id": 5500080,
-      "set_name": "Dragon Vault",
-      "number": "20/20",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 5.98,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 175
-    },
-    {
       "card_id": 15322,
       "name": "Dragonite V - SWSH154",
       "set_id": 5500069,
@@ -112945,18 +113077,6 @@
       "market_price_usd": 5.97,
       "market_price_as_of": "2026-11-04",
       "total_listings": 280
-    },
-    {
-      "card_id": 32770,
-      "name": "Pawniard",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "78/108",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.97,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 137
     },
     {
       "card_id": 34291,
@@ -113149,6 +113269,18 @@
       "market_price_usd": 5.94,
       "market_price_as_of": "2026-10-13",
       "total_listings": 327
+    },
+    {
+      "card_id": 27100,
+      "name": "Emboar",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "26/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.94,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 47
     },
     {
       "card_id": 27635,
@@ -113401,6 +113533,18 @@
       "market_price_usd": 5.91,
       "market_price_as_of": "2026-11-20",
       "total_listings": 156
+    },
+    {
+      "card_id": 32770,
+      "name": "Pawniard",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "78/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.91,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 149
     },
     {
       "card_id": 33915,
@@ -113895,18 +114039,6 @@
       "total_listings": 62
     },
     {
-      "card_id": 27064,
-      "name": "Rattata",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "104/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.86,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 98
-    },
-    {
       "card_id": 33942,
       "name": "Lightning Energy",
       "set_id": 5500229,
@@ -114013,6 +114145,18 @@
       "market_price_usd": 5.85,
       "market_price_as_of": "2026-10-27",
       "total_listings": 227
+    },
+    {
+      "card_id": 27064,
+      "name": "Rattata",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "104/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.85,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 117
     },
     {
       "card_id": 34953,
@@ -114217,6 +114361,18 @@
       "market_price_usd": 5.82,
       "market_price_as_of": "2026-12-09",
       "total_listings": 111
+    },
+    {
+      "card_id": 27076,
+      "name": "Golduck (35)",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "35/149",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.82,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 102
     },
     {
       "card_id": 36982,
@@ -114445,18 +114601,6 @@
       "market_price_usd": 5.8,
       "market_price_as_of": "2026-12-19",
       "total_listings": 178
-    },
-    {
-      "card_id": 32734,
-      "name": "Prinplup",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "28/108",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.8,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 109
     },
     {
       "card_id": 35735,
@@ -114783,6 +114927,18 @@
       "total_listings": 182
     },
     {
+      "card_id": 30767,
+      "name": "Altaria",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "84/124",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.77,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 43
+    },
+    {
       "card_id": 31835,
       "name": "Mothim",
       "set_id": 5500096,
@@ -115011,18 +115167,6 @@
       "total_listings": 65
     },
     {
-      "card_id": 27045,
-      "name": "Skarmory (96)",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "96/149",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.74,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 82
-    },
-    {
       "card_id": 30433,
       "name": "Pidgeotto",
       "set_id": 5500082,
@@ -115095,6 +115239,18 @@
       "total_listings": 207
     },
     {
+      "card_id": 38783,
+      "name": "Drilbur - 8/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "008/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.73,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 37
+    },
+    {
       "card_id": 13939,
       "name": "Sobble - SWSH073",
       "set_id": 5500149,
@@ -115141,18 +115297,6 @@
       "market_price_usd": 5.72,
       "market_price_as_of": "2026-12-04",
       "total_listings": 89
-    },
-    {
-      "card_id": 30774,
-      "name": "Emolga",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "45/124",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.72,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 79
     },
     {
       "card_id": 31434,
@@ -115741,18 +115885,6 @@
       "market_price_usd": 5.66,
       "market_price_as_of": "2026-12-10",
       "total_listings": 4
-    },
-    {
-      "card_id": 27079,
-      "name": "Liepard",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "91/149",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.66,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 57
     },
     {
       "card_id": 28415,
@@ -116391,6 +116523,18 @@
       "total_listings": 61
     },
     {
+      "card_id": 30774,
+      "name": "Emolga",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "45/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.59,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 93
+    },
+    {
       "card_id": 32947,
       "name": "Ditto VMAX",
       "set_id": 5500175,
@@ -116987,8 +117131,8 @@
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 5.54,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 196
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 236
     },
     {
       "card_id": 33917,
@@ -117205,18 +117349,6 @@
       "market_price_usd": 5.51,
       "market_price_as_of": "2026-12-07",
       "total_listings": 166
-    },
-    {
-      "card_id": 30755,
-      "name": "Blend Energy GFPD",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "117/124",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.51,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 287
     },
     {
       "card_id": 31036,
@@ -117755,8 +117887,8 @@
       "rarity": "Uncommon",
       "printing": "Reverse Holofoil",
       "market_price_usd": 5.46,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 68
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 88
     },
     {
       "card_id": 28724,
@@ -118767,6 +118899,18 @@
       "total_listings": 161
     },
     {
+      "card_id": 26977,
+      "name": "White Kyurem EX",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "103/149",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.36,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 96
+    },
+    {
       "card_id": 31758,
       "name": "Department Store Girl",
       "set_id": 5500096,
@@ -118861,6 +119005,18 @@
       "market_price_usd": 5.35,
       "market_price_as_of": "2026-11-05",
       "total_listings": 232
+    },
+    {
+      "card_id": 38331,
+      "name": "Super Rod",
+      "set_id": 5500080,
+      "set_name": "Dragon Vault",
+      "number": "20/20",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 5.35,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 169
     },
     {
       "card_id": 4061,
@@ -119041,18 +119197,6 @@
       "market_price_usd": 5.33,
       "market_price_as_of": "2026-10-18",
       "total_listings": 138
-    },
-    {
-      "card_id": 27033,
-      "name": "Tepig",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "24/149",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.33,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 166
     },
     {
       "card_id": 27450,
@@ -119739,6 +119883,18 @@
       "total_listings": 849
     },
     {
+      "card_id": 32772,
+      "name": "Larvesta (21)",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "21/108",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.27,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 103
+    },
+    {
       "card_id": 34718,
       "name": "Aipom",
       "set_id": 5500078,
@@ -119883,18 +120039,6 @@
       "total_listings": 47
     },
     {
-      "card_id": 38783,
-      "name": "Drilbur - 8/12",
-      "set_id": 5500164,
-      "set_name": "McDonald's Promos 2012",
-      "number": "008/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 5.26,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 38
-    },
-    {
       "card_id": 16684,
       "name": "Island Challenge Amulet (Secret)",
       "set_id": 5500206,
@@ -119979,6 +120123,18 @@
       "total_listings": 147
     },
     {
+      "card_id": 30842,
+      "name": "Magmortar",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "21/124",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.25,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 77
+    },
+    {
       "card_id": 32885,
       "name": "Magmar",
       "set_id": 5500205,
@@ -120061,6 +120217,18 @@
       "market_price_usd": 5.24,
       "market_price_as_of": "2026-12-10",
       "total_listings": 78
+    },
+    {
+      "card_id": 27033,
+      "name": "Tepig",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "24/149",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.24,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 233
     },
     {
       "card_id": 27934,
@@ -120903,6 +121071,18 @@
       "total_listings": 486
     },
     {
+      "card_id": 30755,
+      "name": "Blend Energy GFPD",
+      "set_id": 5500184,
+      "set_name": "Dragons Exalted",
+      "number": "117/124",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.16,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 296
+    },
+    {
       "card_id": 33101,
       "name": "Machamp (49)",
       "set_id": 5500064,
@@ -121021,18 +121201,6 @@
       "market_price_usd": 5.15,
       "market_price_as_of": "2026-11-06",
       "total_listings": 52
-    },
-    {
-      "card_id": 30767,
-      "name": "Altaria",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "84/124",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.15,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 36
     },
     {
       "card_id": 31537,
@@ -121299,6 +121467,18 @@
       "total_listings": 62
     },
     {
+      "card_id": 27078,
+      "name": "Electivire",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "54/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.13,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 62
+    },
+    {
       "card_id": 28698,
       "name": "Garbodor (Team Plasma) (66)",
       "set_id": 5500155,
@@ -121441,18 +121621,6 @@
       "market_price_usd": 5.12,
       "market_price_as_of": "2026-12-04",
       "total_listings": 91
-    },
-    {
-      "card_id": 26998,
-      "name": "Black Kyurem",
-      "set_id": 5500140,
-      "set_name": "Boundaries Crossed",
-      "number": "100/149",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.12,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 177
     },
     {
       "card_id": 30005,
@@ -121633,18 +121801,6 @@
       "market_price_usd": 5.11,
       "market_price_as_of": "2026-12-19",
       "total_listings": 163
-    },
-    {
-      "card_id": 30756,
-      "name": "Spheal",
-      "set_id": 5500184,
-      "set_name": "Dragons Exalted",
-      "number": "29/124",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.11,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 177
     },
     {
       "card_id": 34902,
@@ -121861,6 +122017,18 @@
       "market_price_usd": 5.09,
       "market_price_as_of": "2026-11-03",
       "total_listings": 150
+    },
+    {
+      "card_id": 32801,
+      "name": "Stoutland",
+      "set_id": 5500204,
+      "set_name": "Dark Explorers",
+      "number": "88/108",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.09,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 59
     },
     {
       "card_id": 38249,
@@ -122091,6 +122259,18 @@
       "total_listings": 243
     },
     {
+      "card_id": 27079,
+      "name": "Liepard",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "91/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.07,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 50
+    },
+    {
       "card_id": 30393,
       "name": "Miltank",
       "set_id": 5500082,
@@ -122245,6 +122425,18 @@
       "market_price_usd": 5.05,
       "market_price_as_of": "2026-10-11",
       "total_listings": 525
+    },
+    {
+      "card_id": 27093,
+      "name": "Zebstrika",
+      "set_id": 5500140,
+      "set_name": "Boundaries Crossed",
+      "number": "57/149",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.05,
+      "market_price_as_of": "2026-12-19",
+      "total_listings": 55
     },
     {
       "card_id": 31017,
@@ -122475,28 +122667,16 @@
       "total_listings": 221
     },
     {
-      "card_id": 30812,
-      "name": "Deino (93)",
+      "card_id": 30747,
+      "name": "Minccino",
       "set_id": 5500184,
       "set_name": "Dragons Exalted",
-      "number": "93/124",
+      "number": "109/124",
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 5.03,
-      "market_price_as_of": "2026-11-01",
-      "total_listings": 192
-    },
-    {
-      "card_id": 32801,
-      "name": "Stoutland",
-      "set_id": 5500204,
-      "set_name": "Dark Explorers",
-      "number": "88/108",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.03,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 46
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 104
     },
     {
       "card_id": 33916,
@@ -122677,6 +122857,18 @@
       "market_price_usd": 5.01,
       "market_price_as_of": "2026-11-05",
       "total_listings": 101
+    },
+    {
+      "card_id": 38793,
+      "name": "Pansage - 2/12",
+      "set_id": 5500164,
+      "set_name": "McDonald's Promos 2012",
+      "number": "002/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.01,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 42
     },
     {
       "card_id": 6069,
