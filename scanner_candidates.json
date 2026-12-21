@@ -1,18 +1,18 @@
 {
   "scanner": "PokeWatch Opportunity Scanner",
   "version": "1.9.1",
-  "generated_at": "2026-12-20T13:38:19.123093+00:00",
+  "generated_at": "2026-12-21T17:03:15.790415+00:00",
   "status": "completed",
   "currency": "USD",
-  "next_set_index": 134,
+  "next_set_index": 139,
   "next_page": 1,
   "next_catalogue_page": 4,
   "catalogue_complete": true,
   "total_sets": 234,
   "sets_completed_this_run": 5,
   "api_calls": 8,
-  "total_candidates": 10274,
-  "cards_with_price_history": 28684,
+  "total_candidates": 10286,
+  "cards_with_price_history": 28688,
   "candidates": [
     {
       "card_id": 15396,
@@ -97,18 +97,6 @@
       "market_price_usd": 200.0,
       "market_price_as_of": "2026-11-17",
       "total_listings": 73
-    },
-    {
-      "card_id": 31970,
-      "name": "Emboar",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "100/99",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 200.0,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 9
     },
     {
       "card_id": 33413,
@@ -217,6 +205,18 @@
       "market_price_usd": 199.99,
       "market_price_as_of": "2026-11-16",
       "total_listings": 3
+    },
+    {
+      "card_id": 31970,
+      "name": "Emboar",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "100/99",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 199.99,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 6
     },
     {
       "card_id": 32097,
@@ -1983,6 +1983,18 @@
       "total_listings": 41
     },
     {
+      "card_id": 31962,
+      "name": "Chandelure (Secret)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "101/99",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 175.04,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 7
+    },
+    {
       "card_id": 20081,
       "name": "Moltres - XY127 (Prerelease) [Staff]",
       "set_id": 5500177,
@@ -2699,8 +2711,8 @@
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
       "market_price_usd": 167.66,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 31
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 39
     },
     {
       "card_id": 33982,
@@ -2821,18 +2833,6 @@
       "market_price_usd": 166.4,
       "market_price_as_of": "2026-12-09",
       "total_listings": 21
-    },
-    {
-      "card_id": 31962,
-      "name": "Chandelure (Secret)",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "101/99",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 166.25,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 6
     },
     {
       "card_id": 34054,
@@ -6939,18 +6939,6 @@
       "total_listings": 1
     },
     {
-      "card_id": 32380,
-      "name": "Meowth",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "102/101",
-      "rarity": "Secret Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 126.98,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 20
-    },
-    {
       "card_id": 2163518,
       "name": "Mega Darkrai ex - 116/084",
       "set_id": 5500216,
@@ -7655,8 +7643,8 @@
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
       "market_price_usd": 122.5,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 24
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 26
     },
     {
       "card_id": 33352,
@@ -11017,6 +11005,18 @@
       "market_price_usd": 100.0,
       "market_price_as_of": "2026-11-06",
       "total_listings": 7
+    },
+    {
+      "card_id": 32380,
+      "name": "Meowth",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "102/101",
+      "rarity": "Secret Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 100.0,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 24
     },
     {
       "card_id": 33989,
@@ -22143,6 +22143,18 @@
       "total_listings": 71
     },
     {
+      "card_id": 32400,
+      "name": "Cobalion (100 Full Art)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "100/101",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 61.29,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 58
+    },
+    {
       "card_id": 33740,
       "name": "Weedle",
       "set_id": 5500007,
@@ -24001,18 +24013,6 @@
       "market_price_usd": 57.65,
       "market_price_as_of": "2026-11-05",
       "total_listings": 7
-    },
-    {
-      "card_id": 32400,
-      "name": "Cobalion (100 Full Art)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "100/101",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 57.54,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 49
     },
     {
       "card_id": 6629,
@@ -29015,8 +29015,8 @@
       "rarity": "Ultra Rare",
       "printing": "Holofoil",
       "market_price_usd": 48.12,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 39
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 44
     },
     {
       "card_id": 6323,
@@ -31023,6 +31023,18 @@
       "total_listings": 9
     },
     {
+      "card_id": 32430,
+      "name": "Virizion (Full Art)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "97/101",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 44.99,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 29
+    },
+    {
       "card_id": 34927,
       "name": "Eevee (62)",
       "set_id": 5500174,
@@ -31105,18 +31117,6 @@
       "market_price_usd": 44.92,
       "market_price_as_of": "2026-11-09",
       "total_listings": 15
-    },
-    {
-      "card_id": 32430,
-      "name": "Virizion (Full Art)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "97/101",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 44.91,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 32
     },
     {
       "card_id": 28201,
@@ -36507,6 +36507,18 @@
       "total_listings": 54
     },
     {
+      "card_id": 31866,
+      "name": "Pikachu",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "39/99",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 38.32,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 173
+    },
+    {
       "card_id": 32604,
       "name": "Marill",
       "set_id": 5500234,
@@ -37489,18 +37501,6 @@
       "market_price_usd": 37.29,
       "market_price_as_of": "2026-11-09",
       "total_listings": 153
-    },
-    {
-      "card_id": 31866,
-      "name": "Pikachu",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "39/99",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 37.27,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 143
     },
     {
       "card_id": 38615,
@@ -39541,6 +39541,18 @@
       "market_price_usd": 35.31,
       "market_price_as_of": "2026-11-11",
       "total_listings": 105
+    },
+    {
+      "card_id": 31887,
+      "name": "Gardevoir",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "57/99",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 35.3,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 59
     },
     {
       "card_id": 6721,
@@ -43143,6 +43155,18 @@
       "total_listings": 19
     },
     {
+      "card_id": 31881,
+      "name": "Mewtwo EX",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "54/99",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 31.98,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 106
+    },
+    {
       "card_id": 6762,
       "name": "Karrablast - 8/101 (Championship Series) [Staff]",
       "set_id": 5500087,
@@ -43393,18 +43417,6 @@
       "market_price_usd": 31.73,
       "market_price_as_of": "2026-12-08",
       "total_listings": 22
-    },
-    {
-      "card_id": 31881,
-      "name": "Mewtwo EX",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "54/99",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 31.7,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 102
     },
     {
       "card_id": 27919,
@@ -44055,18 +44067,6 @@
       "total_listings": 15
     },
     {
-      "card_id": 31947,
-      "name": "Reshiram EX",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "22/99",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 31.19,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 44
-    },
-    {
       "card_id": 12651,
       "name": "Umbreon - 64/116",
       "set_id": 5500101,
@@ -44317,6 +44317,18 @@
       "market_price_usd": 30.83,
       "market_price_as_of": "2026-12-20",
       "total_listings": 135
+    },
+    {
+      "card_id": 31947,
+      "name": "Reshiram EX",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "22/99",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 30.82,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 46
     },
     {
       "card_id": 100034357,
@@ -45927,6 +45939,18 @@
       "total_listings": 211
     },
     {
+      "card_id": 31966,
+      "name": "Zekrom EX",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "51/99",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 29.67,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 52
+    },
+    {
       "card_id": 33318,
       "name": "Remoraid",
       "set_id": 5500226,
@@ -47139,18 +47163,6 @@
       "total_listings": 119
     },
     {
-      "card_id": 31966,
-      "name": "Zekrom EX",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "51/99",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 28.61,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 59
-    },
-    {
       "card_id": 36868,
       "name": "Lapras (25)",
       "set_id": 5500054,
@@ -48183,6 +48195,18 @@
       "total_listings": 66
     },
     {
+      "card_id": 31885,
+      "name": "Lucario",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "64/99",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 27.6,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 70
+    },
+    {
       "card_id": 14467,
       "name": "Virizion - 095/086",
       "set_id": 5500153,
@@ -48829,18 +48853,6 @@
       "market_price_usd": 27.19,
       "market_price_as_of": "2026-11-17",
       "total_listings": 150
-    },
-    {
-      "card_id": 31867,
-      "name": "Growlithe (10)",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "10/99",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 27.18,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 116
     },
     {
       "card_id": 17827,
@@ -50595,6 +50607,18 @@
       "total_listings": 19
     },
     {
+      "card_id": 31867,
+      "name": "Growlithe (10)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "10/99",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 25.88,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 143
+    },
+    {
       "card_id": 33842,
       "name": "Ralts",
       "set_id": 5500229,
@@ -51123,6 +51147,18 @@
       "total_listings": 55
     },
     {
+      "card_id": 31927,
+      "name": "Regigigas EX",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "82/99",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 25.5,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 36
+    },
+    {
       "card_id": 35720,
       "name": "Sudowoodo",
       "set_id": 5500167,
@@ -51411,18 +51447,6 @@
       "total_listings": 37
     },
     {
-      "card_id": 31887,
-      "name": "Gardevoir",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "57/99",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 25.29,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 56
-    },
-    {
       "card_id": 34004,
       "name": "Electrike - 048/106",
       "set_id": 5500222,
@@ -51480,18 +51504,6 @@
       "printing": "Holofoil",
       "market_price_usd": 25.26,
       "market_price_as_of": "2026-12-12",
-      "total_listings": 76
-    },
-    {
-      "card_id": 31885,
-      "name": "Lucario",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "64/99",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 25.25,
-      "market_price_as_of": "2026-11-02",
       "total_listings": 76
     },
     {
@@ -52009,6 +52021,18 @@
       "market_price_usd": 25.0,
       "market_price_as_of": "2026-11-06",
       "total_listings": 50
+    },
+    {
+      "card_id": 32349,
+      "name": "Pawniard (81)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "81/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 25.0,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 69
     },
     {
       "card_id": 33253,
@@ -52695,6 +52719,18 @@
       "total_listings": 154
     },
     {
+      "card_id": 31647,
+      "name": "Thundurus (97 Full Art)",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "97/98",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 24.58,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 115
+    },
+    {
       "card_id": 34664,
       "name": "Rhydon",
       "set_id": 5500231,
@@ -52729,18 +52765,6 @@
       "market_price_usd": 24.56,
       "market_price_as_of": "2026-12-15",
       "total_listings": 133
-    },
-    {
-      "card_id": 31927,
-      "name": "Regigigas EX",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "82/99",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 24.55,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 42
     },
     {
       "card_id": 28064,
@@ -53979,18 +54003,6 @@
       "total_listings": 23
     },
     {
-      "card_id": 31647,
-      "name": "Thundurus (97 Full Art)",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "97/98",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.64,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 126
-    },
-    {
       "card_id": 32859,
       "name": "Clefairy",
       "set_id": 5500205,
@@ -54507,18 +54519,6 @@
       "total_listings": 13
     },
     {
-      "card_id": 32349,
-      "name": "Pawniard (81)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "81/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 23.38,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 48
-    },
-    {
       "card_id": 38132,
       "name": "Vaporeon",
       "set_id": 5500144,
@@ -54841,18 +54841,6 @@
       "market_price_usd": 23.13,
       "market_price_as_of": "2026-12-09",
       "total_listings": 72
-    },
-    {
-      "card_id": 31635,
-      "name": "Tornadus (98 Full Art)",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "98/98",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 23.13,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 112
     },
     {
       "card_id": 1142,
@@ -55549,6 +55537,18 @@
       "market_price_usd": 22.58,
       "market_price_as_of": "2026-11-25",
       "total_listings": 63
+    },
+    {
+      "card_id": 31635,
+      "name": "Tornadus (98 Full Art)",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "98/98",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 22.58,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 103
     },
     {
       "card_id": 5,
@@ -57349,6 +57349,18 @@
       "market_price_usd": 21.53,
       "market_price_as_of": "2026-12-11",
       "total_listings": 12
+    },
+    {
+      "card_id": 31872,
+      "name": "Growlithe (11)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "11/99",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 21.53,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 222
     },
     {
       "card_id": 34021,
@@ -61107,18 +61119,6 @@
       "total_listings": 81
     },
     {
-      "card_id": 38758,
-      "name": "Oshawott - 4/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "004/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 19.78,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 59
-    },
-    {
       "card_id": 34235,
       "name": "Dragonair",
       "set_id": 5500005,
@@ -62163,18 +62163,6 @@
       "total_listings": 42
     },
     {
-      "card_id": 31872,
-      "name": "Growlithe (11)",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "11/99",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 19.27,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 190
-    },
-    {
       "card_id": 33861,
       "name": "Swablu",
       "set_id": 5500229,
@@ -62859,18 +62847,6 @@
       "total_listings": 61
     },
     {
-      "card_id": 31876,
-      "name": "Prism Energy",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "93/99",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 18.96,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 250
-    },
-    {
       "card_id": 36829,
       "name": "Kabuto",
       "set_id": 5500054,
@@ -63085,6 +63061,18 @@
       "market_price_usd": 18.84,
       "market_price_as_of": "2026-11-16",
       "total_listings": 62
+    },
+    {
+      "card_id": 32393,
+      "name": "Chandelure",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "60/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 18.84,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 24
     },
     {
       "card_id": 34025,
@@ -64165,6 +64153,18 @@
       "market_price_usd": 18.43,
       "market_price_as_of": "2026-11-14",
       "total_listings": 382
+    },
+    {
+      "card_id": 38758,
+      "name": "Oshawott - 4/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "004/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 18.43,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 58
     },
     {
       "card_id": 25806,
@@ -67035,6 +67035,18 @@
       "total_listings": 106
     },
     {
+      "card_id": 31871,
+      "name": "Arcanine (13)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "13/99",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 17.08,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 180
+    },
+    {
       "card_id": 38646,
       "name": "Wormadam Sandy Cloak",
       "set_id": 5500185,
@@ -67827,6 +67839,18 @@
       "total_listings": 47
     },
     {
+      "card_id": 31876,
+      "name": "Prism Energy",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "93/99",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 16.77,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 263
+    },
+    {
       "card_id": 29408,
       "name": "Sabrina's Kadabra",
       "set_id": 5500085,
@@ -68029,18 +68053,6 @@
       "market_price_usd": 16.7,
       "market_price_as_of": "2026-11-27",
       "total_listings": 120
-    },
-    {
-      "card_id": 32393,
-      "name": "Chandelure",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "60/101",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 16.7,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 16
     },
     {
       "card_id": 18018,
@@ -70239,18 +70251,6 @@
       "total_listings": 60
     },
     {
-      "card_id": 32345,
-      "name": "N (Supporter)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "92/101",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 15.82,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 235
-    },
-    {
       "card_id": 21858,
       "name": "Nidoking - 174/165",
       "set_id": 5500171,
@@ -71413,6 +71413,18 @@
       "market_price_usd": 15.35,
       "market_price_as_of": "2026-12-12",
       "total_listings": 82
+    },
+    {
+      "card_id": 32345,
+      "name": "N (Supporter)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "92/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 15.35,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 249
     },
     {
       "card_id": 36660,
@@ -75519,6 +75531,18 @@
       "total_listings": 55
     },
     {
+      "card_id": 31889,
+      "name": "Articuno",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "27/99",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 14.06,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 75
+    },
+    {
       "card_id": 34690,
       "name": "Claydol - 31/101",
       "set_id": 5500231,
@@ -75613,6 +75637,18 @@
       "market_price_usd": 14.02,
       "market_price_as_of": "2026-12-15",
       "total_listings": 112
+    },
+    {
+      "card_id": 38767,
+      "name": "Munna - 7/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "007/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 14.01,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 73
     },
     {
       "card_id": 28168,
@@ -76201,6 +76237,18 @@
       "market_price_usd": 13.82,
       "market_price_as_of": "2026-11-28",
       "total_listings": 95
+    },
+    {
+      "card_id": 31906,
+      "name": "Zapdos",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "41/99",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.82,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 89
     },
     {
       "card_id": 36340,
@@ -76911,6 +76959,18 @@
       "total_listings": 82
     },
     {
+      "card_id": 31920,
+      "name": "Cinccino",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "85/99",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.6,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 67
+    },
+    {
       "card_id": 34726,
       "name": "Spoink",
       "set_id": 5500078,
@@ -77125,6 +77185,18 @@
       "market_price_usd": 13.53,
       "market_price_as_of": "2026-12-18",
       "total_listings": 103
+    },
+    {
+      "card_id": 32435,
+      "name": "Haxorus",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "88/101",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.53,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 83
     },
     {
       "card_id": 36336,
@@ -77521,6 +77593,18 @@
       "market_price_usd": 13.42,
       "market_price_as_of": "2026-11-09",
       "total_listings": 67
+    },
+    {
+      "card_id": 31929,
+      "name": "Shaymin EX",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "5/99",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 13.42,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 32
     },
     {
       "card_id": 21105,
@@ -78553,6 +78637,18 @@
       "market_price_usd": 13.04,
       "market_price_as_of": "2026-12-05",
       "total_listings": 55
+    },
+    {
+      "card_id": 31880,
+      "name": "Darmanitan",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "60/99",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 13.04,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 56
     },
     {
       "card_id": 36258,
@@ -80031,6 +80127,18 @@
       "total_listings": 60
     },
     {
+      "card_id": 32442,
+      "name": "Archeops",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "67/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.58,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 72
+    },
+    {
       "card_id": 34661,
       "name": "Huntail",
       "set_id": 5500231,
@@ -80077,18 +80185,6 @@
       "market_price_usd": 12.56,
       "market_price_as_of": "2026-11-08",
       "total_listings": 132
-    },
-    {
-      "card_id": 31880,
-      "name": "Darmanitan",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "60/99",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 12.56,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 44
     },
     {
       "card_id": 35452,
@@ -80197,18 +80293,6 @@
       "market_price_usd": 12.52,
       "market_price_as_of": "2026-12-06",
       "total_listings": 32
-    },
-    {
-      "card_id": 31889,
-      "name": "Articuno",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "27/99",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 12.52,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 74
     },
     {
       "card_id": 32027,
@@ -80787,6 +80871,18 @@
       "total_listings": 3
     },
     {
+      "card_id": 31878,
+      "name": "Raichu",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "40/99",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.36,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 133
+    },
+    {
       "card_id": 16518,
       "name": "Gallade (Secret)",
       "set_id": 5500206,
@@ -81075,18 +81171,6 @@
       "total_listings": 77
     },
     {
-      "card_id": 38767,
-      "name": "Munna - 7/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "007/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 12.27,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 74
-    },
-    {
       "card_id": 21852,
       "name": "Mr. Mime - 179/165",
       "set_id": 5500171,
@@ -81121,18 +81205,6 @@
       "market_price_usd": 12.25,
       "market_price_as_of": "2026-12-10",
       "total_listings": 2
-    },
-    {
-      "card_id": 31929,
-      "name": "Shaymin EX",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "5/99",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 12.25,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 26
     },
     {
       "card_id": 36991,
@@ -81265,18 +81337,6 @@
       "market_price_usd": 12.22,
       "market_price_as_of": "2026-12-09",
       "total_listings": 78
-    },
-    {
-      "card_id": 32442,
-      "name": "Archeops",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "67/101",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 12.21,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 61
     },
     {
       "card_id": 16954,
@@ -81613,6 +81673,18 @@
       "market_price_usd": 12.12,
       "market_price_as_of": "2026-12-19",
       "total_listings": 41
+    },
+    {
+      "card_id": 32423,
+      "name": "Lampent",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "59/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 12.12,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 96
     },
     {
       "card_id": 14580,
@@ -82323,18 +82395,6 @@
       "total_listings": 219
     },
     {
-      "card_id": 32420,
-      "name": "Larvesta (19)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "19/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.95,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 157
-    },
-    {
       "card_id": 34765,
       "name": "Weepinbell",
       "set_id": 5500078,
@@ -82393,6 +82453,18 @@
       "market_price_usd": 11.93,
       "market_price_as_of": "2026-12-13",
       "total_listings": 232
+    },
+    {
+      "card_id": 32420,
+      "name": "Larvesta (19)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "19/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.93,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 166
     },
     {
       "card_id": 30432,
@@ -83571,18 +83643,6 @@
       "total_listings": 202
     },
     {
-      "card_id": 32435,
-      "name": "Haxorus",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "88/101",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.62,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 63
-    },
-    {
       "card_id": 5592,
       "name": "Houndoom - 096/163",
       "set_id": 5500194,
@@ -83905,6 +83965,18 @@
       "market_price_usd": 11.52,
       "market_price_as_of": "2026-12-12",
       "total_listings": 32
+    },
+    {
+      "card_id": 31634,
+      "name": "Cubchoo (29)",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "29/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 11.52,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 253
     },
     {
       "card_id": 32298,
@@ -84661,18 +84733,6 @@
       "market_price_usd": 11.31,
       "market_price_as_of": "2026-11-10",
       "total_listings": 286
-    },
-    {
-      "card_id": 32416,
-      "name": "Hydreigon",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "79/101",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 11.3,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 73
     },
     {
       "card_id": 16998,
@@ -85443,18 +85503,6 @@
       "total_listings": 117
     },
     {
-      "card_id": 38766,
-      "name": "Sandile - 8/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "008/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 11.11,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 71
-    },
-    {
       "card_id": 14148,
       "name": "Mewtwo V-UNION - SWSH162",
       "set_id": 5500149,
@@ -85719,18 +85767,6 @@
       "total_listings": 67
     },
     {
-      "card_id": 31878,
-      "name": "Raichu",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "40/99",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.03,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 115
-    },
-    {
       "card_id": 34781,
       "name": "Magmar",
       "set_id": 5500078,
@@ -85765,18 +85801,6 @@
       "market_price_usd": 11.02,
       "market_price_as_of": "2026-11-17",
       "total_listings": 345
-    },
-    {
-      "card_id": 32423,
-      "name": "Lampent",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "59/101",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 11.02,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 82
     },
     {
       "card_id": 25859,
@@ -85921,6 +85945,18 @@
       "market_price_usd": 10.98,
       "market_price_as_of": "2026-12-08",
       "total_listings": 307
+    },
+    {
+      "card_id": 31698,
+      "name": "Zoroark",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "67/98",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 10.98,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 86
     },
     {
       "card_id": 35254,
@@ -86763,18 +86799,6 @@
       "total_listings": 51
     },
     {
-      "card_id": 31698,
-      "name": "Zoroark",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "67/98",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.73,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 71
-    },
-    {
       "card_id": 4405,
       "name": "Team Rocket's Zapdos (Gamestop Exclusive)",
       "set_id": 5500123,
@@ -87013,18 +87037,6 @@
       "market_price_usd": 10.69,
       "market_price_as_of": "2026-11-06",
       "total_listings": 72
-    },
-    {
-      "card_id": 31906,
-      "name": "Zapdos",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "41/99",
-      "rarity": "Holo Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 10.68,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 86
     },
     {
       "card_id": 36338,
@@ -87447,6 +87459,18 @@
       "total_listings": 0
     },
     {
+      "card_id": 38761,
+      "name": "Pidove - 11/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "011/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 10.57,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 48
+    },
+    {
       "card_id": 23021,
       "name": "Arceus V (Full Art)",
       "set_id": 5500201,
@@ -87457,6 +87481,18 @@
       "market_price_usd": 10.56,
       "market_price_as_of": "2026-12-04",
       "total_listings": 91
+    },
+    {
+      "card_id": 32416,
+      "name": "Hydreigon",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "79/101",
+      "rarity": "Holo Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.56,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 84
     },
     {
       "card_id": 34029,
@@ -87841,6 +87877,18 @@
       "market_price_usd": 10.46,
       "market_price_as_of": "2026-11-27",
       "total_listings": 197
+    },
+    {
+      "card_id": 31969,
+      "name": "Kyurem EX",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "38/99",
+      "rarity": "Ultra Rare",
+      "printing": "Holofoil",
+      "market_price_usd": 10.46,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 53
     },
     {
       "card_id": 35378,
@@ -88263,18 +88311,6 @@
       "total_listings": 164
     },
     {
-      "card_id": 38761,
-      "name": "Pidove - 11/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "011/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 10.35,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 56
-    },
-    {
       "card_id": 5686,
       "name": "Slowbro - 043/198",
       "set_id": 5500194,
@@ -88333,18 +88369,6 @@
       "market_price_usd": 10.33,
       "market_price_as_of": "2026-11-25",
       "total_listings": 41
-    },
-    {
-      "card_id": 31871,
-      "name": "Arcanine (13)",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "13/99",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 10.33,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 157
     },
     {
       "card_id": 32873,
@@ -88609,6 +88633,18 @@
       "market_price_usd": 10.28,
       "market_price_as_of": "2026-11-30",
       "total_listings": 282
+    },
+    {
+      "card_id": 38766,
+      "name": "Sandile - 8/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "008/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 10.28,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 76
     },
     {
       "card_id": 19646,
@@ -89389,6 +89425,18 @@
       "market_price_usd": 10.07,
       "market_price_as_of": "2026-11-08",
       "total_listings": 311
+    },
+    {
+      "card_id": 38764,
+      "name": "Zorua - 9/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "009/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 10.07,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 63
     },
     {
       "card_id": 6321,
@@ -90291,6 +90339,18 @@
       "total_listings": 48
     },
     {
+      "card_id": 31879,
+      "name": "Shinx (43)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "43/99",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.95,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 177
+    },
+    {
       "card_id": 36184,
       "name": "Smeargle",
       "set_id": 5500137,
@@ -90421,18 +90481,6 @@
       "market_price_usd": 9.92,
       "market_price_as_of": "2026-12-04",
       "total_listings": 83
-    },
-    {
-      "card_id": 31902,
-      "name": "Arcanine (12)",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "12/99",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.92,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 80
     },
     {
       "card_id": 13439,
@@ -90675,18 +90723,6 @@
       "total_listings": 68
     },
     {
-      "card_id": 32347,
-      "name": "Trubbish",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "48/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.85,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 89
-    },
-    {
       "card_id": 16548,
       "name": "Stoutland (Secret)",
       "set_id": 5500206,
@@ -90925,18 +90961,6 @@
       "market_price_usd": 9.79,
       "market_price_as_of": "2026-12-15",
       "total_listings": 155
-    },
-    {
-      "card_id": 31920,
-      "name": "Cinccino",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "85/99",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.79,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 48
     },
     {
       "card_id": 16556,
@@ -91671,6 +91695,18 @@
       "total_listings": 38
     },
     {
+      "card_id": 31902,
+      "name": "Arcanine (12)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "12/99",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.61,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 75
+    },
+    {
       "card_id": 32470,
       "name": "Vulpix",
       "set_id": 5500207,
@@ -91887,6 +91923,18 @@
       "total_listings": 199
     },
     {
+      "card_id": 31905,
+      "name": "Moltres",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "14/99",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.57,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 90
+    },
+    {
       "card_id": 36651,
       "name": "Rapidash",
       "set_id": 5500126,
@@ -91921,18 +91969,6 @@
       "market_price_usd": 9.57,
       "market_price_as_of": "2026-12-10",
       "total_listings": 34
-    },
-    {
-      "card_id": 31969,
-      "name": "Kyurem EX",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "38/99",
-      "rarity": "Ultra Rare",
-      "printing": "Holofoil",
-      "market_price_usd": 9.56,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 47
     },
     {
       "card_id": 34857,
@@ -92079,6 +92115,18 @@
       "total_listings": 57
     },
     {
+      "card_id": 32347,
+      "name": "Trubbish",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "48/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.53,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 131
+    },
+    {
       "card_id": 100215985,
       "name": "Magmortar - 112",
       "set_id": 5500111,
@@ -92185,6 +92233,18 @@
       "market_price_usd": 9.5,
       "market_price_as_of": "2026-11-06",
       "total_listings": 131
+    },
+    {
+      "card_id": 32386,
+      "name": "Litwick (58)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "58/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.5,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 124
     },
     {
       "card_id": 34723,
@@ -92365,18 +92425,6 @@
       "market_price_usd": 9.47,
       "market_price_as_of": "2026-11-07",
       "total_listings": 146
-    },
-    {
-      "card_id": 38764,
-      "name": "Zorua - 9/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "009/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 9.47,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 75
     },
     {
       "card_id": 26365,
@@ -93423,6 +93471,18 @@
       "total_listings": 207
     },
     {
+      "card_id": 32344,
+      "name": "Lilligant",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "5/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.23,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 73
+    },
+    {
       "card_id": 36114,
       "name": "Turtonator GX",
       "set_id": 5500083,
@@ -93851,8 +93911,8 @@
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 9.13,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 139
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 215
     },
     {
       "card_id": 33091,
@@ -94143,18 +94203,6 @@
       "total_listings": 144
     },
     {
-      "card_id": 32367,
-      "name": "Golurk",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "72/101",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 9.07,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 44
-    },
-    {
       "card_id": 35495,
       "name": "Team Aqua's Crawdaunt - 14/95",
       "set_id": 5500225,
@@ -94287,6 +94335,18 @@
       "total_listings": 13
     },
     {
+      "card_id": 31903,
+      "name": "Reshiram",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "21/99",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.03,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 146
+    },
+    {
       "card_id": 4086,
       "name": "Eevee ex - 075/131 (Prismatic Evolutions Stamp)",
       "set_id": 5500123,
@@ -94405,6 +94465,18 @@
       "market_price_usd": 9.01,
       "market_price_as_of": "2026-11-07",
       "total_listings": 90
+    },
+    {
+      "card_id": 32367,
+      "name": "Golurk",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "72/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 9.01,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 43
     },
     {
       "card_id": 18398,
@@ -94719,6 +94791,18 @@
       "total_listings": 219
     },
     {
+      "card_id": 31639,
+      "name": "Cubchoo (28)",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "28/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.98,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 188
+    },
+    {
       "card_id": 36073,
       "name": "Kartana GX",
       "set_id": 5500083,
@@ -94849,6 +94933,18 @@
       "market_price_usd": 8.96,
       "market_price_as_of": "2026-11-07",
       "total_listings": 55
+    },
+    {
+      "card_id": 31630,
+      "name": "Joltik",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "33/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.96,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 228
     },
     {
       "card_id": 19244,
@@ -95391,6 +95487,18 @@
       "total_listings": 273
     },
     {
+      "card_id": 32360,
+      "name": "Litwick (57)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "57/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.84,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 129
+    },
+    {
       "card_id": 1660,
       "name": "Holon's Castform - 2008 (Dylan Lefavour)",
       "set_id": 5500029,
@@ -95787,6 +95895,18 @@
       "total_listings": 59
     },
     {
+      "card_id": 38765,
+      "name": "Snivy - 1/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "001/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 8.75,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 63
+    },
+    {
       "card_id": 12895,
       "name": "Camerupt - 4/107 (EX Deoxys)",
       "set_id": 5500101,
@@ -95883,18 +96003,6 @@
       "total_listings": 244
     },
     {
-      "card_id": 32351,
-      "name": "Eelektrik",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "40/101",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.73,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 362
-    },
-    {
       "card_id": 4121,
       "name": "Pikachu - 28/73 (Water Web Holo)",
       "set_id": 5500123,
@@ -95989,18 +96097,6 @@
       "market_price_usd": 8.71,
       "market_price_as_of": "2026-12-16",
       "total_listings": 146
-    },
-    {
-      "card_id": 32344,
-      "name": "Lilligant",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "5/101",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.71,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 57
     },
     {
       "card_id": 38334,
@@ -96579,6 +96675,18 @@
       "total_listings": 177
     },
     {
+      "card_id": 32396,
+      "name": "Tirtouga",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "25/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.59,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 117
+    },
+    {
       "card_id": 35163,
       "name": "Ivysaur",
       "set_id": 5500053,
@@ -96975,18 +97083,6 @@
       "total_listings": 205
     },
     {
-      "card_id": 31634,
-      "name": "Cubchoo (29)",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "29/98",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.51,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 230
-    },
-    {
       "card_id": 36926,
       "name": "Magnezone - DP44",
       "set_id": 5500116,
@@ -97081,6 +97177,18 @@
       "market_price_usd": 8.5,
       "market_price_as_of": "2026-11-07",
       "total_listings": 48
+    },
+    {
+      "card_id": 31870,
+      "name": "Lapras (25)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "25/99",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.5,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 212
     },
     {
       "card_id": 35104,
@@ -97573,18 +97681,6 @@
       "market_price_usd": 8.4,
       "market_price_as_of": "2026-12-10",
       "total_listings": 44
-    },
-    {
-      "card_id": 31903,
-      "name": "Reshiram",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "21/99",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.4,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 127
     },
     {
       "card_id": 32309,
@@ -98259,6 +98355,18 @@
       "total_listings": 202
     },
     {
+      "card_id": 32354,
+      "name": "Garbodor",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "49/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 8.28,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 104
+    },
+    {
       "card_id": 38254,
       "name": "Purrloin",
       "set_id": 5500098,
@@ -98437,18 +98545,6 @@
       "market_price_usd": 8.25,
       "market_price_as_of": "2026-11-16",
       "total_listings": 106
-    },
-    {
-      "card_id": 32360,
-      "name": "Litwick (57)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "57/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 8.25,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 127
     },
     {
       "card_id": 18606,
@@ -99433,18 +99529,6 @@
       "market_price_usd": 8.04,
       "market_price_as_of": "2026-12-04",
       "total_listings": 136
-    },
-    {
-      "card_id": 38765,
-      "name": "Snivy - 1/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "001/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 8.04,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 68
     },
     {
       "card_id": 19980,
@@ -100539,18 +100623,6 @@
       "total_listings": 136
     },
     {
-      "card_id": 31630,
-      "name": "Joltik",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "33/98",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.89,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 191
-    },
-    {
       "card_id": 32793,
       "name": "Krookodile",
       "set_id": 5500204,
@@ -100923,18 +100995,6 @@
       "total_listings": 130
     },
     {
-      "card_id": 32354,
-      "name": "Garbodor",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "49/101",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.82,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 91
-    },
-    {
       "card_id": 36921,
       "name": "Gliscor - DP36",
       "set_id": 5500116,
@@ -101089,6 +101149,18 @@
       "market_price_usd": 7.79,
       "market_price_as_of": "2026-12-07",
       "total_listings": 36
+    },
+    {
+      "card_id": 31717,
+      "name": "Whimsicott (12)",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "12/98",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.79,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 74
     },
     {
       "card_id": 33845,
@@ -102123,6 +102195,18 @@
       "total_listings": 610
     },
     {
+      "card_id": 31626,
+      "name": "Minccino",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "84/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.56,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 245
+    },
+    {
       "card_id": 33719,
       "name": "Swellow",
       "set_id": 5500228,
@@ -102169,6 +102253,18 @@
       "market_price_usd": 7.55,
       "market_price_as_of": "2026-11-07",
       "total_listings": 135
+    },
+    {
+      "card_id": 31868,
+      "name": "Jigglypuff",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "78/99",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.55,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 116
     },
     {
       "card_id": 36689,
@@ -102229,18 +102325,6 @@
       "market_price_usd": 7.54,
       "market_price_as_of": "2026-12-19",
       "total_listings": 80
-    },
-    {
-      "card_id": 31868,
-      "name": "Jigglypuff",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "78/99",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.54,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 91
     },
     {
       "card_id": 32292,
@@ -102433,6 +102517,18 @@
       "market_price_usd": 7.51,
       "market_price_as_of": "2026-12-09",
       "total_listings": 264
+    },
+    {
+      "card_id": 38763,
+      "name": "Tepig - 3/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "003/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 7.51,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 80
     },
     {
       "card_id": 12822,
@@ -103443,6 +103539,18 @@
       "total_listings": 233
     },
     {
+      "card_id": 32422,
+      "name": "Kyurem",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "34/101",
+      "rarity": "Holo Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.35,
+      "market_price_as_of": "2026-12-20",
+      "total_listings": 64
+    },
+    {
       "card_id": 36180,
       "name": "Unown",
       "set_id": 5500137,
@@ -103669,18 +103777,6 @@
       "market_price_usd": 7.3,
       "market_price_as_of": "2026-12-07",
       "total_listings": 91
-    },
-    {
-      "card_id": 31686,
-      "name": "Krookodile",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "62/98",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.3,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 147
     },
     {
       "card_id": 38114,
@@ -104139,18 +104235,6 @@
       "total_listings": 73
     },
     {
-      "card_id": 32396,
-      "name": "Tirtouga",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "25/101",
-      "rarity": "Uncommon",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 7.21,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 98
-    },
-    {
       "card_id": 555,
       "name": "Power Tree - 2006 (Hiroki Yano)",
       "set_id": 5500029,
@@ -104391,6 +104475,18 @@
       "total_listings": 49
     },
     {
+      "card_id": 31891,
+      "name": "Riolu",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "63/99",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.17,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 173
+    },
+    {
       "card_id": 36125,
       "name": "Oddish",
       "set_id": 5500137,
@@ -104571,18 +104667,6 @@
       "total_listings": 557
     },
     {
-      "card_id": 38763,
-      "name": "Tepig - 3/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "003/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 7.14,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 91
-    },
-    {
       "card_id": 6488,
       "name": "Meganium - 3/122 (Pokemon League)",
       "set_id": 5500087,
@@ -104629,6 +104713,18 @@
       "market_price_usd": 7.13,
       "market_price_as_of": "2026-12-10",
       "total_listings": 94
+    },
+    {
+      "card_id": 32351,
+      "name": "Eelektrik",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "40/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 7.12,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 413
     },
     {
       "card_id": 36849,
@@ -105771,16 +105867,16 @@
       "total_listings": 58
     },
     {
-      "card_id": 31639,
-      "name": "Cubchoo (28)",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "28/98",
+      "card_id": 32355,
+      "name": "Timburr",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "62/101",
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 6.97,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 166
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 84
     },
     {
       "card_id": 32667,
@@ -107547,6 +107643,18 @@
       "total_listings": 94
     },
     {
+      "card_id": 31704,
+      "name": "Pidove",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "80/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.71,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 390
+    },
+    {
       "card_id": 692,
       "name": "Xurkitree GX - 2018 (Pedro Eugenio Torres)",
       "set_id": 5500029,
@@ -109167,6 +109275,18 @@
       "total_listings": 507
     },
     {
+      "card_id": 32428,
+      "name": "Volcarona",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "21/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.47,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 96
+    },
+    {
       "card_id": 34271,
       "name": "Devolution Spray",
       "set_id": 5500005,
@@ -109491,16 +109611,16 @@
       "total_listings": 158
     },
     {
-      "card_id": 32428,
-      "name": "Volcarona",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "21/101",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
+      "card_id": 38759,
+      "name": "Audino - 12/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "012/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
       "market_price_usd": 6.42,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 76
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 67
     },
     {
       "card_id": 17290,
@@ -109719,6 +109839,18 @@
       "total_listings": 69
     },
     {
+      "card_id": 32371,
+      "name": "Duosion",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "51/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.38,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 130
+    },
+    {
       "card_id": 5614,
       "name": "Ditto - 107/159",
       "set_id": 5500194,
@@ -109897,18 +110029,6 @@
       "market_price_usd": 6.36,
       "market_price_as_of": "2026-12-17",
       "total_listings": 13
-    },
-    {
-      "card_id": 38759,
-      "name": "Audino - 12/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "012/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 6.36,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 74
     },
     {
       "card_id": 5969,
@@ -110223,6 +110343,18 @@
       "total_listings": 327
     },
     {
+      "card_id": 32437,
+      "name": "Tynamo (39)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "39/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.31,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 300
+    },
+    {
       "card_id": 36221,
       "name": "Shelgon",
       "set_id": 5500049,
@@ -110461,18 +110593,6 @@
       "market_price_usd": 6.28,
       "market_price_as_of": "2026-11-06",
       "total_listings": 157
-    },
-    {
-      "card_id": 32386,
-      "name": "Litwick (58)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "58/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.28,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 86
     },
     {
       "card_id": 36652,
@@ -110871,18 +110991,6 @@
       "total_listings": 132
     },
     {
-      "card_id": 31870,
-      "name": "Lapras (25)",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "25/99",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.22,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 199
-    },
-    {
       "card_id": 32173,
       "name": "Ninetales EX",
       "set_id": 5500089,
@@ -111075,18 +111183,6 @@
       "total_listings": 66
     },
     {
-      "card_id": 32355,
-      "name": "Timburr",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "62/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.19,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 67
-    },
-    {
       "card_id": 36132,
       "name": "Doduo",
       "set_id": 5500137,
@@ -111251,8 +111347,8 @@
       "rarity": "Uncommon",
       "printing": "Reverse Holofoil",
       "market_price_usd": 6.17,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 85
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 103
     },
     {
       "card_id": 35152,
@@ -111325,18 +111421,6 @@
       "market_price_usd": 6.16,
       "market_price_as_of": "2026-12-19",
       "total_listings": 189
-    },
-    {
-      "card_id": 31905,
-      "name": "Moltres",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "14/99",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.16,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 91
     },
     {
       "card_id": 36433,
@@ -112215,18 +112299,6 @@
       "total_listings": 235
     },
     {
-      "card_id": 32422,
-      "name": "Kyurem",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "34/101",
-      "rarity": "Holo Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 6.06,
-      "market_price_as_of": "2026-11-02",
-      "total_listings": 59
-    },
-    {
       "card_id": 34129,
       "name": "Drednaw VMAX (Secret)",
       "set_id": 5500028,
@@ -112309,6 +112381,18 @@
       "market_price_usd": 6.05,
       "market_price_as_of": "2026-11-06",
       "total_listings": 32
+    },
+    {
+      "card_id": 32353,
+      "name": "Emolga",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "37/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.05,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 133
     },
     {
       "card_id": 36051,
@@ -112719,6 +112803,18 @@
       "total_listings": 148
     },
     {
+      "card_id": 31631,
+      "name": "Purrloin",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "64/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.0,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 225
+    },
+    {
       "card_id": 31831,
       "name": "Heatran",
       "set_id": 5500096,
@@ -112729,6 +112825,18 @@
       "market_price_usd": 6.0,
       "market_price_as_of": "2026-11-05",
       "total_listings": 39
+    },
+    {
+      "card_id": 32372,
+      "name": "Swadloon",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "2/101",
+      "rarity": "Uncommon",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 6.0,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 149
     },
     {
       "card_id": 34728,
@@ -112813,18 +112921,6 @@
       "market_price_usd": 5.99,
       "market_price_as_of": "2026-12-10",
       "total_listings": 9
-    },
-    {
-      "card_id": 32437,
-      "name": "Tynamo (39)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "39/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.99,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 256
     },
     {
       "card_id": 34532,
@@ -113439,6 +113535,18 @@
       "total_listings": 76
     },
     {
+      "card_id": 31930,
+      "name": "Muk",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "53/99",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.92,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 84
+    },
+    {
       "card_id": 33094,
       "name": "Aggron",
       "set_id": 5500064,
@@ -113581,18 +113689,6 @@
       "market_price_usd": 5.91,
       "market_price_as_of": "2026-11-21",
       "total_listings": 80
-    },
-    {
-      "card_id": 38762,
-      "name": "Maractus - 2/12",
-      "set_id": 5500097,
-      "set_name": "McDonald's Promos 2011",
-      "number": "002/012",
-      "rarity": "Promo",
-      "printing": "Holofoil",
-      "market_price_usd": 5.91,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 135
     },
     {
       "card_id": 6330,
@@ -113833,6 +113929,18 @@
       "market_price_usd": 5.88,
       "market_price_as_of": "2026-11-06",
       "total_listings": 46
+    },
+    {
+      "card_id": 31657,
+      "name": "Unfezant",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "82/98",
+      "rarity": "Rare",
+      "printing": "Normal",
+      "market_price_usd": 5.88,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 78
     },
     {
       "card_id": 34950,
@@ -115119,6 +115227,18 @@
       "total_listings": 95
     },
     {
+      "card_id": 31686,
+      "name": "Krookodile",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "62/98",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.75,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 171
+    },
+    {
       "card_id": 31710,
       "name": "Pokemon Catcher",
       "set_id": 5500129,
@@ -115129,6 +115249,18 @@
       "market_price_usd": 5.75,
       "market_price_as_of": "2026-11-03",
       "total_listings": 172
+    },
+    {
+      "card_id": 32348,
+      "name": "Tynamo (38)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "38/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.75,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 334
     },
     {
       "card_id": 35313,
@@ -115177,18 +115309,6 @@
       "market_price_usd": 5.74,
       "market_price_as_of": "2026-11-08",
       "total_listings": 166
-    },
-    {
-      "card_id": 32348,
-      "name": "Tynamo (38)",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "38/101",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.74,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 290
     },
     {
       "card_id": 34561,
@@ -115525,18 +115645,6 @@
       "market_price_usd": 5.69,
       "market_price_as_of": "2026-11-12",
       "total_listings": 87
-    },
-    {
-      "card_id": 31657,
-      "name": "Unfezant",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "82/98",
-      "rarity": "Rare",
-      "printing": "Normal",
-      "market_price_usd": 5.69,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 53
     },
     {
       "card_id": 34523,
@@ -116067,18 +116175,6 @@
       "total_listings": 287
     },
     {
-      "card_id": 31717,
-      "name": "Whimsicott (12)",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "12/98",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.64,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 57
-    },
-    {
       "card_id": 32464,
       "name": "Swablu",
       "set_id": 5500207,
@@ -116281,6 +116377,30 @@
       "market_price_usd": 5.61,
       "market_price_as_of": "2026-11-09",
       "total_listings": 231
+    },
+    {
+      "card_id": 32403,
+      "name": "Elgyem (54)",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "54/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.61,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 191
+    },
+    {
+      "card_id": 32427,
+      "name": "Carracosta",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "26/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.61,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 70
     },
     {
       "card_id": 35673,
@@ -116821,18 +116941,6 @@
       "market_price_usd": 5.56,
       "market_price_as_of": "2026-10-10",
       "total_listings": 469
-    },
-    {
-      "card_id": 32427,
-      "name": "Carracosta",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "26/101",
-      "rarity": "Rare",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.56,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 59
     },
     {
       "card_id": 34173,
@@ -117663,6 +117771,18 @@
       "total_listings": 64
     },
     {
+      "card_id": 31935,
+      "name": "Wigglytuff",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "79/99",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.48,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 67
+    },
+    {
       "card_id": 33062,
       "name": "Porygon-Z (Team Plasma)",
       "set_id": 5500064,
@@ -118369,6 +118489,18 @@
       "market_price_usd": 5.42,
       "market_price_as_of": "2026-11-09",
       "total_listings": 49
+    },
+    {
+      "card_id": 38762,
+      "name": "Maractus - 2/12",
+      "set_id": 5500097,
+      "set_name": "McDonald's Promos 2011",
+      "number": "002/012",
+      "rarity": "Promo",
+      "printing": "Holofoil",
+      "market_price_usd": 5.42,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 127
     },
     {
       "card_id": 4583,
@@ -119209,18 +119341,6 @@
       "market_price_usd": 5.33,
       "market_price_as_of": "2026-11-06",
       "total_listings": 57
-    },
-    {
-      "card_id": 31704,
-      "name": "Pidove",
-      "set_id": 5500129,
-      "set_name": "Emerging Powers",
-      "number": "80/98",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.33,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 331
     },
     {
       "card_id": 34557,
@@ -120399,6 +120519,30 @@
       "total_listings": 110
     },
     {
+      "card_id": 31625,
+      "name": "Ducklett",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "26/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.22,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 298
+    },
+    {
+      "card_id": 32366,
+      "name": "Blitzle",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "35/101",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.22,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 413
+    },
+    {
       "card_id": 38054,
       "name": "Floette",
       "set_id": 5500133,
@@ -120517,6 +120661,18 @@
       "market_price_usd": 5.21,
       "market_price_as_of": "2026-12-16",
       "total_listings": 61
+    },
+    {
+      "card_id": 32364,
+      "name": "Jellicent",
+      "set_id": 5500189,
+      "set_name": "Noble Victories",
+      "number": "31/101",
+      "rarity": "Rare",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.21,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 56
     },
     {
       "card_id": 36426,
@@ -120807,16 +120963,16 @@
       "total_listings": 5
     },
     {
-      "card_id": 32353,
-      "name": "Emolga",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "37/101",
-      "rarity": "Uncommon",
+      "card_id": 31897,
+      "name": "Ralts",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "55/99",
+      "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 5.18,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 111
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 220
     },
     {
       "card_id": 32545,
@@ -121083,6 +121239,18 @@
       "total_listings": 296
     },
     {
+      "card_id": 31687,
+      "name": "Sewaddle (4)",
+      "set_id": 5500129,
+      "set_name": "Emerging Powers",
+      "number": "4/98",
+      "rarity": "Common",
+      "printing": "Reverse Holofoil",
+      "market_price_usd": 5.16,
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 229
+    },
+    {
       "card_id": 33101,
       "name": "Machamp (49)",
       "set_id": 5500064,
@@ -121225,18 +121393,6 @@
       "market_price_usd": 5.15,
       "market_price_as_of": "2026-11-06",
       "total_listings": 241
-    },
-    {
-      "card_id": 31897,
-      "name": "Ralts",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "55/99",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.15,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 181
     },
     {
       "card_id": 35706,
@@ -121647,16 +121803,16 @@
       "total_listings": 111
     },
     {
-      "card_id": 32366,
-      "name": "Blitzle",
-      "set_id": 5500189,
-      "set_name": "Noble Victories",
-      "number": "35/101",
+      "card_id": 31893,
+      "name": "Shinx (42)",
+      "set_id": 5500176,
+      "set_name": "Next Destinies",
+      "number": "42/99",
       "rarity": "Common",
       "printing": "Reverse Holofoil",
       "market_price_usd": 5.12,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 360
+      "market_price_as_of": "2026-12-21",
+      "total_listings": 294
     },
     {
       "card_id": 32843,
@@ -122005,18 +122161,6 @@
       "market_price_usd": 5.09,
       "market_price_as_of": "2026-11-06",
       "total_listings": 321
-    },
-    {
-      "card_id": 31891,
-      "name": "Riolu",
-      "set_id": 5500176,
-      "set_name": "Next Destinies",
-      "number": "63/99",
-      "rarity": "Common",
-      "printing": "Reverse Holofoil",
-      "market_price_usd": 5.09,
-      "market_price_as_of": "2026-11-03",
-      "total_listings": 150
     },
     {
       "card_id": 32801,
